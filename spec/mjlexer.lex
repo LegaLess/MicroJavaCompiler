@@ -54,8 +54,8 @@ import java_cup.runtime.Symbol;
 "case" 		{ return new_symbol(sym.CASE, yytext()); }
 
 "//"				{ yybegin(COMMENT); }
-<COMMENT> "\r\n"	{ yybegin(COMMENT); }
-<COMMENT> .			{ yybegin(YYINITIAL); }
+<COMMENT> "\r\n"	{ yybegin(YYINITIAL); }
+<COMMENT> .			{ yybegin(COMMENT); }
 
 [0-9]+ 						  { return new_symbol(sym.NUM, new Integer(yytext())); }
 "'"."'"						  { return new_symbol(sym.CHAR, new Character(yytext().charAt(1))); }
