@@ -1,13 +1,24 @@
 // generated with ast extension for cup
 // version 0.8
-// 23/1/2026 2:10:43
+// 1/2/2026 1:52:56
 
 
 package src.rs.ac.bg.etf.pp1.ast;
 
-public class ConVarDeclRec_eps extends ConVarDeclRec {
+public class Factor_char extends Factor {
 
-    public ConVarDeclRec_eps () {
+    private Character C1;
+
+    public Factor_char (Character C1) {
+        this.C1=C1;
+    }
+
+    public Character getC1() {
+        return C1;
+    }
+
+    public void setC1(Character C1) {
+        this.C1=C1;
     }
 
     public void accept(Visitor visitor) {
@@ -28,10 +39,13 @@ public class ConVarDeclRec_eps extends ConVarDeclRec {
     public String toString(String tab) {
         StringBuffer buffer=new StringBuffer();
         buffer.append(tab);
-        buffer.append("ConVarDeclRec_eps(\n");
+        buffer.append("Factor_char(\n");
+
+        buffer.append(" "+tab+C1);
+        buffer.append("\n");
 
         buffer.append(tab);
-        buffer.append(") [ConVarDeclRec_eps]");
+        buffer.append(") [Factor_char]");
         return buffer.toString();
     }
 }

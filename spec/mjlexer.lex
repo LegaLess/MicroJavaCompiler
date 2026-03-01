@@ -36,8 +36,6 @@ import java_cup.runtime.Symbol;
 "program" 	{ return new_symbol(sym.PROG, yytext()); }
 "break" 	{ return new_symbol(sym.BREAK, yytext()); }
 "enum" 		{ return new_symbol(sym.ENUM, yytext()); }
-"class" 	{ return new_symbol(sym.CLASS, yytext()); }
-"abstract" 	{ return new_symbol(sym.ABSTRACT, yytext()); }
 "else" 		{ return new_symbol(sym.ELSE, yytext()); }
 "const" 	{ return new_symbol(sym.CONST, yytext()); }
 "if" 		{ return new_symbol(sym.IF, yytext()); }
@@ -46,7 +44,6 @@ import java_cup.runtime.Symbol;
 "read" 		{ return new_symbol(sym.READ, yytext()); }
 "return" 	{ return new_symbol(sym.RET, yytext()); }
 "void" 		{ return new_symbol(sym.VOID, yytext()); }
-"extends" 	{ return new_symbol(sym.EXTENDS, yytext()); }
 "continue" 	{ return new_symbol(sym.CON, yytext()); }
 "for" 		{ return new_symbol(sym.FOR, yytext()); }
 "length" 	{ return new_symbol(sym.LEN, yytext()); }
@@ -59,7 +56,7 @@ import java_cup.runtime.Symbol;
 
 [0-9]+ 						  { return new_symbol(sym.NUM, new Integer(yytext())); }
 "'"."'"						  { return new_symbol(sym.CHAR, new Character(yytext().charAt(1))); }
-("true"|"false")			  { return new_symbol(sym.BOOLEAN, yytext.equals("true") ? 1 : 0); }
+("true"|"false")			  { return new_symbol(sym.BOOLEAN, yytext().equals("true") ? 1 : 0); }
 ([a-z]|[A-Z])[a-z|A-Z|0-9|_]* { return new_symbol(sym.IDENT, yytext()); }
 
 "+" 						  { return new_symbol(sym.PLUS, yytext()); }

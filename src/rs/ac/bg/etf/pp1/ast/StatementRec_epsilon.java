@@ -1,13 +1,13 @@
 // generated with ast extension for cup
 // version 0.8
-// 23/1/2026 2:10:43
+// 1/2/2026 1:52:56
 
 
 package src.rs.ac.bg.etf.pp1.ast;
 
-public class ConDeclRec_epsilon extends ConDeclRec {
+public class StatementRec_epsilon extends StatementRec {
 
-    public ConDeclRec_epsilon () {
+    public StatementRec_epsilon () {
     }
 
     public void accept(Visitor visitor) {
@@ -28,10 +28,10 @@ public class ConDeclRec_epsilon extends ConDeclRec {
     public String toString(String tab) {
         StringBuffer buffer=new StringBuffer();
         buffer.append(tab);
-        buffer.append("ConDeclRec_epsilon(\n");
+        buffer.append("StatementRec_epsilon(\n");
 
         buffer.append(tab);
-        buffer.append(") [ConDeclRec_epsilon]");
+        buffer.append(") [StatementRec_epsilon]");
         return buffer.toString();
     }
 }

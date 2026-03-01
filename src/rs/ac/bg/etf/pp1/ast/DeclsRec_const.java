@@ -1,28 +1,28 @@
 // generated with ast extension for cup
 // version 0.8
-// 23/1/2026 2:10:43
+// 1/2/2026 1:52:56
 
 
 package src.rs.ac.bg.etf.pp1.ast;
 
-public class ConVarDeclRec_const extends ConVarDeclRec {
+public class DeclsRec_const extends DeclsRec {
 
-    private ConVarDeclRec ConVarDeclRec;
+    private DeclsRec DeclsRec;
     private ConstDeclRec ConstDeclRec;
 
-    public ConVarDeclRec_const (ConVarDeclRec ConVarDeclRec, ConstDeclRec ConstDeclRec) {
-        this.ConVarDeclRec=ConVarDeclRec;
-        if(ConVarDeclRec!=null) ConVarDeclRec.setParent(this);
+    public DeclsRec_const (DeclsRec DeclsRec, ConstDeclRec ConstDeclRec) {
+        this.DeclsRec=DeclsRec;
+        if(DeclsRec!=null) DeclsRec.setParent(this);
         this.ConstDeclRec=ConstDeclRec;
         if(ConstDeclRec!=null) ConstDeclRec.setParent(this);
     }
 
-    public ConVarDeclRec getConVarDeclRec() {
-        return ConVarDeclRec;
+    public DeclsRec getDeclsRec() {
+        return DeclsRec;
     }
 
-    public void setConVarDeclRec(ConVarDeclRec ConVarDeclRec) {
-        this.ConVarDeclRec=ConVarDeclRec;
+    public void setDeclsRec(DeclsRec DeclsRec) {
+        this.DeclsRec=DeclsRec;
     }
 
     public ConstDeclRec getConstDeclRec() {
@@ -38,18 +38,18 @@ public class ConVarDeclRec_const extends ConVarDeclRec {
     }
 
     public void childrenAccept(Visitor visitor) {
-        if(ConVarDeclRec!=null) ConVarDeclRec.accept(visitor);
+        if(DeclsRec!=null) DeclsRec.accept(visitor);
         if(ConstDeclRec!=null) ConstDeclRec.accept(visitor);
     }
 
     public void traverseTopDown(Visitor visitor) {
         accept(visitor);
-        if(ConVarDeclRec!=null) ConVarDeclRec.traverseTopDown(visitor);
+        if(DeclsRec!=null) DeclsRec.traverseTopDown(visitor);
         if(ConstDeclRec!=null) ConstDeclRec.traverseTopDown(visitor);
     }
 
     public void traverseBottomUp(Visitor visitor) {
-        if(ConVarDeclRec!=null) ConVarDeclRec.traverseBottomUp(visitor);
+        if(DeclsRec!=null) DeclsRec.traverseBottomUp(visitor);
         if(ConstDeclRec!=null) ConstDeclRec.traverseBottomUp(visitor);
         accept(visitor);
     }
@@ -57,10 +57,10 @@ public class ConVarDeclRec_const extends ConVarDeclRec {
     public String toString(String tab) {
         StringBuffer buffer=new StringBuffer();
         buffer.append(tab);
-        buffer.append("ConVarDeclRec_const(\n");
+        buffer.append("DeclsRec_const(\n");
 
-        if(ConVarDeclRec!=null)
-            buffer.append(ConVarDeclRec.toString("  "+tab));
+        if(DeclsRec!=null)
+            buffer.append(DeclsRec.toString("  "+tab));
         else
             buffer.append(tab+"  null");
         buffer.append("\n");
@@ -72,7 +72,7 @@ public class ConVarDeclRec_const extends ConVarDeclRec {
         buffer.append("\n");
 
         buffer.append(tab);
-        buffer.append(") [ConVarDeclRec_const]");
+        buffer.append(") [DeclsRec_const]");
         return buffer.toString();
     }
 }

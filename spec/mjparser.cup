@@ -40,25 +40,36 @@ scan with {:
 	return s;
 :}
 
-terminal PROG, OPENCURLY, CLOSECURLY, CONST, SEMICOL, ASS, COMMA;
+terminal PROG, OPENCURLY, CLOSECURLY, CONST, SEMICOL, ASS, COMMA, OPENBOX, CLOSEBOX, ENUM, OPENROUND, CLOSEROUND;
+terminal VOID, IF, OR, AND, BREAK, CON, RET, READ, PRINT, SWITCH, CASE, COL, FOR, ELSE, INC, DEC, EQ, NEQ, GT, GTE, LT, LTE;
+terminal NEW, MUL, DIV, MODUL, PLUS, MINUS, QUEST;
 terminal String IDENT;
 terminal Integer NUM, BOOLEAN;
 terminal Character CHAR;
 
-nonterminal Program, ConVarDeclRec, MethodDeclRec, ConstDeclRec, VarDeclRec, Type, ConDecl, typeConstant, ConDeclRec;
+nonterminal Program, DeclsRec, MethodDeclRec, ConstDeclRec, VarDeclRec, Type, ConDecl, typeConstant, ConstDeclMore;
+nonterminal VarDecl, ArrayDecl, VarDeclMore, EnumDecl, EnumFieldDeclRec, EnumFieldDecl, EnumFieldAss, EnumFieldDeclMore;
+nonterminal MethodDecl, MethodReturn, FormPars, Statement, FormParmDecl, FormParmDeclMore;
+nonterminal DesignatorStatement, Designator, Condition, ElseStatement, CondTerm, CondTermMore, CondFact, CondFactMore;
+nonterminal Expr, ExprRet, PrintSecondParam, CaseDeclRec, CaseDecl, ForDesignatorStatement, ForCondition;
+nonterminal StatementRec, ActPars, ExprRec, Relop, Term, AddopRec, Factor, MulopRec, Mulop, Addop;
 
-Program ::= (Program) PROG IDENT ConVarDeclRec OPENCURLY MethodDeclRec CLOSECURLY;
+precedence left ELSE;
 
-ConVarDeclRec ::= 	(ConVarDeclRec_const) ConVarDeclRec ConstDeclRec
-					|
-					(ConVarDeclRec_var) ConVarDeclRec VarDeclRec
-					|
-					(ConVarDeclRec_eps)
-					;
+Program ::= (Program) PROG IDENT DeclsRec OPENCURLY MethodDeclRec CLOSECURLY;
+
+DeclsRec ::= 	(DeclsRec_const) DeclsRec ConstDeclRec
+			|
+			(DeclsRec_var) DeclsRec VarDeclRec
+			|
+			(DeclsRec_enum) DeclsRec EnumDecl
+			|
+			(DeclsRec_epsilon)
+			;
 
 /* const int a = 3; const int y = 2, z = 3, x = 6; */
 
-ConstDeclRec ::=	(ConstDeclRec) CONST Type ConDecl ConDeclRec SEMICOL;
+ConstDeclRec ::=	(ConstDeclRec) CONST Type ConDecl ConstDeclMore SEMICOL;
 
 Type ::= (Type) IDENT;
 
@@ -71,10 +82,226 @@ typeConstant ::=	(typeConstant_num) NUM
 					(typeConstant_bool) BOOLEAN
 					;
 					
-ConDeclRec ::=		(ConDeclRec_comma) COMMA ConDecl ConDeclRec
+ConstDeclMore ::=	(ConstDeclMore_comma) COMMA ConDecl ConstDeclMore
 					|
-					(ConDeclRec_epsilon) 
+					(ConstDeclMore_epsilon) 
 					;
+
+		
+/* int a; int y, z, x[]; */
+
+VarDeclRec ::=		(VarDeclRec) Type VarDecl VarDeclMore SEMICOL;
+
+VarDecl ::=			(VarDecl) IDENT ArrayDecl;
+
+ArrayDecl ::=		(ArrayDecl_array) OPENBOX CLOSEBOX
+					|
+					(ArrayDecl_epsilon)
+					;
+
+VarDeclMore ::=		(VarDeclMore_comma) COMMA VarDecl VarDeclMore
+					|
+					(VarDeclMore_epsilon)
+					;
+
+/* enum a {a = 3, b} */
+
+EnumDecl ::=		(EnumDecl) ENUM IDENT OPENCURLY EnumFieldDeclRec CLOSECURLY;
+
+EnumFieldDeclRec ::= (EnumFieldDeclRec) EnumFieldDecl EnumFieldDeclMore;
+
+EnumFieldDecl ::=	(EnumFieldDecl) IDENT EnumFieldAss;
+
+EnumFieldAss ::=	(EnumFieldAss_ass) ASS NUM
+					|
+					(EnumFieldAss_epsilon)
+					;
+
+EnumFieldDeclMore ::= (EnumFieldDeclMore_comma) COMMA EnumFieldDecl EnumFieldDeclMore
+					  |
+					  (EnumFieldDeclMore_epsRelopilon)
+					  ;
+
+/* int main(){} void test(){} */
+
+MethodDeclRec ::= 	(MethodDeclRec_rec) MethodDeclRec MethodDecl
+					|
+					(MethodDeclRec_epsilon)
+					;
+
+MethodDecl ::=		(MethodDecl) MethodReturn IDENT OPENROUND FormPars CLOSEROUND VarDeclRec OPENCURLY StatementRec CLOSECURLY;
+
+MethodReturn ::=	(MethodReturn_type) Type
+					|
+					(MethodReturn_void) VOID
+					;
+
+FormPars ::=		(FormPars_yes) FormParmDecl FormParmDeclMore
+					|
+					(FormPars_epsilon)
+					;
+
+FormParmDecl ::=	(FormParmDecl) Type IDENT ArrayDecl;
+
+FormParmDeclMore ::= (FormParmDeclMore_comma) COMMA FormParmDecl FormParmDeclMore
+					 |
+					 (FormParmDeclMore_epsilon)
+					 ;
+
+Statement ::=		(Statement_designator) DesignatorStatement SEMICOL
+					|
+					(Statement_if) IF OPENROUND Condition CLOSEROUND Statement ElseStatement
+					|
+					(Statement_break) BREAK SEMICOL
+					|
+					(Statement_continue) CON SEMICOL
+					|
+					(Statement_return) RET ExprRet SEMICOL
+					|
+					(Statement_read) READ OPENROUND Designator CLOSEROUND SEMICOL
+					|
+					(Statement_print) PRINT OPENROUND Expr PrintSecondParam CLOSEROUND SEMICOL
+					|
+					(Statement_switch) SWITCH OPENROUND Expr CLOSEROUND OPENCURLY CaseDeclRec CLOSECURLY
+					|
+					(Statement_for) FOR OPENROUND ForDesignatorStatement SEMICOL ForCondition SEMICOL ForDesignatorStatement CLOSEROUND Statement
+					|
+					(Statement_rec) OPENCURLY StatementRec CLOSECURLY
+					;
+					
+/* bez - i ternarnog*/
+Expr ::=			(Expr_term) Term AddopRec;
+
+Term ::=			(Term) Factor MulopRec;
+
+Factor ::=			(Factor_des) Designator
+					|
+					(Factor_call) Designator OPENROUND ActPars CLOSEROUND
+					|
+					(Factor_num) NUM
+					|
+					(Factor_char) CHAR
+					|
+					(Factor_bool) BOOLEAN
+					|
+					(Factor_new) NEW Type
+					|
+					(Factor_new_array) NEW Type OPENBOX Expr CLOSEBOX
+					|
+					(Factor_expr) OPENROUND Expr CLOSEROUND
+					;
+
+MulopRec ::= 		(MulopRec_yes) MulopRec Mulop Factor
+			 		|
+			  		(MulopRec_epsilon)
+			  		;
+			  		
+Mulop ::=			(Mulop_mul) MUL
+					|
+					(Mulop_div) DIV
+					|
+					(Mulop_modul) MODUL
+					;
+					
+AddopRec ::=		(AddopRec_yes) AddopRec Addop Term
+					|
+					(AddopRec_epsilon)
+					;
+
+Addop ::=			(Addop_plus) PLUS
+					|
+					(Addop_minus) MINUS
+					;
+
+/* sklonio sam Assignop */
+DesignatorStatement ::= (DesignatorStatement_ass) Designator ASS Expr
+						|
+						(DesignatorStatement_call) Designator OPENROUND ActPars CLOSEROUND
+						|
+						(DesignatorStatement_inc) Designator INC
+						|
+						(DesignatorStatement_dec) Designator DEC
+						;
+
+ActPars ::= 		(ActPars_yes) Expr ExprRec
+					|
+					(ActPars_epsilon)
+					;
+
+ExprRec ::=			(ExprRec_yes) COMMA Expr ExprRec
+					|
+					(ExprRec_epsilon)
+					;
+
+Condition ::=		(Condition) CondTerm CondTermMore;
+
+CondTerm ::=		(CondTerm) CondFact CondFactMore;
+
+CondFact ::=		(CondFact_single) Expr
+					|
+					(CondFact_two) Expr Relop Expr
+					;
+
+/* nzm zasto imam warning ovde */
+Relop ::=			(Relop_eq) EQ
+					|
+					(Relop_neq) NEQ
+					|
+					(Relop_gt) GT
+					|
+					(Relop_gte) GTE
+					|
+					(Relop_lt) LT
+					|
+					(Relop_lte) LTE	
+					;				
+
+CondFactMore ::=	(CondFactMore_yes) AND CondFact CondFactMore
+					|
+					(CondFactMore_epsilon)
+					;
+
+CondTermMore ::=	(CondTermMore_yes) OR CondTerm CondTermMore
+					|
+					(CondTermMore_epsiolon)
+					;
+
+ElseStatement ::=	(ElseStatement_yes) ELSE Statement
+					|
+					(ElseStatement_epsilon)
+					;
+
+ExprRet ::=			(ExprRet_yes) Expr SEMICOL
+					|
+					(ExprRet_epsilon)
+					;
+					
+PrintSecondParam ::= (PrintSecondParam_yes) COMMA NUM
+					 |
+					 (PrintSecondParam_epsilon)
+					 ;
+					 
+CaseDeclRec ::= 	 (CaseDeclRec_yes) CaseDecl CaseDeclRec
+					 |
+					 (CaseDeclRec_epsilon)
+					 ;
+
+CaseDecl ::=	(CaseDecl) CASE NUM COL StatementRec;
+				
+ForDesignatorStatement ::= (ForDesignatorStatement_yes) DesignatorStatement
+						   |
+						   (ForDesignatorStatement_epsilon)
+						   ;
+
+ForCondition ::= (ForCondition_yes) Condition
+				 |
+				 (ForCondition_epsilon)
+				 ;
+
+StatementRec ::= (StatementRec_yes) Statement StatementRec
+				 |
+				 (StatementRec_epsilon)
+				 ;
 
 
 

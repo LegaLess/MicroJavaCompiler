@@ -1,6 +1,6 @@
 // generated with ast extension for cup
 // version 0.8
-// 23/1/2026 2:10:43
+// 1/2/2026 1:52:56
 
 
 package src.rs.ac.bg.etf.pp1.ast;
@@ -11,15 +11,15 @@ public class ConstDeclRec implements SyntaxNode {
     private int line;
     private Type Type;
     private ConDecl ConDecl;
-    private ConDeclRec ConDeclRec;
+    private ConstDeclMore ConstDeclMore;
 
-    public ConstDeclRec (Type Type, ConDecl ConDecl, ConDeclRec ConDeclRec) {
+    public ConstDeclRec (Type Type, ConDecl ConDecl, ConstDeclMore ConstDeclMore) {
         this.Type=Type;
         if(Type!=null) Type.setParent(this);
         this.ConDecl=ConDecl;
         if(ConDecl!=null) ConDecl.setParent(this);
-        this.ConDeclRec=ConDeclRec;
-        if(ConDeclRec!=null) ConDeclRec.setParent(this);
+        this.ConstDeclMore=ConstDeclMore;
+        if(ConstDeclMore!=null) ConstDeclMore.setParent(this);
     }
 
     public Type getType() {
@@ -38,12 +38,12 @@ public class ConstDeclRec implements SyntaxNode {
         this.ConDecl=ConDecl;
     }
 
-    public ConDeclRec getConDeclRec() {
-        return ConDeclRec;
+    public ConstDeclMore getConstDeclMore() {
+        return ConstDeclMore;
     }
 
-    public void setConDeclRec(ConDeclRec ConDeclRec) {
-        this.ConDeclRec=ConDeclRec;
+    public void setConstDeclMore(ConstDeclMore ConstDeclMore) {
+        this.ConstDeclMore=ConstDeclMore;
     }
 
     public SyntaxNode getParent() {
@@ -69,20 +69,20 @@ public class ConstDeclRec implements SyntaxNode {
     public void childrenAccept(Visitor visitor) {
         if(Type!=null) Type.accept(visitor);
         if(ConDecl!=null) ConDecl.accept(visitor);
-        if(ConDeclRec!=null) ConDeclRec.accept(visitor);
+        if(ConstDeclMore!=null) ConstDeclMore.accept(visitor);
     }
 
     public void traverseTopDown(Visitor visitor) {
         accept(visitor);
         if(Type!=null) Type.traverseTopDown(visitor);
         if(ConDecl!=null) ConDecl.traverseTopDown(visitor);
-        if(ConDeclRec!=null) ConDeclRec.traverseTopDown(visitor);
+        if(ConstDeclMore!=null) ConstDeclMore.traverseTopDown(visitor);
     }
 
     public void traverseBottomUp(Visitor visitor) {
         if(Type!=null) Type.traverseBottomUp(visitor);
         if(ConDecl!=null) ConDecl.traverseBottomUp(visitor);
-        if(ConDeclRec!=null) ConDeclRec.traverseBottomUp(visitor);
+        if(ConstDeclMore!=null) ConstDeclMore.traverseBottomUp(visitor);
         accept(visitor);
     }
 
@@ -103,8 +103,8 @@ public class ConstDeclRec implements SyntaxNode {
             buffer.append(tab+"  null");
         buffer.append("\n");
 
-        if(ConDeclRec!=null)
-            buffer.append(ConDeclRec.toString("  "+tab));
+        if(ConstDeclMore!=null)
+            buffer.append(ConstDeclMore.toString("  "+tab));
         else
             buffer.append(tab+"  null");
         buffer.append("\n");

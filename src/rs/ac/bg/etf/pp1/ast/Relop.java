@@ -1,11 +1,11 @@
 // generated with ast extension for cup
 // version 0.8
-// 23/1/2026 2:10:43
+// 1/2/2026 1:52:56
 
 
 package src.rs.ac.bg.etf.pp1.ast;
 
-public abstract class ConVarDeclRec implements SyntaxNode {
+public abstract class Relop implements SyntaxNode {
 
     private SyntaxNode parent;
 
