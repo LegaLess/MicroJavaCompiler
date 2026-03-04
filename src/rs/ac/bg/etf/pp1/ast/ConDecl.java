@@ -1,21 +1,21 @@
 // generated with ast extension for cup
 // version 0.8
-// 1/2/2026 1:52:56
+// 4/2/2026 0:13:49
 
 
-package src.rs.ac.bg.etf.pp1.ast;
+package rs.ac.bg.etf.pp1.ast;
 
 public class ConDecl implements SyntaxNode {
 
     private SyntaxNode parent;
     private int line;
     private String I1;
-    private TypeConstant typeConstant;
+    private TypeConstant TypeConstant;
 
-    public ConDecl (String I1, TypeConstant typeConstant) {
+    public ConDecl (String I1, TypeConstant TypeConstant) {
         this.I1=I1;
-        this.typeConstant=typeConstant;
-        if(typeConstant!=null) typeConstant.setParent(this);
+        this.TypeConstant=TypeConstant;
+        if(TypeConstant!=null) TypeConstant.setParent(this);
     }
 
     public String getI1() {
@@ -27,11 +27,11 @@ public class ConDecl implements SyntaxNode {
     }
 
     public TypeConstant getTypeConstant() {
-        return typeConstant;
+        return TypeConstant;
     }
 
-    public void setTypeConstant(TypeConstant typeConstant) {
-        this.typeConstant=typeConstant;
+    public void setTypeConstant(TypeConstant TypeConstant) {
+        this.TypeConstant=TypeConstant;
     }
 
     public SyntaxNode getParent() {
@@ -55,16 +55,16 @@ public class ConDecl implements SyntaxNode {
     }
 
     public void childrenAccept(Visitor visitor) {
-        if(typeConstant!=null) typeConstant.accept(visitor);
+        if(TypeConstant!=null) TypeConstant.accept(visitor);
     }
 
     public void traverseTopDown(Visitor visitor) {
         accept(visitor);
-        if(typeConstant!=null) typeConstant.traverseTopDown(visitor);
+        if(TypeConstant!=null) TypeConstant.traverseTopDown(visitor);
     }
 
     public void traverseBottomUp(Visitor visitor) {
-        if(typeConstant!=null) typeConstant.traverseBottomUp(visitor);
+        if(TypeConstant!=null) TypeConstant.traverseBottomUp(visitor);
         accept(visitor);
     }
 
@@ -76,8 +76,8 @@ public class ConDecl implements SyntaxNode {
         buffer.append(" "+tab+I1);
         buffer.append("\n");
 
-        if(typeConstant!=null)
-            buffer.append(typeConstant.toString("  "+tab));
+        if(TypeConstant!=null)
+            buffer.append(TypeConstant.toString("  "+tab));
         else
             buffer.append(tab+"  null");
         buffer.append("\n");

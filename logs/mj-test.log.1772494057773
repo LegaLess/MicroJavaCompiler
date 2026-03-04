@@ -1,0 +1,37 @@
+INFO  00:27:23,767 - Compiling source file: /home/kolegaless/BitniPodaci/Faks/Cetvrta godina/7. sem/PP1/Projekat/projekat_workspace/MJCompiler/test/program.mj
+INFO  00:27:23,781 - #2 program
+INFO  00:27:23,782 - #45 Keske
+INFO  00:27:23,782 - #5 const
+INFO  00:27:23,782 - #45 int
+INFO  00:27:23,782 - #45 pi
+INFO  00:27:23,782 - #7 =
+INFO  00:27:23,782 - #46 3
+INFO  00:27:23,782 - #6 ;
+INFO  00:27:23,783 - #3 {
+INFO  00:27:23,783 - #4 }
+INFO  00:27:23,784 - Program(
+  ProgName(
+   Keske
+  ) [ProgName]
+  DeclsRec_const(
+    DeclsRec_epsilon(
+    ) [DeclsRec_epsilon]
+    ConstDeclRec(
+      Type(
+       int
+      ) [Type]
+      ConDecl(
+       pi
+        TypeConstant_num(
+         3
+        ) [TypeConstant_num]
+      ) [ConDecl]
+      ConstDeclMore_epsilon(
+      ) [ConstDeclMore_epsilon]
+    ) [ConstDeclRec]
+  ) [DeclsRec_const]
+  MethodDeclRec_epsilon(
+  ) [MethodDeclRec_epsilon]
+) [Program]
+INFO  00:27:23,784 - ===================================
+INFO  00:27:23,784 - Parsiranje uspesno!

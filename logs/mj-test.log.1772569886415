@@ -1,0 +1,144 @@
+INFO  21:30:34,003 - Compiling source file: /home/kolegaless/BitniPodaci/Faks/Cetvrta godina/7. sem/PP1/Projekat/projekat_workspace/MJCompiler/test/program.mj
+INFO  21:30:34,020 - #2 program
+INFO  21:30:34,020 - #45 SemTest
+INFO  21:30:34,020 - #5 const
+INFO  21:30:34,021 - #45 int
+INFO  21:30:34,021 - #45 pi
+INFO  21:30:34,021 - #7 =
+INFO  21:30:34,021 - #46 3
+INFO  21:30:34,021 - #6 ;
+INFO  21:30:34,022 - #45 char
+INFO  21:30:34,022 - #45 x
+INFO  21:30:34,022 - #8 ,
+INFO  21:30:34,022 - #45 y
+INFO  21:30:34,022 - #8 ,
+INFO  21:30:34,022 - #45 z
+INFO  21:30:34,022 - #6 ;
+INFO  21:30:34,022 - #45 int
+INFO  21:30:34,023 - #45 r
+INFO  21:30:34,023 - #9 [
+INFO  21:30:34,023 - #10 ]
+INFO  21:30:34,023 - #6 ;
+INFO  21:30:34,023 - #3 {
+INFO  21:30:34,023 - #14 void
+INFO  21:30:34,023 - #45 main
+INFO  21:30:34,023 - #12 (
+INFO  21:30:34,024 - #13 )
+INFO  21:30:34,024 - #45 int
+INFO  21:30:34,024 - #45 a
+INFO  21:30:34,024 - #8 ,
+INFO  21:30:34,024 - #45 b
+INFO  21:30:34,024 - #9 [
+INFO  21:30:34,024 - #10 ]
+INFO  21:30:34,024 - #6 ;
+INFO  21:30:34,024 - #45 char
+INFO  21:30:34,024 - #45 x
+INFO  21:30:34,025 - #6 ;
+INFO  21:30:34,025 - #3 {
+INFO  21:30:34,025 - #4 }
+INFO  21:30:34,025 - #4 }
+INFO  21:30:34,026 - Program(
+  ProgName(
+   SemTest
+  ) [ProgName]
+  DeclsRec_var(
+    DeclsRec_var(
+      DeclsRec_const(
+        DeclsRec_epsilon(
+        ) [DeclsRec_epsilon]
+        ConstDeclRec(
+          Type(
+           int
+          ) [Type]
+          ConDecl(
+           pi
+            TypeConstant_num(
+             3
+            ) [TypeConstant_num]
+          ) [ConDecl]
+          ConstDeclMore_epsilon(
+          ) [ConstDeclMore_epsilon]
+        ) [ConstDeclRec]
+      ) [DeclsRec_const]
+      VarDeclRec(
+        Type(
+         char
+        ) [Type]
+        VarDecl_primitive(
+         x
+        ) [VarDecl_primitive]
+        VarDeclMore_comma(
+          VarDecl_primitive(
+           y
+          ) [VarDecl_primitive]
+          VarDeclMore_comma(
+            VarDecl_primitive(
+             z
+            ) [VarDecl_primitive]
+            VarDeclMore_epsilon(
+            ) [VarDeclMore_epsilon]
+          ) [VarDeclMore_comma]
+        ) [VarDeclMore_comma]
+      ) [VarDeclRec]
+    ) [DeclsRec_var]
+    VarDeclRec(
+      Type(
+       int
+      ) [Type]
+      VarDecl_array(
+       r
+      ) [VarDecl_array]
+      VarDeclMore_epsilon(
+      ) [VarDeclMore_epsilon]
+    ) [VarDeclRec]
+  ) [DeclsRec_var]
+  MethodDeclRec_rec(
+    MethodDeclRec_epsilon(
+    ) [MethodDeclRec_epsilon]
+    MethodDecl(
+      MethodReturn_void(
+      ) [MethodReturn_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormPars_epsilon(
+      ) [FormPars_epsilon]
+      VarDeclRecMethod_yes(
+        VarDeclRecMethod_yes(
+          VarDeclRecMethod_epsilon(
+          ) [VarDeclRecMethod_epsilon]
+          VarDeclRec(
+            Type(
+             int
+            ) [Type]
+            VarDecl_primitive(
+             a
+            ) [VarDecl_primitive]
+            VarDeclMore_comma(
+              VarDecl_array(
+               b
+              ) [VarDecl_array]
+              VarDeclMore_epsilon(
+              ) [VarDeclMore_epsilon]
+            ) [VarDeclMore_comma]
+          ) [VarDeclRec]
+        ) [VarDeclRecMethod_yes]
+        VarDeclRec(
+          Type(
+           char
+          ) [Type]
+          VarDecl_primitive(
+           x
+          ) [VarDecl_primitive]
+          VarDeclMore_epsilon(
+          ) [VarDeclMore_epsilon]
+        ) [VarDeclRec]
+      ) [VarDeclRecMethod_yes]
+      StatementRec_epsilon(
+      ) [StatementRec_epsilon]
+    ) [MethodDecl]
+  ) [MethodDeclRec_rec]
+) [Program]
+INFO  21:30:34,026 - ===================================
+INFO  21:30:34,030 - ===================================
+INFO  21:30:34,031 - Parsiranje uspesno!

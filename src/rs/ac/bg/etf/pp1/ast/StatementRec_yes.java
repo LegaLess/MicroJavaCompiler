@@ -1,28 +1,20 @@
 // generated with ast extension for cup
 // version 0.8
-// 1/2/2026 1:52:56
+// 4/2/2026 0:13:49
 
 
-package src.rs.ac.bg.etf.pp1.ast;
+package rs.ac.bg.etf.pp1.ast;
 
 public class StatementRec_yes extends StatementRec {
 
-    private Statement Statement;
     private StatementRec StatementRec;
+    private Statement Statement;
 
-    public StatementRec_yes (Statement Statement, StatementRec StatementRec) {
-        this.Statement=Statement;
-        if(Statement!=null) Statement.setParent(this);
+    public StatementRec_yes (StatementRec StatementRec, Statement Statement) {
         this.StatementRec=StatementRec;
         if(StatementRec!=null) StatementRec.setParent(this);
-    }
-
-    public Statement getStatement() {
-        return Statement;
-    }
-
-    public void setStatement(Statement Statement) {
         this.Statement=Statement;
+        if(Statement!=null) Statement.setParent(this);
     }
 
     public StatementRec getStatementRec() {
@@ -33,24 +25,32 @@ public class StatementRec_yes extends StatementRec {
         this.StatementRec=StatementRec;
     }
 
+    public Statement getStatement() {
+        return Statement;
+    }
+
+    public void setStatement(Statement Statement) {
+        this.Statement=Statement;
+    }
+
     public void accept(Visitor visitor) {
         visitor.visit(this);
     }
 
     public void childrenAccept(Visitor visitor) {
-        if(Statement!=null) Statement.accept(visitor);
         if(StatementRec!=null) StatementRec.accept(visitor);
+        if(Statement!=null) Statement.accept(visitor);
     }
 
     public void traverseTopDown(Visitor visitor) {
         accept(visitor);
-        if(Statement!=null) Statement.traverseTopDown(visitor);
         if(StatementRec!=null) StatementRec.traverseTopDown(visitor);
+        if(Statement!=null) Statement.traverseTopDown(visitor);
     }
 
     public void traverseBottomUp(Visitor visitor) {
-        if(Statement!=null) Statement.traverseBottomUp(visitor);
         if(StatementRec!=null) StatementRec.traverseBottomUp(visitor);
+        if(Statement!=null) Statement.traverseBottomUp(visitor);
         accept(visitor);
     }
 
@@ -59,14 +59,14 @@ public class StatementRec_yes extends StatementRec {
         buffer.append(tab);
         buffer.append("StatementRec_yes(\n");
 
-        if(Statement!=null)
-            buffer.append(Statement.toString("  "+tab));
+        if(StatementRec!=null)
+            buffer.append(StatementRec.toString("  "+tab));
         else
             buffer.append(tab+"  null");
         buffer.append("\n");
 
-        if(StatementRec!=null)
-            buffer.append(StatementRec.toString("  "+tab));
+        if(Statement!=null)
+            buffer.append(Statement.toString("  "+tab));
         else
             buffer.append(tab+"  null");
         buffer.append("\n");

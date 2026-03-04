@@ -27,11 +27,16 @@ import java_cup.runtime.Symbol;
 
 %%
 
+"//" 				{ yybegin(COMMENT); }
+<COMMENT> . 		{ yybegin(COMMENT); }
+<COMMENT> \r?\n 	{ yybegin(YYINITIAL); }
+
 " "		{}
 "\b"	{}
 "\t"	{}
 "\r\n"	{}
 "\f"	{}
+"\n"	{}
 
 "program" 	{ return new_symbol(sym.PROG, yytext()); }
 "break" 	{ return new_symbol(sym.BREAK, yytext()); }
@@ -50,9 +55,6 @@ import java_cup.runtime.Symbol;
 "switch" 	{ return new_symbol(sym.SWITCH, yytext()); }
 "case" 		{ return new_symbol(sym.CASE, yytext()); }
 
-"//"				{ yybegin(COMMENT); }
-<COMMENT> "\r\n"	{ yybegin(YYINITIAL); }
-<COMMENT> .			{ yybegin(COMMENT); }
 
 [0-9]+ 						  { return new_symbol(sym.NUM, new Integer(yytext())); }
 "'"."'"						  { return new_symbol(sym.CHAR, new Character(yytext().charAt(1))); }

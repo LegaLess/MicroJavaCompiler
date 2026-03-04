@@ -1,0 +1,87 @@
+INFO  01:24:05,365 - Compiling source file: /home/kolegaless/BitniPodaci/Faks/Cetvrta godina/7. sem/PP1/Projekat/projekat_workspace/MJCompiler/test/program.mj
+INFO  01:24:05,380 - #2 program
+INFO  01:24:05,380 - #45 Keske
+INFO  01:24:05,380 - #45 int
+INFO  01:24:05,381 - #45 pi
+INFO  01:24:05,381 - #8 ,
+INFO  01:24:05,381 - #45 sex
+INFO  01:24:05,382 - #8 ,
+INFO  01:24:05,382 - #45 kozomara
+INFO  01:24:05,382 - #6 ;
+INFO  01:24:05,382 - #3 {
+INFO  01:24:05,382 - #14 void
+INFO  01:24:05,383 - #45 main
+INFO  01:24:05,383 - #12 (
+INFO  01:24:05,383 - #13 )
+INFO  01:24:05,383 - #45 int
+INFO  01:24:05,383 - #45 x
+INFO  01:24:05,383 - #6 ;
+INFO  01:24:05,383 - #3 {
+INFO  01:24:05,383 - #4 }
+INFO  01:24:05,384 - #4 }
+INFO  01:24:05,384 - Program(
+  ProgName(
+   Keske
+  ) [ProgName]
+  DeclsRec_var(
+    DeclsRec_epsilon(
+    ) [DeclsRec_epsilon]
+    VarDeclRec(
+      Type(
+       int
+      ) [Type]
+      VarDecl(
+       pi
+        ArrayDecl_epsilon(
+        ) [ArrayDecl_epsilon]
+      ) [VarDecl]
+      VarDeclMore_comma(
+        VarDecl(
+         sex
+          ArrayDecl_epsilon(
+          ) [ArrayDecl_epsilon]
+        ) [VarDecl]
+        VarDeclMore_comma(
+          VarDecl(
+           kozomara
+            ArrayDecl_epsilon(
+            ) [ArrayDecl_epsilon]
+          ) [VarDecl]
+          VarDeclMore_epsilon(
+          ) [VarDeclMore_epsilon]
+        ) [VarDeclMore_comma]
+      ) [VarDeclMore_comma]
+    ) [VarDeclRec]
+  ) [DeclsRec_var]
+  MethodDeclRec_rec(
+    MethodDeclRec_epsilon(
+    ) [MethodDeclRec_epsilon]
+    MethodDecl(
+      MethodReturn_void(
+      ) [MethodReturn_void]
+     main
+      FormPars_epsilon(
+      ) [FormPars_epsilon]
+      VarDeclRecMethod_yes(
+        VarDeclRecMethod_epsilon(
+        ) [VarDeclRecMethod_epsilon]
+        VarDeclRec(
+          Type(
+           int
+          ) [Type]
+          VarDecl(
+           x
+            ArrayDecl_epsilon(
+            ) [ArrayDecl_epsilon]
+          ) [VarDecl]
+          VarDeclMore_epsilon(
+          ) [VarDeclMore_epsilon]
+        ) [VarDeclRec]
+      ) [VarDeclRecMethod_yes]
+      StatementRec_epsilon(
+      ) [StatementRec_epsilon]
+    ) [MethodDecl]
+  ) [MethodDeclRec_rec]
+) [Program]
+INFO  01:24:05,385 - ===================================
+INFO  01:24:05,385 - Parsiranje uspesno!

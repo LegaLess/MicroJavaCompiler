@@ -1,32 +1,33 @@
 // generated with ast extension for cup
 // version 0.8
-// 1/2/2026 1:52:56
+// 4/2/2026 0:13:49
 
 
-package src.rs.ac.bg.etf.pp1.ast;
+package rs.ac.bg.etf.pp1.ast;
 
 public class Program implements SyntaxNode {
 
     private SyntaxNode parent;
     private int line;
-    private String I1;
+    private ProgName ProgName;
     private DeclsRec DeclsRec;
     private MethodDeclRec MethodDeclRec;
 
-    public Program (String I1, DeclsRec DeclsRec, MethodDeclRec MethodDeclRec) {
-        this.I1=I1;
+    public Program (ProgName ProgName, DeclsRec DeclsRec, MethodDeclRec MethodDeclRec) {
+        this.ProgName=ProgName;
+        if(ProgName!=null) ProgName.setParent(this);
         this.DeclsRec=DeclsRec;
         if(DeclsRec!=null) DeclsRec.setParent(this);
         this.MethodDeclRec=MethodDeclRec;
         if(MethodDeclRec!=null) MethodDeclRec.setParent(this);
     }
 
-    public String getI1() {
-        return I1;
+    public ProgName getProgName() {
+        return ProgName;
     }
 
-    public void setI1(String I1) {
-        this.I1=I1;
+    public void setProgName(ProgName ProgName) {
+        this.ProgName=ProgName;
     }
 
     public DeclsRec getDeclsRec() {
@@ -66,17 +67,20 @@ public class Program implements SyntaxNode {
     }
 
     public void childrenAccept(Visitor visitor) {
+        if(ProgName!=null) ProgName.accept(visitor);
         if(DeclsRec!=null) DeclsRec.accept(visitor);
         if(MethodDeclRec!=null) MethodDeclRec.accept(visitor);
     }
 
     public void traverseTopDown(Visitor visitor) {
         accept(visitor);
+        if(ProgName!=null) ProgName.traverseTopDown(visitor);
         if(DeclsRec!=null) DeclsRec.traverseTopDown(visitor);
         if(MethodDeclRec!=null) MethodDeclRec.traverseTopDown(visitor);
     }
 
     public void traverseBottomUp(Visitor visitor) {
+        if(ProgName!=null) ProgName.traverseBottomUp(visitor);
         if(DeclsRec!=null) DeclsRec.traverseBottomUp(visitor);
         if(MethodDeclRec!=null) MethodDeclRec.traverseBottomUp(visitor);
         accept(visitor);
@@ -87,7 +91,10 @@ public class Program implements SyntaxNode {
         buffer.append(tab);
         buffer.append("Program(\n");
 
-        buffer.append(" "+tab+I1);
+        if(ProgName!=null)
+            buffer.append(ProgName.toString("  "+tab));
+        else
+            buffer.append(tab+"  null");
         buffer.append("\n");
 
         if(DeclsRec!=null)

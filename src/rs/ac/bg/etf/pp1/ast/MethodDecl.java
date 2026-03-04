@@ -1,28 +1,29 @@
 // generated with ast extension for cup
 // version 0.8
-// 1/2/2026 1:52:56
+// 4/2/2026 0:13:49
 
 
-package src.rs.ac.bg.etf.pp1.ast;
+package rs.ac.bg.etf.pp1.ast;
 
 public class MethodDecl implements SyntaxNode {
 
     private SyntaxNode parent;
     private int line;
     private MethodReturn MethodReturn;
-    private String I2;
+    private MethodName MethodName;
     private FormPars FormPars;
-    private VarDeclRec VarDeclRec;
+    private VarDeclRecMethod VarDeclRecMethod;
     private StatementRec StatementRec;
 
-    public MethodDecl (MethodReturn MethodReturn, String I2, FormPars FormPars, VarDeclRec VarDeclRec, StatementRec StatementRec) {
+    public MethodDecl (MethodReturn MethodReturn, MethodName MethodName, FormPars FormPars, VarDeclRecMethod VarDeclRecMethod, StatementRec StatementRec) {
         this.MethodReturn=MethodReturn;
         if(MethodReturn!=null) MethodReturn.setParent(this);
-        this.I2=I2;
+        this.MethodName=MethodName;
+        if(MethodName!=null) MethodName.setParent(this);
         this.FormPars=FormPars;
         if(FormPars!=null) FormPars.setParent(this);
-        this.VarDeclRec=VarDeclRec;
-        if(VarDeclRec!=null) VarDeclRec.setParent(this);
+        this.VarDeclRecMethod=VarDeclRecMethod;
+        if(VarDeclRecMethod!=null) VarDeclRecMethod.setParent(this);
         this.StatementRec=StatementRec;
         if(StatementRec!=null) StatementRec.setParent(this);
     }
@@ -35,12 +36,12 @@ public class MethodDecl implements SyntaxNode {
         this.MethodReturn=MethodReturn;
     }
 
-    public String getI2() {
-        return I2;
+    public MethodName getMethodName() {
+        return MethodName;
     }
 
-    public void setI2(String I2) {
-        this.I2=I2;
+    public void setMethodName(MethodName MethodName) {
+        this.MethodName=MethodName;
     }
 
     public FormPars getFormPars() {
@@ -51,12 +52,12 @@ public class MethodDecl implements SyntaxNode {
         this.FormPars=FormPars;
     }
 
-    public VarDeclRec getVarDeclRec() {
-        return VarDeclRec;
+    public VarDeclRecMethod getVarDeclRecMethod() {
+        return VarDeclRecMethod;
     }
 
-    public void setVarDeclRec(VarDeclRec VarDeclRec) {
-        this.VarDeclRec=VarDeclRec;
+    public void setVarDeclRecMethod(VarDeclRecMethod VarDeclRecMethod) {
+        this.VarDeclRecMethod=VarDeclRecMethod;
     }
 
     public StatementRec getStatementRec() {
@@ -89,23 +90,26 @@ public class MethodDecl implements SyntaxNode {
 
     public void childrenAccept(Visitor visitor) {
         if(MethodReturn!=null) MethodReturn.accept(visitor);
+        if(MethodName!=null) MethodName.accept(visitor);
         if(FormPars!=null) FormPars.accept(visitor);
-        if(VarDeclRec!=null) VarDeclRec.accept(visitor);
+        if(VarDeclRecMethod!=null) VarDeclRecMethod.accept(visitor);
         if(StatementRec!=null) StatementRec.accept(visitor);
     }
 
     public void traverseTopDown(Visitor visitor) {
         accept(visitor);
         if(MethodReturn!=null) MethodReturn.traverseTopDown(visitor);
+        if(MethodName!=null) MethodName.traverseTopDown(visitor);
         if(FormPars!=null) FormPars.traverseTopDown(visitor);
-        if(VarDeclRec!=null) VarDeclRec.traverseTopDown(visitor);
+        if(VarDeclRecMethod!=null) VarDeclRecMethod.traverseTopDown(visitor);
         if(StatementRec!=null) StatementRec.traverseTopDown(visitor);
     }
 
     public void traverseBottomUp(Visitor visitor) {
         if(MethodReturn!=null) MethodReturn.traverseBottomUp(visitor);
+        if(MethodName!=null) MethodName.traverseBottomUp(visitor);
         if(FormPars!=null) FormPars.traverseBottomUp(visitor);
-        if(VarDeclRec!=null) VarDeclRec.traverseBottomUp(visitor);
+        if(VarDeclRecMethod!=null) VarDeclRecMethod.traverseBottomUp(visitor);
         if(StatementRec!=null) StatementRec.traverseBottomUp(visitor);
         accept(visitor);
     }
@@ -121,7 +125,10 @@ public class MethodDecl implements SyntaxNode {
             buffer.append(tab+"  null");
         buffer.append("\n");
 
-        buffer.append(" "+tab+I2);
+        if(MethodName!=null)
+            buffer.append(MethodName.toString("  "+tab));
+        else
+            buffer.append(tab+"  null");
         buffer.append("\n");
 
         if(FormPars!=null)
@@ -130,8 +137,8 @@ public class MethodDecl implements SyntaxNode {
             buffer.append(tab+"  null");
         buffer.append("\n");
 
-        if(VarDeclRec!=null)
-            buffer.append(VarDeclRec.toString("  "+tab));
+        if(VarDeclRecMethod!=null)
+            buffer.append(VarDeclRecMethod.toString("  "+tab));
         else
             buffer.append(tab+"  null");
         buffer.append("\n");

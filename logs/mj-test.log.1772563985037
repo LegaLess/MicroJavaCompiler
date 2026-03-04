@@ -1,0 +1,59 @@
+INFO  19:52:57,095 - Compiling source file: /home/kolegaless/BitniPodaci/Faks/Cetvrta godina/7. sem/PP1/Projekat/projekat_workspace/MJCompiler/test/program.mj
+INFO  19:52:57,110 - #2 program
+INFO  19:52:57,110 - #45 SemTest
+INFO  19:52:57,110 - #5 const
+INFO  19:52:57,110 - #45 bool
+INFO  19:52:57,111 - #45 pi
+INFO  19:52:57,111 - #7 =
+INFO  19:52:57,111 - #46 3
+INFO  19:52:57,111 - #6 ;
+INFO  19:52:57,111 - #3 {
+INFO  19:52:57,112 - #14 void
+INFO  19:52:57,112 - #45 main
+INFO  19:52:57,112 - #12 (
+INFO  19:52:57,112 - #13 )
+INFO  19:52:57,112 - #3 {
+INFO  19:52:57,113 - #4 }
+INFO  19:52:57,113 - #4 }
+INFO  19:52:57,114 - Program(
+  ProgName(
+   SemTest
+  ) [ProgName]
+  DeclsRec_const(
+    DeclsRec_epsilon(
+    ) [DeclsRec_epsilon]
+    ConstDeclRec(
+      Type(
+       bool
+      ) [Type]
+      ConDecl(
+       pi
+        TypeConstant_num(
+         3
+        ) [TypeConstant_num]
+      ) [ConDecl]
+      ConstDeclMore_epsilon(
+      ) [ConstDeclMore_epsilon]
+    ) [ConstDeclRec]
+  ) [DeclsRec_const]
+  MethodDeclRec_rec(
+    MethodDeclRec_epsilon(
+    ) [MethodDeclRec_epsilon]
+    MethodDecl(
+      MethodReturn_void(
+      ) [MethodReturn_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormPars_epsilon(
+      ) [FormPars_epsilon]
+      VarDeclRecMethod_epsilon(
+      ) [VarDeclRecMethod_epsilon]
+      StatementRec_epsilon(
+      ) [StatementRec_epsilon]
+    ) [MethodDecl]
+  ) [MethodDeclRec_rec]
+) [Program]
+INFO  19:52:57,114 - ===================================
+INFO  19:52:57,117 - ===================================
+INFO  19:52:57,117 - Parsiranje uspesno!

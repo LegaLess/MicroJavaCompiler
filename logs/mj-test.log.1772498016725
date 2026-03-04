@@ -1,0 +1,209 @@
+INFO  01:32:06,416 - Compiling source file: /home/kolegaless/BitniPodaci/Faks/Cetvrta godina/7. sem/PP1/Projekat/projekat_workspace/MJCompiler/test/program.mj
+INFO  01:32:06,432 - #2 program
+INFO  01:32:06,432 - #45 Keske
+INFO  01:32:06,432 - #45 int
+INFO  01:32:06,432 - #45 pi
+INFO  01:32:06,433 - #8 ,
+INFO  01:32:06,433 - #45 sex
+INFO  01:32:06,433 - #8 ,
+INFO  01:32:06,433 - #45 kozomara
+INFO  01:32:06,433 - #6 ;
+INFO  01:32:06,434 - #5 const
+INFO  01:32:06,434 - #45 char
+INFO  01:32:06,434 - #45 x
+INFO  01:32:06,434 - #7 =
+INFO  01:32:06,434 - #48 x
+INFO  01:32:06,434 - #6 ;
+INFO  01:32:06,435 - #5 const
+INFO  01:32:06,435 - #45 int
+INFO  01:32:06,435 - #45 jedan
+INFO  01:32:06,435 - #7 =
+INFO  01:32:06,435 - #46 1
+INFO  01:32:06,435 - #6 ;
+INFO  01:32:06,435 - #3 {
+INFO  01:32:06,435 - #14 void
+INFO  01:32:06,436 - #45 main
+INFO  01:32:06,436 - #12 (
+INFO  01:32:06,436 - #13 )
+INFO  01:32:06,436 - #45 int
+INFO  01:32:06,436 - #45 bodovi
+INFO  01:32:06,436 - #6 ;
+INFO  01:32:06,436 - #3 {
+INFO  01:32:06,436 - #45 pi
+INFO  01:32:06,436 - #7 =
+INFO  01:32:06,437 - #46 2
+INFO  01:32:06,437 - #6 ;
+INFO  01:32:06,438 - #45 pi
+INFO  01:32:06,438 - #29 --
+INFO  01:32:06,438 - #6 ;
+INFO  01:32:06,439 - #22 print
+INFO  01:32:06,439 - #12 (
+INFO  01:32:06,439 - #45 bodovi
+INFO  01:32:06,439 - #13 )
+INFO  01:32:06,439 - #6 ;
+INFO  01:32:06,439 - #4 }
+INFO  01:32:06,439 - #4 }
+INFO  01:32:06,441 - Program(
+  ProgName(
+   Keske
+  ) [ProgName]
+  DeclsRec_const(
+    DeclsRec_const(
+      DeclsRec_var(
+        DeclsRec_epsilon(
+        ) [DeclsRec_epsilon]
+        VarDeclRec(
+          Type(
+           int
+          ) [Type]
+          VarDecl(
+           pi
+            ArrayDecl_epsilon(
+            ) [ArrayDecl_epsilon]
+          ) [VarDecl]
+          VarDeclMore_comma(
+            VarDecl(
+             sex
+              ArrayDecl_epsilon(
+              ) [ArrayDecl_epsilon]
+            ) [VarDecl]
+            VarDeclMore_comma(
+              VarDecl(
+               kozomara
+                ArrayDecl_epsilon(
+                ) [ArrayDecl_epsilon]
+              ) [VarDecl]
+              VarDeclMore_epsilon(
+              ) [VarDeclMore_epsilon]
+            ) [VarDeclMore_comma]
+          ) [VarDeclMore_comma]
+        ) [VarDeclRec]
+      ) [DeclsRec_var]
+      ConstDeclRec(
+        Type(
+         char
+        ) [Type]
+        ConDecl(
+         x
+          TypeConstant_char(
+           x
+          ) [TypeConstant_char]
+        ) [ConDecl]
+        ConstDeclMore_epsilon(
+        ) [ConstDeclMore_epsilon]
+      ) [ConstDeclRec]
+    ) [DeclsRec_const]
+    ConstDeclRec(
+      Type(
+       int
+      ) [Type]
+      ConDecl(
+       jedan
+        TypeConstant_num(
+         1
+        ) [TypeConstant_num]
+      ) [ConDecl]
+      ConstDeclMore_epsilon(
+      ) [ConstDeclMore_epsilon]
+    ) [ConstDeclRec]
+  ) [DeclsRec_const]
+  MethodDeclRec_rec(
+    MethodDeclRec_epsilon(
+    ) [MethodDeclRec_epsilon]
+    MethodDecl(
+      MethodReturn_void(
+      ) [MethodReturn_void]
+     main
+      FormPars_epsilon(
+      ) [FormPars_epsilon]
+      VarDeclRecMethod_yes(
+        VarDeclRecMethod_epsilon(
+        ) [VarDeclRecMethod_epsilon]
+        VarDeclRec(
+          Type(
+           int
+          ) [Type]
+          VarDecl(
+           bodovi
+            ArrayDecl_epsilon(
+            ) [ArrayDecl_epsilon]
+          ) [VarDecl]
+          VarDeclMore_epsilon(
+          ) [VarDeclMore_epsilon]
+        ) [VarDeclRec]
+      ) [VarDeclRecMethod_yes]
+      StatementRec_yes(
+        StatementRec_yes(
+          StatementRec_yes(
+            StatementRec_epsilon(
+            ) [StatementRec_epsilon]
+            Statement_designator(
+              DesignatorStatement_ass(
+                Designator(
+                 pi
+                  DesignatorRec_epsilon(
+                  ) [DesignatorRec_epsilon]
+                ) [Designator]
+                Assignop(
+                ) [Assignop]
+                Expr_nonternary(
+                  NonTernaryExpr(
+                    Term(
+                      MulopRec_factor(
+                        Factor(
+                          UnaryMinus_epsilon(
+                          ) [UnaryMinus_epsilon]
+                          Factor_num(
+                           2
+                          ) [Factor_num]
+                        ) [Factor]
+                      ) [MulopRec_factor]
+                    ) [Term]
+                    AddopRec_epsilon(
+                    ) [AddopRec_epsilon]
+                  ) [NonTernaryExpr]
+                ) [Expr_nonternary]
+              ) [DesignatorStatement_ass]
+            ) [Statement_designator]
+          ) [StatementRec_yes]
+          Statement_designator(
+            DesignatorStatement_dec(
+              Designator(
+               pi
+                DesignatorRec_epsilon(
+                ) [DesignatorRec_epsilon]
+              ) [Designator]
+            ) [DesignatorStatement_dec]
+          ) [Statement_designator]
+        ) [StatementRec_yes]
+        Statement_print(
+          Expr_nonternary(
+            NonTernaryExpr(
+              Term(
+                MulopRec_factor(
+                  Factor(
+                    UnaryMinus_epsilon(
+                    ) [UnaryMinus_epsilon]
+                    Factor_des(
+                      Designator(
+                       bodovi
+                        DesignatorRec_epsilon(
+                        ) [DesignatorRec_epsilon]
+                      ) [Designator]
+                    ) [Factor_des]
+                  ) [Factor]
+                ) [MulopRec_factor]
+              ) [Term]
+              AddopRec_epsilon(
+              ) [AddopRec_epsilon]
+            ) [NonTernaryExpr]
+          ) [Expr_nonternary]
+          PrintSecondParam_epsilon(
+          ) [PrintSecondParam_epsilon]
+        ) [Statement_print]
+      ) [StatementRec_yes]
+    ) [MethodDecl]
+  ) [MethodDeclRec_rec]
+) [Program]
+INFO  01:32:06,441 - ===================================
+INFO  01:32:06,441 - Parsiranje uspesno!

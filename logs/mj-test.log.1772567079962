@@ -1,0 +1,84 @@
+INFO  20:44:15,913 - Compiling source file: /home/kolegaless/BitniPodaci/Faks/Cetvrta godina/7. sem/PP1/Projekat/projekat_workspace/MJCompiler/test/program.mj
+INFO  20:44:15,929 - #2 program
+INFO  20:44:15,929 - #45 SemTest
+INFO  20:44:15,929 - #5 const
+INFO  20:44:15,930 - #45 int
+INFO  20:44:15,930 - #45 pi
+INFO  20:44:15,930 - #7 =
+INFO  20:44:15,930 - #48 c
+INFO  20:44:15,930 - #6 ;
+INFO  20:44:15,931 - #45 char
+INFO  20:44:15,931 - #45 x
+INFO  20:44:15,931 - #8 ,
+INFO  20:44:15,931 - #45 y
+INFO  20:44:15,931 - #9 [
+INFO  20:44:15,931 - #10 ]
+INFO  20:44:15,931 - #6 ;
+INFO  20:44:15,932 - #3 {
+INFO  20:44:15,932 - #14 void
+INFO  20:44:15,932 - #45 main
+INFO  20:44:15,933 - #12 (
+INFO  20:44:15,933 - #13 )
+INFO  20:44:15,933 - #3 {
+INFO  20:44:15,933 - #4 }
+INFO  20:44:15,934 - #4 }
+INFO  20:44:15,935 - Program(
+  ProgName(
+   SemTest
+  ) [ProgName]
+  DeclsRec_var(
+    DeclsRec_const(
+      DeclsRec_epsilon(
+      ) [DeclsRec_epsilon]
+      ConstDeclRec(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         pi
+          TypeConstant_char(
+           c
+          ) [TypeConstant_char]
+        ) [ConDecl]
+        ConstDeclMore_epsilon(
+        ) [ConstDeclMore_epsilon]
+      ) [ConstDeclRec]
+    ) [DeclsRec_const]
+    VarDeclRec(
+      Type(
+       char
+      ) [Type]
+      VarDecl_primitive(
+       x
+      ) [VarDecl_primitive]
+      VarDeclMore_comma(
+        VarDecl_array(
+         y
+        ) [VarDecl_array]
+        VarDeclMore_epsilon(
+        ) [VarDeclMore_epsilon]
+      ) [VarDeclMore_comma]
+    ) [VarDeclRec]
+  ) [DeclsRec_var]
+  MethodDeclRec_rec(
+    MethodDeclRec_epsilon(
+    ) [MethodDeclRec_epsilon]
+    MethodDecl(
+      MethodReturn_void(
+      ) [MethodReturn_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormPars_epsilon(
+      ) [FormPars_epsilon]
+      VarDeclRecMethod_epsilon(
+      ) [VarDeclRecMethod_epsilon]
+      StatementRec_epsilon(
+      ) [StatementRec_epsilon]
+    ) [MethodDecl]
+  ) [MethodDeclRec_rec]
+) [Program]
+INFO  20:44:15,935 - ===================================
+ERROR 20:44:15,938 - Pogresan tip konstante  na liniji 3
+INFO  20:44:15,938 - ===================================
+ERROR 20:44:15,939 - Parsiranje NIJE uspesno

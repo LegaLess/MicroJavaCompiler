@@ -1,0 +1,156 @@
+INFO  01:31:23,157 - Compiling source file: /home/kolegaless/BitniPodaci/Faks/Cetvrta godina/7. sem/PP1/Projekat/projekat_workspace/MJCompiler/test/program.mj
+INFO  01:31:23,173 - #2 program
+INFO  01:31:23,173 - #45 Keske
+INFO  01:31:23,173 - #45 int
+INFO  01:31:23,173 - #45 pi
+INFO  01:31:23,173 - #8 ,
+INFO  01:31:23,174 - #45 sex
+INFO  01:31:23,174 - #8 ,
+INFO  01:31:23,174 - #45 kozomara
+INFO  01:31:23,174 - #6 ;
+INFO  01:31:23,175 - #5 const
+INFO  01:31:23,175 - #45 char
+INFO  01:31:23,175 - #45 x
+INFO  01:31:23,175 - #7 =
+INFO  01:31:23,175 - #48 x
+INFO  01:31:23,175 - #6 ;
+INFO  01:31:23,176 - #3 {
+INFO  01:31:23,176 - #14 void
+INFO  01:31:23,176 - #45 main
+INFO  01:31:23,177 - #12 (
+INFO  01:31:23,177 - #13 )
+INFO  01:31:23,177 - #45 int
+INFO  01:31:23,177 - #45 bodovi
+INFO  01:31:23,177 - #6 ;
+INFO  01:31:23,177 - #3 {
+INFO  01:31:23,178 - #45 pi
+INFO  01:31:23,178 - #7 =
+INFO  01:31:23,178 - #46 2
+INFO  01:31:23,179 - #6 ;
+INFO  01:31:23,180 - #45 pi
+INFO  01:31:23,180 - #29 --
+INFO  01:31:23,180 - #6 ;
+INFO  01:31:23,180 - #4 }
+INFO  01:31:23,180 - #4 }
+INFO  01:31:23,182 - Program(
+  ProgName(
+   Keske
+  ) [ProgName]
+  DeclsRec_const(
+    DeclsRec_var(
+      DeclsRec_epsilon(
+      ) [DeclsRec_epsilon]
+      VarDeclRec(
+        Type(
+         int
+        ) [Type]
+        VarDecl(
+         pi
+          ArrayDecl_epsilon(
+          ) [ArrayDecl_epsilon]
+        ) [VarDecl]
+        VarDeclMore_comma(
+          VarDecl(
+           sex
+            ArrayDecl_epsilon(
+            ) [ArrayDecl_epsilon]
+          ) [VarDecl]
+          VarDeclMore_comma(
+            VarDecl(
+             kozomara
+              ArrayDecl_epsilon(
+              ) [ArrayDecl_epsilon]
+            ) [VarDecl]
+            VarDeclMore_epsilon(
+            ) [VarDeclMore_epsilon]
+          ) [VarDeclMore_comma]
+        ) [VarDeclMore_comma]
+      ) [VarDeclRec]
+    ) [DeclsRec_var]
+    ConstDeclRec(
+      Type(
+       char
+      ) [Type]
+      ConDecl(
+       x
+        TypeConstant_char(
+         x
+        ) [TypeConstant_char]
+      ) [ConDecl]
+      ConstDeclMore_epsilon(
+      ) [ConstDeclMore_epsilon]
+    ) [ConstDeclRec]
+  ) [DeclsRec_const]
+  MethodDeclRec_rec(
+    MethodDeclRec_epsilon(
+    ) [MethodDeclRec_epsilon]
+    MethodDecl(
+      MethodReturn_void(
+      ) [MethodReturn_void]
+     main
+      FormPars_epsilon(
+      ) [FormPars_epsilon]
+      VarDeclRecMethod_yes(
+        VarDeclRecMethod_epsilon(
+        ) [VarDeclRecMethod_epsilon]
+        VarDeclRec(
+          Type(
+           int
+          ) [Type]
+          VarDecl(
+           bodovi
+            ArrayDecl_epsilon(
+            ) [ArrayDecl_epsilon]
+          ) [VarDecl]
+          VarDeclMore_epsilon(
+          ) [VarDeclMore_epsilon]
+        ) [VarDeclRec]
+      ) [VarDeclRecMethod_yes]
+      StatementRec_yes(
+        StatementRec_yes(
+          StatementRec_epsilon(
+          ) [StatementRec_epsilon]
+          Statement_designator(
+            DesignatorStatement_ass(
+              Designator(
+               pi
+                DesignatorRec_epsilon(
+                ) [DesignatorRec_epsilon]
+              ) [Designator]
+              Assignop(
+              ) [Assignop]
+              Expr_nonternary(
+                NonTernaryExpr(
+                  Term(
+                    MulopRec_factor(
+                      Factor(
+                        UnaryMinus_epsilon(
+                        ) [UnaryMinus_epsilon]
+                        Factor_num(
+                         2
+                        ) [Factor_num]
+                      ) [Factor]
+                    ) [MulopRec_factor]
+                  ) [Term]
+                  AddopRec_epsilon(
+                  ) [AddopRec_epsilon]
+                ) [NonTernaryExpr]
+              ) [Expr_nonternary]
+            ) [DesignatorStatement_ass]
+          ) [Statement_designator]
+        ) [StatementRec_yes]
+        Statement_designator(
+          DesignatorStatement_dec(
+            Designator(
+             pi
+              DesignatorRec_epsilon(
+              ) [DesignatorRec_epsilon]
+            ) [Designator]
+          ) [DesignatorStatement_dec]
+        ) [Statement_designator]
+      ) [StatementRec_yes]
+    ) [MethodDecl]
+  ) [MethodDeclRec_rec]
+) [Program]
+INFO  01:31:23,182 - ===================================
+INFO  01:31:23,182 - Parsiranje uspesno!

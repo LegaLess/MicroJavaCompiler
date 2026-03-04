@@ -1,0 +1,81 @@
+INFO  20:25:28,384 - Compiling source file: /home/kolegaless/BitniPodaci/Faks/Cetvrta godina/7. sem/PP1/Projekat/projekat_workspace/MJCompiler/test/program.mj
+INFO  20:25:28,402 - #2 program
+INFO  20:25:28,403 - #45 SemTest
+INFO  20:25:28,403 - #5 const
+INFO  20:25:28,403 - #45 int
+INFO  20:25:28,403 - #45 pi
+INFO  20:25:28,403 - #7 =
+INFO  20:25:28,403 - #47 0
+INFO  20:25:28,403 - #6 ;
+INFO  20:25:28,404 - #5 const
+INFO  20:25:28,404 - #45 int
+INFO  20:25:28,404 - #45 x
+INFO  20:25:28,404 - #7 =
+INFO  20:25:28,404 - #46 10
+INFO  20:25:28,404 - #6 ;
+INFO  20:25:28,404 - #3 {
+INFO  20:25:28,405 - #14 void
+INFO  20:25:28,405 - #45 main
+INFO  20:25:28,405 - #12 (
+INFO  20:25:28,405 - #13 )
+INFO  20:25:28,406 - #3 {
+INFO  20:25:28,406 - #4 }
+INFO  20:25:28,406 - #4 }
+INFO  20:25:28,407 - Program(
+  ProgName(
+   SemTest
+  ) [ProgName]
+  DeclsRec_const(
+    DeclsRec_const(
+      DeclsRec_epsilon(
+      ) [DeclsRec_epsilon]
+      ConstDeclRec(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         pi
+          TypeConstant_bool(
+           0
+          ) [TypeConstant_bool]
+        ) [ConDecl]
+        ConstDeclMore_epsilon(
+        ) [ConstDeclMore_epsilon]
+      ) [ConstDeclRec]
+    ) [DeclsRec_const]
+    ConstDeclRec(
+      Type(
+       int
+      ) [Type]
+      ConDecl(
+       x
+        TypeConstant_num(
+         10
+        ) [TypeConstant_num]
+      ) [ConDecl]
+      ConstDeclMore_epsilon(
+      ) [ConstDeclMore_epsilon]
+    ) [ConstDeclRec]
+  ) [DeclsRec_const]
+  MethodDeclRec_rec(
+    MethodDeclRec_epsilon(
+    ) [MethodDeclRec_epsilon]
+    MethodDecl(
+      MethodReturn_void(
+      ) [MethodReturn_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormPars_epsilon(
+      ) [FormPars_epsilon]
+      VarDeclRecMethod_epsilon(
+      ) [VarDeclRecMethod_epsilon]
+      StatementRec_epsilon(
+      ) [StatementRec_epsilon]
+    ) [MethodDecl]
+  ) [MethodDeclRec_rec]
+) [Program]
+INFO  20:25:28,407 - ===================================
+ERROR 20:25:28,411 - Pogresan tip konstante  na liniji 3
+INFO  20:25:28,411 - ===================================
+ERROR 20:25:28,412 - Parsiranje NIJE uspesno

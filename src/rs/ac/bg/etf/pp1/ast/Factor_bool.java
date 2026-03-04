@@ -1,11 +1,11 @@
 // generated with ast extension for cup
 // version 0.8
-// 1/2/2026 1:52:56
+// 4/2/2026 0:13:49
 
 
-package src.rs.ac.bg.etf.pp1.ast;
+package rs.ac.bg.etf.pp1.ast;
 
-public class Factor_bool extends Factor {
+public class Factor_bool extends Factors {
 
     private Integer B1;
 

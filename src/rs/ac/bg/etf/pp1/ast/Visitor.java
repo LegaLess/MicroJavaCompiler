@@ -1,9 +1,9 @@
 // generated with ast extension for cup
 // version 0.8
-// 1/2/2026 1:52:56
+// 4/2/2026 0:13:49
 
 
-package src.rs.ac.bg.etf.pp1.ast;
+package rs.ac.bg.etf.pp1.ast;
 
 public interface Visitor { 
 
@@ -12,30 +12,33 @@ public interface Visitor {
     public void visit(EnumFieldAss EnumFieldAss);
     public void visit(Relop Relop);
     public void visit(MulopRec MulopRec);
+    public void visit(DesignatorArrayMore DesignatorArrayMore);
     public void visit(StatementRec StatementRec);
     public void visit(Addop Addop);
     public void visit(MethodReturn MethodReturn);
     public void visit(ForCondition ForCondition);
+    public void visit(VarDeclRecMethod VarDeclRecMethod);
     public void visit(CaseDeclRec CaseDeclRec);
-    public void visit(Factor Factor);
     public void visit(CondTermMore CondTermMore);
     public void visit(Designator Designator);
+    public void visit(TypeConstant TypeConstant);
+    public void visit(Factors Factors);
     public void visit(EnumFieldDeclMore EnumFieldDeclMore);
+    public void visit(FormParmDecl FormParmDecl);
     public void visit(CondFactMore CondFactMore);
     public void visit(ElseStatement ElseStatement);
     public void visit(ExprRet ExprRet);
-    public void visit(ArrayDecl ArrayDecl);
     public void visit(Expr Expr);
     public void visit(ForDesignatorStatement ForDesignatorStatement);
     public void visit(PrintSecondParam PrintSecondParam);
     public void visit(ConstDeclMore ConstDeclMore);
     public void visit(ActPars ActPars);
-    public void visit(TypeConstant typeConstant);
     public void visit(DesignatorStatement DesignatorStatement);
     public void visit(ExprRec ExprRec);
     public void visit(MethodDeclRec MethodDeclRec);
     public void visit(Statement Statement);
     public void visit(DeclsRec DeclsRec);
+    public void visit(VarDecl VarDecl);
     public void visit(VarDeclMore VarDeclMore);
     public void visit(CondFact CondFact);
     public void visit(FormParmDeclMore FormParmDeclMore);
@@ -51,6 +54,13 @@ public interface Visitor {
     public void visit(CaseDeclRec_yes CaseDeclRec_yes);
     public void visit(PrintSecondParam_epsilon PrintSecondParam_epsilon);
     public void visit(PrintSecondParam_yes PrintSecondParam_yes);
+    public void visit(DesignatorArrayMore_enum_array DesignatorArrayMore_enum_array);
+    public void visit(DesignatorName DesignatorName);
+    public void visit(Designator_enum_array Designator_enum_array);
+    public void visit(Designator_array Designator_array);
+    public void visit(Designator_array_len Designator_array_len);
+    public void visit(Designator_enum Designator_enum);
+    public void visit(Designator_ident Designator_ident);
     public void visit(ExprRet_epsilon ExprRet_epsilon);
     public void visit(ExprRet_yes ExprRet_yes);
     public void visit(ElseStatement_epsilon ElseStatement_epsilon);
@@ -77,6 +87,7 @@ public interface Visitor {
     public void visit(DesignatorStatement_inc DesignatorStatement_inc);
     public void visit(DesignatorStatement_call DesignatorStatement_call);
     public void visit(DesignatorStatement_ass DesignatorStatement_ass);
+    public void visit(Assignop Assignop);
     public void visit(Addop_minus Addop_minus);
     public void visit(Addop_plus Addop_plus);
     public void visit(AddopRec_epsilon AddopRec_epsilon);
@@ -84,8 +95,10 @@ public interface Visitor {
     public void visit(Mulop_modul Mulop_modul);
     public void visit(Mulop_div Mulop_div);
     public void visit(Mulop_mul Mulop_mul);
-    public void visit(MulopRec_epsilon MulopRec_epsilon);
-    public void visit(MulopRec_yes MulopRec_yes);
+    public void visit(MulopRec_factor MulopRec_factor);
+    public void visit(MulopRec_rec MulopRec_rec);
+    public void visit(UnaryMinus_epsilon UnaryMinus_epsilon);
+    public void visit(UnaryMinus UnaryMinus);
     public void visit(Factor_expr Factor_expr);
     public void visit(Factor_new_array Factor_new_array);
     public void visit(Factor_new Factor_new);
@@ -94,8 +107,11 @@ public interface Visitor {
     public void visit(Factor_num Factor_num);
     public void visit(Factor_call Factor_call);
     public void visit(Factor_des Factor_des);
+    public void visit(Factor Factor);
     public void visit(Term Term);
-    public void visit(Expr_term Expr_term);
+    public void visit(NonTernaryExpr NonTernaryExpr);
+    public void visit(Expr_ternary Expr_ternary);
+    public void visit(Expr_nonternary Expr_nonternary);
     public void visit(Statement_rec Statement_rec);
     public void visit(Statement_for Statement_for);
     public void visit(Statement_switch Statement_switch);
@@ -108,11 +124,15 @@ public interface Visitor {
     public void visit(Statement_designator Statement_designator);
     public void visit(FormParmDeclMore_epsilon FormParmDeclMore_epsilon);
     public void visit(FormParmDeclMore_comma FormParmDeclMore_comma);
-    public void visit(FormParmDecl FormParmDecl);
+    public void visit(FormParmDecl_array FormParmDecl_array);
+    public void visit(FormParmDecl_primitive FormParmDecl_primitive);
     public void visit(FormPars_epsilon FormPars_epsilon);
     public void visit(FormPars_yes FormPars_yes);
     public void visit(MethodReturn_void MethodReturn_void);
     public void visit(MethodReturn_type MethodReturn_type);
+    public void visit(VarDeclRecMethod_epsilon VarDeclRecMethod_epsilon);
+    public void visit(VarDeclRecMethod_yes VarDeclRecMethod_yes);
+    public void visit(MethodName MethodName);
     public void visit(MethodDecl MethodDecl);
     public void visit(MethodDeclRec_epsilon MethodDeclRec_epsilon);
     public void visit(MethodDeclRec_rec MethodDeclRec_rec);
@@ -125,15 +145,14 @@ public interface Visitor {
     public void visit(EnumDecl EnumDecl);
     public void visit(VarDeclMore_epsilon VarDeclMore_epsilon);
     public void visit(VarDeclMore_comma VarDeclMore_comma);
-    public void visit(ArrayDecl_epsilon ArrayDecl_epsilon);
-    public void visit(ArrayDecl_array ArrayDecl_array);
-    public void visit(VarDecl VarDecl);
+    public void visit(VarDecl_array VarDecl_array);
+    public void visit(VarDecl_primitive VarDecl_primitive);
     public void visit(VarDeclRec VarDeclRec);
     public void visit(ConstDeclMore_epsilon ConstDeclMore_epsilon);
     public void visit(ConstDeclMore_comma ConstDeclMore_comma);
-    public void visit(TypeConstant_bool typeConstant_bool);
-    public void visit(TypeConstant_char typeConstant_char);
-    public void visit(TypeConstant_num typeConstant_num);
+    public void visit(TypeConstant_bool TypeConstant_bool);
+    public void visit(TypeConstant_char TypeConstant_char);
+    public void visit(TypeConstant_num TypeConstant_num);
     public void visit(ConDecl ConDecl);
     public void visit(Type Type);
     public void visit(ConstDeclRec ConstDeclRec);
@@ -141,6 +160,7 @@ public interface Visitor {
     public void visit(DeclsRec_enum DeclsRec_enum);
     public void visit(DeclsRec_var DeclsRec_var);
     public void visit(DeclsRec_const DeclsRec_const);
+    public void visit(ProgName ProgName);
     public void visit(Program Program);
 
 }

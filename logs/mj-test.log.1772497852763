@@ -1,0 +1,118 @@
+INFO  01:30:40,826 - Compiling source file: /home/kolegaless/BitniPodaci/Faks/Cetvrta godina/7. sem/PP1/Projekat/projekat_workspace/MJCompiler/test/program.mj
+INFO  01:30:40,841 - #2 program
+INFO  01:30:40,841 - #45 Keske
+INFO  01:30:40,841 - #45 int
+INFO  01:30:40,841 - #45 pi
+INFO  01:30:40,841 - #8 ,
+INFO  01:30:40,842 - #45 sex
+INFO  01:30:40,842 - #8 ,
+INFO  01:30:40,842 - #45 kozomara
+INFO  01:30:40,842 - #6 ;
+INFO  01:30:40,842 - #3 {
+INFO  01:30:40,843 - #14 void
+INFO  01:30:40,843 - #45 main
+INFO  01:30:40,843 - #12 (
+INFO  01:30:40,843 - #13 )
+INFO  01:30:40,843 - #3 {
+INFO  01:30:40,844 - #45 pi
+INFO  01:30:40,844 - #7 =
+INFO  01:30:40,844 - #46 2
+INFO  01:30:40,845 - #6 ;
+INFO  01:30:40,846 - #45 pi
+INFO  01:30:40,846 - #29 --
+INFO  01:30:40,846 - #6 ;
+INFO  01:30:40,846 - #4 }
+INFO  01:30:40,846 - #4 }
+INFO  01:30:40,847 - Program(
+  ProgName(
+   Keske
+  ) [ProgName]
+  DeclsRec_var(
+    DeclsRec_epsilon(
+    ) [DeclsRec_epsilon]
+    VarDeclRec(
+      Type(
+       int
+      ) [Type]
+      VarDecl(
+       pi
+        ArrayDecl_epsilon(
+        ) [ArrayDecl_epsilon]
+      ) [VarDecl]
+      VarDeclMore_comma(
+        VarDecl(
+         sex
+          ArrayDecl_epsilon(
+          ) [ArrayDecl_epsilon]
+        ) [VarDecl]
+        VarDeclMore_comma(
+          VarDecl(
+           kozomara
+            ArrayDecl_epsilon(
+            ) [ArrayDecl_epsilon]
+          ) [VarDecl]
+          VarDeclMore_epsilon(
+          ) [VarDeclMore_epsilon]
+        ) [VarDeclMore_comma]
+      ) [VarDeclMore_comma]
+    ) [VarDeclRec]
+  ) [DeclsRec_var]
+  MethodDeclRec_rec(
+    MethodDeclRec_epsilon(
+    ) [MethodDeclRec_epsilon]
+    MethodDecl(
+      MethodReturn_void(
+      ) [MethodReturn_void]
+     main
+      FormPars_epsilon(
+      ) [FormPars_epsilon]
+      VarDeclRecMethod_epsilon(
+      ) [VarDeclRecMethod_epsilon]
+      StatementRec_yes(
+        StatementRec_yes(
+          StatementRec_epsilon(
+          ) [StatementRec_epsilon]
+          Statement_designator(
+            DesignatorStatement_ass(
+              Designator(
+               pi
+                DesignatorRec_epsilon(
+                ) [DesignatorRec_epsilon]
+              ) [Designator]
+              Assignop(
+              ) [Assignop]
+              Expr_nonternary(
+                NonTernaryExpr(
+                  Term(
+                    MulopRec_factor(
+                      Factor(
+                        UnaryMinus_epsilon(
+                        ) [UnaryMinus_epsilon]
+                        Factor_num(
+                         2
+                        ) [Factor_num]
+                      ) [Factor]
+                    ) [MulopRec_factor]
+                  ) [Term]
+                  AddopRec_epsilon(
+                  ) [AddopRec_epsilon]
+                ) [NonTernaryExpr]
+              ) [Expr_nonternary]
+            ) [DesignatorStatement_ass]
+          ) [Statement_designator]
+        ) [StatementRec_yes]
+        Statement_designator(
+          DesignatorStatement_dec(
+            Designator(
+             pi
+              DesignatorRec_epsilon(
+              ) [DesignatorRec_epsilon]
+            ) [Designator]
+          ) [DesignatorStatement_dec]
+        ) [Statement_designator]
+      ) [StatementRec_yes]
+    ) [MethodDecl]
+  ) [MethodDeclRec_rec]
+) [Program]
+INFO  01:30:40,847 - ===================================
+INFO  01:30:40,847 - Parsiranje uspesno!

@@ -1,0 +1,80 @@
+INFO  20:25:40,824 - Compiling source file: /home/kolegaless/BitniPodaci/Faks/Cetvrta godina/7. sem/PP1/Projekat/projekat_workspace/MJCompiler/test/program.mj
+INFO  20:25:40,838 - #2 program
+INFO  20:25:40,839 - #45 SemTest
+INFO  20:25:40,839 - #5 const
+INFO  20:25:40,839 - #45 int
+INFO  20:25:40,839 - #45 pi
+INFO  20:25:40,839 - #7 =
+INFO  20:25:40,839 - #46 3
+INFO  20:25:40,839 - #6 ;
+INFO  20:25:40,840 - #5 const
+INFO  20:25:40,840 - #45 int
+INFO  20:25:40,840 - #45 x
+INFO  20:25:40,840 - #7 =
+INFO  20:25:40,840 - #46 10
+INFO  20:25:40,840 - #6 ;
+INFO  20:25:40,840 - #3 {
+INFO  20:25:40,840 - #14 void
+INFO  20:25:40,841 - #45 main
+INFO  20:25:40,841 - #12 (
+INFO  20:25:40,841 - #13 )
+INFO  20:25:40,841 - #3 {
+INFO  20:25:40,841 - #4 }
+INFO  20:25:40,842 - #4 }
+INFO  20:25:40,842 - Program(
+  ProgName(
+   SemTest
+  ) [ProgName]
+  DeclsRec_const(
+    DeclsRec_const(
+      DeclsRec_epsilon(
+      ) [DeclsRec_epsilon]
+      ConstDeclRec(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         pi
+          TypeConstant_num(
+           3
+          ) [TypeConstant_num]
+        ) [ConDecl]
+        ConstDeclMore_epsilon(
+        ) [ConstDeclMore_epsilon]
+      ) [ConstDeclRec]
+    ) [DeclsRec_const]
+    ConstDeclRec(
+      Type(
+       int
+      ) [Type]
+      ConDecl(
+       x
+        TypeConstant_num(
+         10
+        ) [TypeConstant_num]
+      ) [ConDecl]
+      ConstDeclMore_epsilon(
+      ) [ConstDeclMore_epsilon]
+    ) [ConstDeclRec]
+  ) [DeclsRec_const]
+  MethodDeclRec_rec(
+    MethodDeclRec_epsilon(
+    ) [MethodDeclRec_epsilon]
+    MethodDecl(
+      MethodReturn_void(
+      ) [MethodReturn_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormPars_epsilon(
+      ) [FormPars_epsilon]
+      VarDeclRecMethod_epsilon(
+      ) [VarDeclRecMethod_epsilon]
+      StatementRec_epsilon(
+      ) [StatementRec_epsilon]
+    ) [MethodDecl]
+  ) [MethodDeclRec_rec]
+) [Program]
+INFO  20:25:40,842 - ===================================
+INFO  20:25:40,845 - ===================================
+INFO  20:25:40,846 - Parsiranje uspesno!

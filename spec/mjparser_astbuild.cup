@@ -6,6 +6,8 @@ import rs.ac.bg.etf.pp1.ast.*;
 
 parser code {:
 
+	public boolean errorDetected;
+	
 	Logger log = Logger.getLogger(getClass());
    
    
@@ -25,6 +27,7 @@ parser code {:
     }
 
     public void report_error(String message, Object info) {
+    	errorDetected = true;
     	StringBuilder msg = new StringBuilder(message); 
     	if (info instanceof Symbol)
             msg.append (" na liniji ").append(((Symbol)info).left);
@@ -42,7 +45,7 @@ scan with {:
 
 terminal PROG, OPENCURLY, CLOSECURLY, CONST, SEMICOL, ASS, COMMA, OPENBOX, CLOSEBOX, ENUM, OPENROUND, CLOSEROUND;
 terminal VOID, IF, OR, AND, BREAK, CON, RET, READ, PRINT, SWITCH, CASE, COL, FOR, ELSE, INC, DEC, EQ, NEQ, GT, GTE, LT, LTE;
-terminal NEW, MUL, DIV, MODUL, PLUS, MINUS, QUEST;
+terminal NEW, MUL, DIV, MODUL, PLUS, MINUS, QUEST, LEN, DOT;
 terminal String IDENT;
 terminal Integer NUM, BOOLEAN;
 terminal Character CHAR;
@@ -54,10 +57,9 @@ nonterminal ConstDeclRec ConstDeclRec;
 nonterminal VarDeclRec VarDeclRec;
 nonterminal Type Type;
 nonterminal ConDecl ConDecl;
-nonterminal TypeConstant typeConstant;
+nonterminal TypeConstant TypeConstant;
 nonterminal ConstDeclMore ConstDeclMore;
 nonterminal VarDecl VarDecl;
-nonterminal ArrayDecl ArrayDecl;
 nonterminal VarDeclMore VarDeclMore;
 nonterminal EnumDecl EnumDecl;
 nonterminal EnumFieldDeclRec EnumFieldDeclRec;
@@ -95,12 +97,23 @@ nonterminal Factor Factor;
 nonterminal MulopRec MulopRec;
 nonterminal Mulop Mulop;
 nonterminal Addop Addop;
+nonterminal Assignop Assignop;
+nonterminal UnaryMinus UnaryMinus;
+nonterminal Factors Factors;
+nonterminal NonTernaryExpr NonTernaryExpr;
+nonterminal ProgName ProgName;
+nonterminal VarDeclRecMethod VarDeclRecMethod;
+nonterminal MethodName MethodName;
+nonterminal DesignatorArrayMore DesignatorArrayMore;
+nonterminal DesignatorName DesignatorName;
 
 precedence left ELSE;
 
-Program ::= (Program) PROG IDENT:I1 DeclsRec:D2 OPENCURLY MethodDeclRec:M3 CLOSECURLY {: RESULT=new Program(I1, D2, M3); RESULT.setLine(I1left); :};
+Program ::= (Program) PROG ProgName:P1 DeclsRec:D2 OPENCURLY MethodDeclRec:M3 CLOSECURLY {: RESULT=new Program(P1, D2, M3); RESULT.setLine(P1left); :};
 
-DeclsRec ::= 	(DeclsRec_const) DeclsRec:D1 ConstDeclRec:C2 {: RESULT=new DeclsRec_const(D1, C2); RESULT.setLine(D1left); :}
+ProgName ::= (ProgName) IDENT:I1 {: RESULT=new ProgName(I1); RESULT.setLine(I1left); :}; /* X */
+
+DeclsRec ::= 	(DeclsRec_const) DeclsRec:D1 ConstDeclRec:C2 {: RESULT=new DeclsRec_const(D1, C2); RESULT.setLine(D1left); :} /* X */
 			|
 			(DeclsRec_var) DeclsRec:D1 VarDeclRec:V2 {: RESULT=new DeclsRec_var(D1, V2); RESULT.setLine(D1left); :}
 			|
@@ -111,20 +124,20 @@ DeclsRec ::= 	(DeclsRec_const) DeclsRec:D1 ConstDeclRec:C2 {: RESULT=new DeclsRe
 
 /* const int a = 3; const int y = 2, z = 3, x = 6; */
 
-ConstDeclRec ::=	(ConstDeclRec) CONST Type:T1 ConDecl:C2 ConstDeclMore:C3 SEMICOL {: RESULT=new ConstDeclRec(T1, C2, C3); RESULT.setLine(T1left); :};
+ConstDeclRec ::=	(ConstDeclRec) CONST Type:T1 ConDecl:C2 ConstDeclMore:C3 SEMICOL {: RESULT=new ConstDeclRec(T1, C2, C3); RESULT.setLine(T1left); :}; /* X */
 
-Type ::= (Type) IDENT:I1 {: RESULT=new Type(I1); RESULT.setLine(I1left); :};
+Type ::= (Type) IDENT:I1 {: RESULT=new Type(I1); RESULT.setLine(I1left); :}; /* X */
 
-ConDecl ::=			(ConDecl) IDENT:I1 ASS typeConstant:t2 {: RESULT=new ConDecl(I1, t2); RESULT.setLine(I1left); :};
+ConDecl ::=			(ConDecl) IDENT:I1 ASS TypeConstant:T2 {: RESULT=new ConDecl(I1, T2); RESULT.setLine(I1left); :}; /* X */
 
-typeConstant ::=	(typeConstant_num) NUM:N1 {: RESULT=new typeConstant_num(N1); RESULT.setLine(N1left); :}
+TypeConstant ::=	(TypeConstant_num) NUM:N1 {: RESULT=new TypeConstant_num(N1); RESULT.setLine(N1left); :} /* X */
 					|
-					(typeConstant_char) CHAR:C1 {: RESULT=new typeConstant_char(C1); RESULT.setLine(C1left); :}
+					(TypeConstant_char) CHAR:C1 {: RESULT=new TypeConstant_char(C1); RESULT.setLine(C1left); :} /* X */
 					|
-					(typeConstant_bool) BOOLEAN:B1 {: RESULT=new typeConstant_bool(B1); RESULT.setLine(B1left); :}
+					(TypeConstant_bool) BOOLEAN:B1 {: RESULT=new TypeConstant_bool(B1); RESULT.setLine(B1left); :} /* X */
 					;
 					
-ConstDeclMore ::=	(ConstDeclMore_comma) COMMA ConDecl:C1 ConstDeclMore:C2 {: RESULT=new ConstDeclMore_comma(C1, C2); RESULT.setLine(C1left); :}
+ConstDeclMore ::=	(ConstDeclMore_comma) COMMA ConDecl:C1 ConstDeclMore:C2 {: RESULT=new ConstDeclMore_comma(C1, C2); RESULT.setLine(C1left); :} /* X */
 					|
 					(ConstDeclMore_epsilon) {: RESULT=new ConstDeclMore_epsilon(); :} 
 					;
@@ -132,16 +145,16 @@ ConstDeclMore ::=	(ConstDeclMore_comma) COMMA ConDecl:C1 ConstDeclMore:C2 {: RES
 		
 /* int a; int y, z, x[]; */
 
-VarDeclRec ::=		(VarDeclRec) Type:T1 VarDecl:V2 VarDeclMore:V3 SEMICOL {: RESULT=new VarDeclRec(T1, V2, V3); RESULT.setLine(T1left); :};
+VarDeclRec ::=		(VarDeclRec) Type:T1 VarDecl:V2 VarDeclMore:V3 SEMICOL {: RESULT=new VarDeclRec(T1, V2, V3); RESULT.setLine(T1left); :}; /* X */
 
-VarDecl ::=			(VarDecl) IDENT:I1 ArrayDecl:A2 {: RESULT=new VarDecl(I1, A2); RESULT.setLine(I1left); :};
-
-ArrayDecl ::=		(ArrayDecl_array) OPENBOX CLOSEBOX {: RESULT=new ArrayDecl_array(); :}
+VarDecl ::=			(VarDecl_primitive) IDENT:I1 {: RESULT=new VarDecl_primitive(I1); RESULT.setLine(I1left); :} /* X */
 					|
-					(ArrayDecl_epsilon) {: RESULT=new ArrayDecl_epsilon(); :}
+					(VarDecl_array) IDENT:I1 OPENBOX CLOSEBOX {: RESULT=new VarDecl_array(I1); RESULT.setLine(I1left); :} /* X */
 					;
 
-VarDeclMore ::=		(VarDeclMore_comma) COMMA VarDecl:V1 VarDeclMore:V2 {: RESULT=new VarDeclMore_comma(V1, V2); RESULT.setLine(V1left); :}
+
+
+VarDeclMore ::=		(VarDeclMore_comma) COMMA VarDecl:V1 VarDeclMore:V2 {: RESULT=new VarDeclMore_comma(V1, V2); RESULT.setLine(V1left); :} /* X */
 					|
 					(VarDeclMore_epsilon) {: RESULT=new VarDeclMore_epsilon(); :}
 					;
@@ -171,7 +184,14 @@ MethodDeclRec ::= 	(MethodDeclRec_rec) MethodDeclRec:M1 MethodDecl:M2 {: RESULT=
 					(MethodDeclRec_epsilon) {: RESULT=new MethodDeclRec_epsilon(); :}
 					;
 
-MethodDecl ::=		(MethodDecl) MethodReturn:M1 IDENT:I2 OPENROUND FormPars:F3 CLOSEROUND VarDeclRec:V4 OPENCURLY StatementRec:S5 CLOSECURLY {: RESULT=new MethodDecl(M1, I2, F3, V4, S5); RESULT.setLine(M1left); :};
+MethodDecl ::=		(MethodDecl) MethodReturn:M1 MethodName:M2 OPENROUND FormPars:F3 CLOSEROUND VarDeclRecMethod:V4 OPENCURLY StatementRec:S5 CLOSECURLY {: RESULT=new MethodDecl(M1, M2, F3, V4, S5); RESULT.setLine(M1left); :};
+
+MethodName ::=		(MethodName) IDENT:I1 {: RESULT=new MethodName(I1); RESULT.setLine(I1left); :};
+
+VarDeclRecMethod ::= (VarDeclRecMethod_yes) VarDeclRecMethod:V1 VarDeclRec:V2 {: RESULT=new VarDeclRecMethod_yes(V1, V2); RESULT.setLine(V1left); :}
+					 |
+					 (VarDeclRecMethod_epsilon) {: RESULT=new VarDeclRecMethod_epsilon(); :}
+					 ;
 
 MethodReturn ::=	(MethodReturn_type) Type:T1 {: RESULT=new MethodReturn_type(T1); RESULT.setLine(T1left); :}
 					|
@@ -183,7 +203,10 @@ FormPars ::=		(FormPars_yes) FormParmDecl:F1 FormParmDeclMore:F2 {: RESULT=new F
 					(FormPars_epsilon) {: RESULT=new FormPars_epsilon(); :}
 					;
 
-FormParmDecl ::=	(FormParmDecl) Type:T1 IDENT:I2 ArrayDecl:A3 {: RESULT=new FormParmDecl(T1, I2, A3); RESULT.setLine(T1left); :};
+FormParmDecl ::=	(FormParmDecl_primitive) Type:T1 IDENT:I2 {: RESULT=new FormParmDecl_primitive(T1, I2); RESULT.setLine(T1left); :}
+					|
+					(FormParmDecl_array) Type:T1 IDENT:I2 OPENBOX CLOSEBOX {: RESULT=new FormParmDecl_array(T1, I2); RESULT.setLine(T1left); :}
+					;
 
 FormParmDeclMore ::= (FormParmDeclMore_comma) COMMA FormParmDecl:F1 FormParmDeclMore:F2 {: RESULT=new FormParmDeclMore_comma(F1, F2); RESULT.setLine(F1left); :}
 					 |
@@ -211,12 +234,18 @@ Statement ::=		(Statement_designator) DesignatorStatement:D1 SEMICOL {: RESULT=n
 					(Statement_rec) OPENCURLY StatementRec:S1 CLOSECURLY {: RESULT=new Statement_rec(S1); RESULT.setLine(S1left); :}
 					;
 					
-/* bez - i ternarnog*/
-Expr ::=			(Expr_term) Term:T1 AddopRec:A2 {: RESULT=new Expr_term(T1, A2); RESULT.setLine(T1left); :};
+Expr ::=			(Expr_nonternary) NonTernaryExpr:N1 {: RESULT=new Expr_nonternary(N1); RESULT.setLine(N1left); :}
+					|
+					(Expr_ternary) Condition:C1 QUEST Expr:E2 COL Expr:E3 {: RESULT=new Expr_ternary(C1, E2, E3); RESULT.setLine(C1left); :}
+					;
 
-Term ::=			(Term) Factor:F1 MulopRec:M2 {: RESULT=new Term(F1, M2); RESULT.setLine(F1left); :};
+NonTernaryExpr ::=	(NonTernaryExpr) Term:T1 AddopRec:A2 {: RESULT=new NonTernaryExpr(T1, A2); RESULT.setLine(T1left); :};
 
-Factor ::=			(Factor_des) Designator:D1 {: RESULT=new Factor_des(D1); RESULT.setLine(D1left); :}
+Term ::=			(Term) MulopRec:M1 {: RESULT=new Term(M1); RESULT.setLine(M1left); :};
+
+Factor ::= 			(Factor) UnaryMinus:U1 Factors:F2 {: RESULT=new Factor(U1, F2); RESULT.setLine(U1left); :};
+
+Factors ::=			(Factor_des) Designator:D1 {: RESULT=new Factor_des(D1); RESULT.setLine(D1left); :}
 					|
 					(Factor_call) Designator:D1 OPENROUND ActPars:A2 CLOSEROUND {: RESULT=new Factor_call(D1, A2); RESULT.setLine(D1left); :}
 					|
@@ -232,10 +261,15 @@ Factor ::=			(Factor_des) Designator:D1 {: RESULT=new Factor_des(D1); RESULT.set
 					|
 					(Factor_expr) OPENROUND Expr:E1 CLOSEROUND {: RESULT=new Factor_expr(E1); RESULT.setLine(E1left); :}
 					;
+					
+UnaryMinus ::=		(UnaryMinus) MINUS {: RESULT=new UnaryMinus(); :}
+					|
+					(UnaryMinus_epsilon) {: RESULT=new UnaryMinus_epsilon(); :}
+					;
 
-MulopRec ::= 		(MulopRec_yes) MulopRec:M1 Mulop:M2 Factor:F3 {: RESULT=new MulopRec_yes(M1, M2, F3); RESULT.setLine(M1left); :}
+MulopRec ::= 		(MulopRec_rec) MulopRec:M1 Mulop:M2 Factor:F3 {: RESULT=new MulopRec_rec(M1, M2, F3); RESULT.setLine(M1left); :}
 			 		|
-			  		(MulopRec_epsilon) {: RESULT=new MulopRec_epsilon(); :}
+			  		(MulopRec_factor) Factor:F1 {: RESULT=new MulopRec_factor(F1); RESULT.setLine(F1left); :}
 			  		;
 			  		
 Mulop ::=			(Mulop_mul) MUL {: RESULT=new Mulop_mul(); :}
@@ -255,8 +289,9 @@ Addop ::=			(Addop_plus) PLUS {: RESULT=new Addop_plus(); :}
 					(Addop_minus) MINUS {: RESULT=new Addop_minus(); :}
 					;
 
-/* sklonio sam Assignop */
-DesignatorStatement ::= (DesignatorStatement_ass) Designator:D1 ASS Expr:E2 {: RESULT=new DesignatorStatement_ass(D1, E2); RESULT.setLine(D1left); :}
+Assignop ::=		(Assignop) ASS {: RESULT=new Assignop(); :};
+
+DesignatorStatement ::= (DesignatorStatement_ass) Designator:D1 Assignop:A2 Expr:E3 {: RESULT=new DesignatorStatement_ass(D1, A2, E3); RESULT.setLine(D1left); :}
 						|
 						(DesignatorStatement_call) Designator:D1 OPENROUND ActPars:A2 CLOSEROUND {: RESULT=new DesignatorStatement_call(D1, A2); RESULT.setLine(D1left); :}
 						|
@@ -279,9 +314,9 @@ Condition ::=		(Condition) CondTerm:C1 CondTermMore:C2 {: RESULT=new Condition(C
 
 CondTerm ::=		(CondTerm) CondFact:C1 CondFactMore:C2 {: RESULT=new CondTerm(C1, C2); RESULT.setLine(C1left); :};
 
-CondFact ::=		(CondFact_single) Expr:E1 {: RESULT=new CondFact_single(E1); RESULT.setLine(E1left); :}
+CondFact ::=		(CondFact_single) NonTernaryExpr:N1 {: RESULT=new CondFact_single(N1); RESULT.setLine(N1left); :}
 					|
-					(CondFact_two) Expr:E1 Relop:R2 Expr:E3 {: RESULT=new CondFact_two(E1, R2, E3); RESULT.setLine(E1left); :}
+					(CondFact_two) NonTernaryExpr:N1 Relop:R2 NonTernaryExpr:N3 {: RESULT=new CondFact_two(N1, R2, N3); RESULT.setLine(N1left); :}
 					;
 
 /* nzm zasto imam warning ovde */
@@ -303,7 +338,7 @@ CondFactMore ::=	(CondFactMore_yes) AND CondFact:C1 CondFactMore:C2 {: RESULT=ne
 					(CondFactMore_epsilon) {: RESULT=new CondFactMore_epsilon(); :}
 					;
 
-CondTermMore ::=	(CondTermMore_yes) OR CondTerm:C1 CondTermMore:C2 {: RESULT=new CondTermMore_yes(C1, C2); RESULT.setLine(C1left); :}
+CondTermMore ::=	(CondTermMore_yes) CondTermMore:C1 OR CondTerm:C2 {: RESULT=new CondTermMore_yes(C1, C2); RESULT.setLine(C1left); :}
 					|
 					(CondTermMore_epsiolon) {: RESULT=new CondTermMore_epsiolon(); :}
 					;
@@ -313,10 +348,27 @@ ElseStatement ::=	(ElseStatement_yes) ELSE Statement:S1 {: RESULT=new ElseStatem
 					(ElseStatement_epsilon) {: RESULT=new ElseStatement_epsilon(); :}
 					;
 
-ExprRet ::=			(ExprRet_yes) Expr:E1 SEMICOL {: RESULT=new ExprRet_yes(E1); RESULT.setLine(E1left); :}
+ExprRet ::=			(ExprRet_yes) Expr:E1 {: RESULT=new ExprRet_yes(E1); RESULT.setLine(E1left); :}
 					|
 					(ExprRet_epsilon) {: RESULT=new ExprRet_epsilon(); :}
 					;
+
+/* Ne definisana imena za IDENT */
+
+Designator ::=		(Designator_ident) IDENT:I1 {: RESULT=new Designator_ident(I1); RESULT.setLine(I1left); :}
+					|
+					(Designator_enum) DesignatorName:D1 DOT IDENT:I2 {: RESULT=new Designator_enum(D1, I2); RESULT.setLine(D1left); :}
+					|
+					(Designator_array_len) DesignatorName:D1 DOT LEN {: RESULT=new Designator_array_len(D1); RESULT.setLine(D1left); :}
+					|
+					(Designator_array) DesignatorName:D1 OPENBOX Expr:E2 CLOSEBOX {: RESULT=new Designator_array(D1, E2); RESULT.setLine(D1left); :}
+					|
+					(Designator_enum_array) DesignatorName:D1 OPENBOX Expr:E2 CLOSEBOX DesignatorArrayMore:D3 {: RESULT=new Designator_enum_array(D1, E2, D3); RESULT.setLine(D1left); :}
+					;
+					
+DesignatorName ::= (DesignatorName) IDENT:I1 {: RESULT=new DesignatorName(I1); RESULT.setLine(I1left); :};
+					
+DesignatorArrayMore ::= (DesignatorArrayMore_enum_array) DOT IDENT:I1 {: RESULT=new DesignatorArrayMore_enum_array(I1); RESULT.setLine(I1left); :};
 					
 PrintSecondParam ::= (PrintSecondParam_yes) COMMA NUM:N1 {: RESULT=new PrintSecondParam_yes(N1); RESULT.setLine(N1left); :}
 					 |
@@ -340,7 +392,7 @@ ForCondition ::= (ForCondition_yes) Condition:C1 {: RESULT=new ForCondition_yes(
 				 (ForCondition_epsilon) {: RESULT=new ForCondition_epsilon(); :}
 				 ;
 
-StatementRec ::= (StatementRec_yes) Statement:S1 StatementRec:S2 {: RESULT=new StatementRec_yes(S1, S2); RESULT.setLine(S1left); :}
+StatementRec ::= (StatementRec_yes) StatementRec:S1 Statement:S2 {: RESULT=new StatementRec_yes(S1, S2); RESULT.setLine(S1left); :}
 				 |
 				 (StatementRec_epsilon) {: RESULT=new StatementRec_epsilon(); :}
 				 ;

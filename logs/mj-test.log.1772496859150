@@ -1,0 +1,70 @@
+INFO  01:14:06,533 - Compiling source file: /home/kolegaless/BitniPodaci/Faks/Cetvrta godina/7. sem/PP1/Projekat/projekat_workspace/MJCompiler/test/program.mj
+INFO  01:14:06,550 - #2 program
+INFO  01:14:06,550 - #45 Keske
+INFO  01:14:06,550 - #45 int
+INFO  01:14:06,550 - #45 pi
+INFO  01:14:06,551 - #8 ,
+INFO  01:14:06,551 - #45 sex
+INFO  01:14:06,551 - #8 ,
+INFO  01:14:06,551 - #45 kozomara
+INFO  01:14:06,551 - #6 ;
+INFO  01:14:06,552 - #3 {
+INFO  01:14:06,552 - #14 void
+INFO  01:14:06,552 - #45 main
+INFO  01:14:06,552 - #12 (
+INFO  01:14:06,553 - #13 )
+INFO  01:14:06,553 - #3 {
+INFO  01:14:06,553 - #4 }
+INFO  01:14:06,553 - #4 }
+INFO  01:14:06,554 - Program(
+  ProgName(
+   Keske
+  ) [ProgName]
+  DeclsRec_var(
+    DeclsRec_epsilon(
+    ) [DeclsRec_epsilon]
+    VarDeclRec(
+      Type(
+       int
+      ) [Type]
+      VarDecl(
+       pi
+        ArrayDecl_epsilon(
+        ) [ArrayDecl_epsilon]
+      ) [VarDecl]
+      VarDeclMore_comma(
+        VarDecl(
+         sex
+          ArrayDecl_epsilon(
+          ) [ArrayDecl_epsilon]
+        ) [VarDecl]
+        VarDeclMore_comma(
+          VarDecl(
+           kozomara
+            ArrayDecl_epsilon(
+            ) [ArrayDecl_epsilon]
+          ) [VarDecl]
+          VarDeclMore_epsilon(
+          ) [VarDeclMore_epsilon]
+        ) [VarDeclMore_comma]
+      ) [VarDeclMore_comma]
+    ) [VarDeclRec]
+  ) [DeclsRec_var]
+  MethodDeclRec_rec(
+    MethodDeclRec_epsilon(
+    ) [MethodDeclRec_epsilon]
+    MethodDecl(
+      MethodReturn_void(
+      ) [MethodReturn_void]
+     main
+      FormPars_epsilon(
+      ) [FormPars_epsilon]
+      VarDeclRecMethod_epsilon(
+      ) [VarDeclRecMethod_epsilon]
+      StatementRec_epsilon(
+      ) [StatementRec_epsilon]
+    ) [MethodDecl]
+  ) [MethodDeclRec_rec]
+) [Program]
+INFO  01:14:06,554 - ===================================
+INFO  01:14:06,555 - Parsiranje uspesno!

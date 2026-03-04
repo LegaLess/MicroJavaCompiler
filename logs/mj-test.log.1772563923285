@@ -1,0 +1,60 @@
+INFO  19:51:39,590 - Compiling source file: /home/kolegaless/BitniPodaci/Faks/Cetvrta godina/7. sem/PP1/Projekat/projekat_workspace/MJCompiler/test/program.mj
+INFO  19:51:39,604 - #2 program
+INFO  19:51:39,604 - #45 SemTest
+INFO  19:51:39,604 - #5 const
+INFO  19:51:39,605 - #45 long
+INFO  19:51:39,605 - #45 pi
+INFO  19:51:39,605 - #7 =
+INFO  19:51:39,605 - #46 3
+INFO  19:51:39,605 - #6 ;
+INFO  19:51:39,605 - #3 {
+INFO  19:51:39,606 - #14 void
+INFO  19:51:39,606 - #45 main
+INFO  19:51:39,606 - #12 (
+INFO  19:51:39,606 - #13 )
+INFO  19:51:39,606 - #3 {
+INFO  19:51:39,607 - #4 }
+INFO  19:51:39,607 - #4 }
+INFO  19:51:39,608 - Program(
+  ProgName(
+   SemTest
+  ) [ProgName]
+  DeclsRec_const(
+    DeclsRec_epsilon(
+    ) [DeclsRec_epsilon]
+    ConstDeclRec(
+      Type(
+       long
+      ) [Type]
+      ConDecl(
+       pi
+        TypeConstant_num(
+         3
+        ) [TypeConstant_num]
+      ) [ConDecl]
+      ConstDeclMore_epsilon(
+      ) [ConstDeclMore_epsilon]
+    ) [ConstDeclRec]
+  ) [DeclsRec_const]
+  MethodDeclRec_rec(
+    MethodDeclRec_epsilon(
+    ) [MethodDeclRec_epsilon]
+    MethodDecl(
+      MethodReturn_void(
+      ) [MethodReturn_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormPars_epsilon(
+      ) [FormPars_epsilon]
+      VarDeclRecMethod_epsilon(
+      ) [VarDeclRecMethod_epsilon]
+      StatementRec_epsilon(
+      ) [StatementRec_epsilon]
+    ) [MethodDecl]
+  ) [MethodDeclRec_rec]
+) [Program]
+INFO  19:51:39,608 - ===================================
+ERROR 19:51:39,611 - Nepostojeci tip podatka: long na liniji 3
+INFO  19:51:39,611 - ===================================
+ERROR 19:51:39,611 - Parsiranje NIJE uspesno
