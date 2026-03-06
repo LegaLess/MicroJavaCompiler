@@ -1,5 +1,8 @@
 package rs.ac.bg.etf.pp1;
 
+import java.util.ArrayList;
+import java.util.Collection;
+
 import org.apache.log4j.Logger;
 
 import rs.ac.bg.etf.pp1.ast.*;
@@ -12,11 +15,13 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 	// Obj nodes saved from symbol table
 	private Obj curProg;
 	private Obj curMeth;
+	private Obj curDesignatorMeth;
 	
 	// Struct nodes saved from symbol table
-	private Struct currentType;
+	private Struct curType;
 	private Struct constantType;
 	private final Struct boolType = Tab.find("bool").getType();
+	private Struct curEnum;
 
 	
 	// Other
@@ -24,6 +29,13 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 	private int conValue;
 	private boolean mainDeclared;
 	private final int SET_FORMAL_PAR = 1;
+	private ArrayList<Integer> enumFieldsValue = new ArrayList<Integer>();
+	private boolean returnNeeded = false;
+	private boolean returnHappend = false;
+	private ArrayList<Integer> curCaseConstants = new ArrayList<Integer>();
+	private boolean forConditionExists = false;
+	private boolean insideFor = false;
+	private boolean insideSwitch = false;
 	
 	// Logging errors
 	
@@ -68,12 +80,12 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 		Obj typeObj = Tab.find(type.getI1());
 		if (typeObj == Tab.noObj) {
 			report_error("Nepostojeci tip podatka: " + type.getI1(), type);
-			currentType = Tab.noType;
+			curType = Tab.noType;
 		} else if (typeObj.getKind() != Obj.Type){
 			report_error("Neodgovarajuci tip podatka: " + type.getI1(), type);
-			currentType = Tab.noType;
+			curType = Tab.noType;
 		} else {
-			currentType = typeObj.getType();
+			curType = typeObj.getType();
 		}
 	}
 	
@@ -100,8 +112,8 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 	public void visit(ConDecl conDecl) {
 		Obj conObj = Tab.currentScope().findSymbol(conDecl.getI1());
 		if (conObj == null) {		
-			if (constantType == currentType) {				
-				conObj = Tab.insert(Obj.Con, conDecl.getI1(), currentType);
+			if (constantType.assignableTo(curType)) {				
+				conObj = Tab.insert(Obj.Con, conDecl.getI1(), curType);
 				
 				conObj.setAdr(conValue);
 			} else {
@@ -117,7 +129,7 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 	public void visit(VarDecl_primitive varPrimitive) {
 		Obj varObj = Tab.currentScope().findSymbol(varPrimitive.getI1());
 		if (varObj == null) {		
-			varObj = Tab.insert(Obj.Var, varPrimitive.getI1(), currentType);
+			varObj = Tab.insert(Obj.Var, varPrimitive.getI1(), curType);
 		} else {
 			report_error("Dvostruka deklaracija varijable " + varPrimitive.getI1(), varPrimitive);
 		}
@@ -127,23 +139,83 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 	public void visit(VarDecl_array varArray) {
 		Obj varObj = Tab.currentScope().findSymbol(varArray.getI1());
 		if (varObj == null) {		
-			varObj = Tab.insert(Obj.Var, varArray.getI1(), new Struct(Struct.Array, currentType));
+			varObj = Tab.insert(Obj.Var, varArray.getI1(), new Struct(Struct.Array, curType));
 		} else {
 			report_error("Dvostruka deklaracija varijable " + varArray.getI1(), varArray);
 		}
 	}
 	
+	// Enum declaration
+	@Override
+	public void visit(EnumName enumName) {
+		Obj enumObj = Tab.currentScope().findSymbol(enumName.getI1());
+		if (enumObj == null) {	
+			curEnum = new Struct(Struct.Enum);
+			enumObj = Tab.insert(Obj.Type, enumName.getI1(), curEnum);
+			
+			Tab.openScope();
+		} else {
+			report_error("Dvostruka deklaracija enum-a " + enumName.getI1(), enumName);
+		}
+	}
+	
+	@Override
+	public void visit(EnumFieldValue enumFieldValue) {
+		conValue = enumFieldValue.getN1();
+		if(enumFieldsValue.contains(conValue)) {
+			report_error("Vrednosti polja u enum moraju biti jedinstvena", enumFieldValue);
+		} else {			
+			enumFieldsValue.add(conValue);
+		}
+	}
+	
+	// If no numerical constant is given,
+	// give the field the value of previous field incremented by 1
+	// MOZDA OVO PREBACITI U ENUMFIELDDECL PREKO INSTANCEOF
+	@Override
+	public void visit(EnumFieldAss_epsilon enumFieldAss_epsilon) {
+		conValue = (enumFieldsValue.size() == 0) ? 0 : conValue + 1;
+		
+		if(enumFieldsValue.contains(conValue)) {
+			report_error("Vrednosti polja u enum moraju biti jedinstvena", enumFieldAss_epsilon);
+		} else {			
+			enumFieldsValue.add(conValue);
+		}
+	}
+	
+	@Override
+	public void visit(EnumFieldDecl enumFieldDecl) {
+		Obj enumFieldObj = Tab.currentScope().findSymbol(enumFieldDecl.getI1());
+		if (enumFieldObj == null) {	
+			enumFieldObj = Tab.insert(Obj.Con, enumFieldDecl.getI1(), Tab.intType);
+			
+			enumFieldObj.setAdr(conValue);
+
+		} else {
+			report_error("Dvostruka deklaracija konstante " + enumFieldDecl.getI1(), enumFieldDecl);
+		}
+	}
+	
+	@Override
+	public void visit(EnumDecl enumDecl) {
+		Tab.chainLocalSymbols(curEnum);
+		Tab.closeScope();
+		enumFieldsValue.clear();
+	}
+	
 	// Method declaration
 	@Override
 	public void visit(MethodReturn_void retVoidMeth) {
-		currentType = Tab.noType;
+		curType = Tab.noType;
 	}
 	
 	@Override
 	public void visit(MethodName methodName) {
-		if (methodName.getI1().equals("main") && currentType.equals(Tab.noType) ) mainDeclared = true;
+		if (methodName.getI1().equals("main") && curType.equals(Tab.noType) ) mainDeclared = true;
 		
-		curMeth = Tab.insert(Obj.Meth, methodName.getI1(), currentType);
+		if(curType.getKind() != Struct.None) returnNeeded = true;
+		
+		curMeth = Tab.insert(Obj.Meth, methodName.getI1(), curType);
 		Tab.openScope();
 	}
 	
@@ -154,7 +226,7 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 		} else {
 			Obj varObj = Tab.currentScope().findSymbol(fpPrimitive.getI2());
 			if (varObj == null) {
-				varObj = Tab.insert(Obj.Var, fpPrimitive.getI2(), currentType);
+				varObj = Tab.insert(Obj.Var, fpPrimitive.getI2(), curType);
 				varObj.setFpPos(SET_FORMAL_PAR);
 				curMeth.setLevel(curMeth.getLevel() + 1);
 			} else {
@@ -170,7 +242,7 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 		} else {
 			Obj varObj = Tab.currentScope().findSymbol(fpArray.getI2());
 			if (varObj == null) {		
-				varObj = Tab.insert(Obj.Var, fpArray.getI2(), new Struct(Struct.Array, currentType));
+				varObj = Tab.insert(Obj.Var, fpArray.getI2(), new Struct(Struct.Array, curType));
 				varObj.setFpPos(SET_FORMAL_PAR);
 				curMeth.setLevel(curMeth.getLevel() + 1);
 			} else {
@@ -181,9 +253,476 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 	
 	@Override 
 	public void visit(MethodDecl methodDecl) {
+		if(returnNeeded) {
+			if(!returnHappend) report_error("Mora postojati naredba return kod non-void metoda", methodDecl);
+		}
+		returnNeeded = false;
+		returnHappend = false;
+		
 		Tab.chainLocalSymbols(curMeth);
 		Tab.closeScope();
 		curMeth = null;
+	}
+	
+	// Designator
+	@Override
+	public void visit(DesignatorName desName) {
+		if (desName.getParent() instanceof Designator_array ||
+				desName.getParent() instanceof Designator_array_len) {			
+			Obj arrObj = Tab.find(desName.getI1());
+			if (desName.equals(Tab.noObj)) {
+				report_error("Koriscenje nedefinisanog niza " + desName.getI1(), desName);
+				desName.obj = Tab.noObj;
+			} else if (arrObj.getKind() != Obj.Var || arrObj.getType().getKind() != Struct.Array ) {
+				report_error("Pogresna promenljiva " + desName.getI1(), desName);
+				desName.obj = Tab.noObj;
+			}
+			else {
+				desName.obj = arrObj;
+			}
+		}
+	}
+	
+	@Override
+	public void visit(Designator_enum desEnum) {
+		Obj enumObj = Tab.find(desEnum.getDesignatorName().getI1());
+		String fieldName = desEnum.getI2();
+		Obj fieldObj = null;
+		
+		if (enumObj != null) {
+			Collection<Obj> enumLocalSymbols = enumObj.getType().getMembers();
+			
+			for (Obj enumFieldObj : enumLocalSymbols) {
+				if (enumFieldObj.getName().equals(fieldName)) fieldObj = enumFieldObj;
+			}
+			
+			if (fieldObj != null) {
+				desEnum.obj = fieldObj;
+			} else {				
+				report_error("Nepostojece polje u datom enum", desEnum);
+				desEnum.obj = Tab.noObj;
+			}
+			
+		} else {
+			report_error("Nedefinisani enum", desEnum);
+			desEnum.obj = Tab.noObj;
+		}
+	}
+	
+	@Override
+	public void visit(Designator_array_len desArrLen) {
+		if(desArrLen.getDesignatorName().obj.getType().getKind() == Struct.Array) {
+			desArrLen.obj = new Obj(Obj.Con, desArrLen.getDesignatorName().obj.getName() + " length", Tab.intType);
+		} else {
+			report_error("Polje length moze da se koristi samo kod array", desArrLen);
+			desArrLen.obj = Tab.noObj;
+		}
+	}
+	
+	@Override
+	public void visit(Designator_array desArr) {
+		Obj arrObj = desArr.getDesignatorName().obj;
+		if (arrObj == Tab.noObj) {
+			desArr.obj = Tab.noObj;
+			
+			if (desArr.getExpr().struct.equals(Tab.intType)) {
+				report_error("Index niza nije int ", desArr);
+			}
+		} else {
+			desArr.obj = new Obj(Obj.Elem, arrObj.getName() + " elem", arrObj.getType().getElemType());
+		}
+	}
+	
+	@Override
+	public void visit(Designator_ident desVar) {
+		Obj varObj = Tab.find(desVar.getI1());
+		if (varObj.equals(Tab.noObj)) {
+			
+			report_error("Koriscenje nedefinisane promenljive ili funkcije " + desVar.getI1(), desVar);
+			desVar.obj = Tab.noObj;
+		} else if (varObj.getKind() != Obj.Var && varObj.getKind() != Obj.Con && varObj.getKind() != Obj.Meth) {
+			if (varObj.getKind() == Obj.Meth) curDesignatorMeth = varObj;
+			
+			report_error("Pogresna promenljiva " + desVar.getI1(), desVar);
+			desVar.obj = Tab.noObj;
+		}
+		else {
+			desVar.obj = varObj;
+		}
+	}
+	
+	
+	
+	
+	// Factor
+	@Override
+	public void visit(Factor_des factorDes) {
+		factorDes.struct = factorDes.getDesignator().obj.getType();
+	}
+	
+	@Override
+	public void visit(Factor_call factorCall) {
+		if(factorCall.getDesignator().obj.getKind() != Obj.Meth) {
+			report_error("Pogresan poziv metode", factorCall);
+		} else {
+			factorCall.struct = factorCall.getDesignator().obj.getType();
+		}
+	}
+	
+	@Override
+	public void visit(Factor_new_array factorNewArray) {
+		if(factorNewArray.getExpr().struct.equals(Tab.intType)) {
+			factorNewArray.struct = new Struct(Struct.Array, curType);
+		} else {
+			report_error("Broj elemenata niza nije int", factorNewArray);
+			factorNewArray.struct = Tab.noType;
+		}
+	}
+	
+	@Override
+	public void visit(Factor_expr factorExpr) {
+		factorExpr.struct = factorExpr.getExpr().struct;
+	}
+	
+	@Override
+	public void visit(Factor_num factNum) {
+		factNum.struct = Tab.intType;
+	}
+	
+	@Override
+	public void visit(Factor_char factChar) {
+		factChar.struct = Tab.charType;
+	}
+	
+	@Override
+	public void visit(Factor_bool factBool) {
+		factBool.struct = boolType;
+	}
+	
+	@Override
+	public void visit(Factor fact) {
+		if (fact.getUnaryMinus() instanceof UnaryMinus_yes) {
+			if(fact.getFactors().struct.equals(Tab.intType)) {
+				fact.struct = Tab.intType;
+			} else {
+				fact.struct = Tab.noType;
+				report_error("Negiranje radi samo za int", fact);
+			}
+		} else {
+			fact.struct = fact.getFactors().struct;
+		}
+	}
+	
+	// Mulop
+	@Override
+	public void visit(MulopRec_factor mulopRecFactor) {
+		mulopRecFactor.struct = mulopRecFactor.getFactor().struct;
+	}
+	
+	@Override
+	public void visit(MulopRec_rec mulopRec) {
+		if (mulopRec.getMulopRec().struct.equals(Tab.intType) &&
+			mulopRec.getFactor().struct.equals(Tab.intType)) {
+			mulopRec.struct = Tab.intType;
+		} else {
+			report_error("[MulopRec_rec] Nisu svi faktori u izrazu tipa int", mulopRec);
+			mulopRec.struct = Tab.noType;
+		}
+	}
+	
+	//Addop
+	@Override
+	public void visit(AddopRec_term addopRecTerm) {
+		addopRecTerm.struct = addopRecTerm.getTerm().struct;
+	}
+	
+	@Override
+	public void visit(AddopRec_rec addopRec) {
+		if (addopRec.getAddopRec().struct.equals(Tab.intType) &&
+			addopRec.getTerm().struct.equals(Tab.intType)) {
+			addopRec.struct = Tab.intType;
+		} else {
+			report_error("[AddopRec_rec] Nisu svi faktori u izrazu tipa int", addopRec);
+			addopRec.struct = Tab.noType;
+		}
+	}
+	
+	// Term
+	@Override
+	public void visit(Term term) {
+		term.struct = term.getMulopRec().struct;
+	}
+	
+	// Expr
+	@Override
+	public void visit(NonTernaryExpr nonTExpr) {
+		nonTExpr.struct = nonTExpr.getAddopRec().struct;
+	}
+	
+	@Override
+	public void visit(Expr_nonternary exprNonT) {
+		exprNonT.struct = exprNonT.getNonTernaryExpr().struct;
+	}
+	
+	@Override
+	public void visit(Expr_ternary exprT) {
+		if(exprT.getExpr().struct.equals(exprT.getExpr1().struct)) {
+			exprT.struct = exprT.getExpr().struct;
+		} else {
+			report_error("Izrazi unutar ternarnog operatora moraju biti istog tipa", exprT);
+			exprT.struct = Tab.noType;
+		}
+	}
+	
+	// Designator statement
+	@Override
+	public void visit(DesignatorStatement_ass desStAss) {
+		Struct left = desStAss.getDesignator().obj.getType();
+		Struct right = desStAss.getExpr().struct;
+		
+		if ((desStAss.getDesignator().obj.getKind() == Obj.Var ||
+			 desStAss.getDesignator().obj.getKind() == Obj.Elem) &&
+				left != null && right != null) {
+			
+			if (!right.assignableTo(left)) {
+				report_error("Dodela nije moguca ne kompatibilni tipovi", desStAss);
+			}
+		} else {
+			report_error("Dodela nije moguca, leva strana nije promenljiva ili element niza", desStAss);
+		}
+	}
+	
+	@Override
+	public void visit(DesignatorStatement_inc desStInc) {
+		if (desStInc.getDesignator().obj.getKind() == Obj.Var || 
+			desStInc.getDesignator().obj.getKind() == Obj.Elem) {
+			
+			if (!desStInc.getDesignator().obj.getType().equals(Tab.intType)) {
+				report_error("[DesignatorStatement_inc] Promenljiva nije tipa int", desStInc);
+			}
+		} else {
+			report_error("Inkrement nedozvoljen", desStInc);
+		}
+	}
+	
+	@Override
+	public void visit(DesignatorStatement_dec desStDec) {
+		if (desStDec.getDesignator().obj.getKind() == Obj.Var || 
+				desStDec.getDesignator().obj.getKind() == Obj.Elem) {
+			
+			if (!desStDec.getDesignator().obj.getType().equals(Tab.intType)) {
+				report_error("[DesignatorStatement_dec] Promenljiva nije tipa int", desStDec);
+			}
+		} else {
+			report_error("Dekrement nedozvoljen", desStDec);
+		}
+	}
+	
+	@Override
+	public void visit(DesignatorStatement_call desStCall) {
+		if (desStCall.getDesignator().obj.getKind() != Obj.Meth) {
+			report_error("Pogresan poziv metode", desStCall);
+		}
+	}
+	
+	// Condition, CondTerm, CondFact
+	@Override
+	public void visit(CondFact_single condFactSingle) {
+		if (condFactSingle.getNonTernaryExpr().struct.equals(boolType)) {
+			condFactSingle.struct = boolType;
+		} else {
+			condFactSingle.struct = Tab.noType;
+			report_error("Izraz nije tipa bool", condFactSingle);
+		}
+	}
+	
+	@Override
+	public void visit(CondFact_two condFactTwo) {
+		Struct left = condFactTwo.getNonTernaryExpr().struct;
+		Struct right = condFactTwo.getNonTernaryExpr1().struct;
+		
+		condFactTwo.struct = boolType;
+		if (left.compatibleWith(right)) {
+			
+			if (left.isRefType() && right.isRefType()) {
+				
+				if (!(condFactTwo.getRelop() instanceof Relop_eq) &&
+					!(condFactTwo.getRelop() instanceof Relop_neq)) {
+					condFactTwo.struct = Tab.noType;
+					report_error("Pogresno pordjenje za tipove class ili array", condFactTwo);
+				}
+			}
+		} else {
+			condFactTwo.struct = Tab.noType;
+			report_error("Izrazi nisu uporedivi", condFactTwo);			
+		}
+	}
+	
+	@Override
+	public void visit(CondFactRec_rec condFactRec) {
+		Struct left = condFactRec.getCondFactRec().struct;
+		Struct right = condFactRec.getCondFact().struct;
+		if (left.equals(boolType) && right.equals(boolType)) {
+			condFactRec.struct = boolType;
+		} else {
+			condFactRec.struct = Tab.noType;
+		}
+	}
+	
+	@Override
+	public void visit(CondFactRec_condfact condFactFact) {
+		condFactFact.struct = condFactFact.getCondFact().struct;
+	}
+	
+	@Override
+	public void visit(CondTermRec_rec condTermRec) {
+		Struct left = condTermRec.getCondTermRec().struct;
+		Struct right = condTermRec.getCondTerm().struct;
+		if (left.equals(boolType) && right.equals(boolType)) {
+			condTermRec.struct = boolType;
+		} else {
+			condTermRec.struct = Tab.noType;
+		}
+	}
+	
+	@Override
+	public void visit(CondTerm condTerm) {
+		condTerm.struct = condTerm.getCondFactRec().struct;
+	}
+	
+	@Override
+	public void visit(CondTermRec_condterm condTermTerm) {
+		condTermTerm.struct = condTermTerm.getCondTerm().struct;
+	}
+	
+	@Override
+	public void visit(Condition cond) {
+		cond.struct = cond.getCondTermRec().struct;
+	}
+	
+	// Statement
+	@Override
+	public void visit(Statement_if stmtIf) {
+		if (!stmtIf.getCondition().struct.equals(boolType)) {
+			report_error("Uslov unutar if nije bool", stmtIf);
+		}
+	}
+	
+	@Override
+	public void visit(Statement_break stmtBreak) {
+		if(!insideFor && !insideSwitch) {
+			report_error("Break moze da se koristi samo u for i switch", stmtBreak);
+		}
+	}
+	
+	@Override
+	public void visit(Statement_continue stmtContinue) {
+		if(!insideFor) {
+			report_error("continue moze da se koristi samo u for", stmtContinue);
+		}
+	}
+	
+	// RETURN
+	
+	@Override
+	public void visit(ExprRet_yes exprRet) {
+		exprRet.struct = exprRet.getExpr().struct;
+	}
+	
+	@Override
+	public void visit(Statement_return stmtRet) {
+		returnHappend = true;
+		
+		if (stmtRet.getExprRet() instanceof ExprRet_yes) {
+			if(curMeth.getType().getKind() != stmtRet.getExprRet().struct.getKind()) {
+				report_error("Pogresan tip u pozivu return", stmtRet);
+			}
+		} else {
+			if(curMeth.getType().getKind() != Struct.None) {
+				report_error("Metoda nije void", stmtRet);
+			}
+		}
+	}
+	
+	@Override
+	public void visit(Statement_read stmtRead) {
+		Struct desType = stmtRead.getDesignator().obj.getType();
+		if(stmtRead.getDesignator().obj.getKind() == Obj.Var || 
+				stmtRead.getDesignator().obj.getKind() == Obj.Elem) {
+			
+			if(!desType.equals(Tab.intType) &&
+					!desType.equals(Tab.charType) &&
+					!desType.equals(boolType)) {
+				report_error("Pogresan tip parametra funkcije read", stmtRead);
+			}
+		} else {
+			report_error("Parametar funkcije read pogresan", stmtRead);
+		}
+	}
+	
+	@Override
+	public void visit(Statement_print stmtPrint) {
+		if(!stmtPrint.getExpr().struct.equals(Tab.intType) &&
+				!stmtPrint.getExpr().struct.equals(Tab.charType) &&
+				!stmtPrint.getExpr().struct.equals(boolType)) {
+			report_error("Pogresan tip parametra funkcije print", stmtPrint);
+		}
+	}
+	
+	// CASE
+	@Override
+	public void visit(CaseDeclRec_yes caseDeclYes) {
+		insideSwitch = true;
+	}
+	
+	@Override
+	public void visit(CaseDeclRec_epsilon caseDeclNo) {
+		insideSwitch = true;
+	}
+	
+	@Override
+	public void visit(CaseDecl caseDecl) {
+		if (!curCaseConstants.contains(caseDecl.getN1())) {			
+			curCaseConstants.add(caseDecl.getN1());
+		} else {
+			report_error("Case grana sa tom int konstantom vec postoji", caseDecl);
+		}
+		
+		insideSwitch = false;
+	}
+	
+	@Override
+	public void visit(Statement_switch stmtSwitch) {
+		if (stmtSwitch.getExpr().struct.getKind() != Struct.Int) {			
+			report_error("Izraz unutar switch-a mora biti int", stmtSwitch);
+		}
+	}
+	
+	// FOR
+	
+	@Override
+	public void visit(ForCondition_yes forCondYes) {
+		forCondYes.struct = forCondYes.getCondition().struct;
+		insideFor = true;
+		forConditionExists = true;
+	}
+	
+	// Ne svidja mi se ovo bas mozda bi trebalo popraviti
+	@Override
+	public void visit(ForCondition_epsilon forCondNo) {
+		insideFor = true;
+		forConditionExists = false;
+	}
+	
+	@Override
+	public void visit(Statement_for stmtFor) {
+		if (forConditionExists) {			
+			if (!stmtFor.getForCondition().struct.equals(boolType)) {
+				report_error("Uslov unutar for-a mora biti bool", stmtFor);
+			}
+		}
+		
+		insideFor = false;
 	}
 	
 	@Override

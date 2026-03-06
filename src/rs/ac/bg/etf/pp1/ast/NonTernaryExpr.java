@@ -1,6 +1,6 @@
 // generated with ast extension for cup
 // version 0.8
-// 4/2/2026 0:13:49
+// 6/2/2026 3:56:17
 
 
 package rs.ac.bg.etf.pp1.ast;
@@ -9,22 +9,13 @@ public class NonTernaryExpr implements SyntaxNode {
 
     private SyntaxNode parent;
     private int line;
-    private Term Term;
+    public rs.etf.pp1.symboltable.concepts.Struct struct = null;
+
     private AddopRec AddopRec;
 
-    public NonTernaryExpr (Term Term, AddopRec AddopRec) {
-        this.Term=Term;
-        if(Term!=null) Term.setParent(this);
+    public NonTernaryExpr (AddopRec AddopRec) {
         this.AddopRec=AddopRec;
         if(AddopRec!=null) AddopRec.setParent(this);
-    }
-
-    public Term getTerm() {
-        return Term;
-    }
-
-    public void setTerm(Term Term) {
-        this.Term=Term;
     }
 
     public AddopRec getAddopRec() {
@@ -56,18 +47,15 @@ public class NonTernaryExpr implements SyntaxNode {
     }
 
     public void childrenAccept(Visitor visitor) {
-        if(Term!=null) Term.accept(visitor);
         if(AddopRec!=null) AddopRec.accept(visitor);
     }
 
     public void traverseTopDown(Visitor visitor) {
         accept(visitor);
-        if(Term!=null) Term.traverseTopDown(visitor);
         if(AddopRec!=null) AddopRec.traverseTopDown(visitor);
     }
 
     public void traverseBottomUp(Visitor visitor) {
-        if(Term!=null) Term.traverseBottomUp(visitor);
         if(AddopRec!=null) AddopRec.traverseBottomUp(visitor);
         accept(visitor);
     }
@@ -76,12 +64,6 @@ public class NonTernaryExpr implements SyntaxNode {
         StringBuffer buffer=new StringBuffer();
         buffer.append(tab);
         buffer.append("NonTernaryExpr(\n");
-
-        if(Term!=null)
-            buffer.append(Term.toString("  "+tab));
-        else
-            buffer.append(tab+"  null");
-        buffer.append("\n");
 
         if(AddopRec!=null)
             buffer.append(AddopRec.toString("  "+tab));

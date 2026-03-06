@@ -1,24 +1,25 @@
 // generated with ast extension for cup
 // version 0.8
-// 4/2/2026 0:13:49
+// 6/2/2026 3:56:17
 
 
 package rs.ac.bg.etf.pp1.ast;
 
 public class EnumFieldAss_ass extends EnumFieldAss {
 
-    private Integer N1;
+    private EnumFieldValue EnumFieldValue;
 
-    public EnumFieldAss_ass (Integer N1) {
-        this.N1=N1;
+    public EnumFieldAss_ass (EnumFieldValue EnumFieldValue) {
+        this.EnumFieldValue=EnumFieldValue;
+        if(EnumFieldValue!=null) EnumFieldValue.setParent(this);
     }
 
-    public Integer getN1() {
-        return N1;
+    public EnumFieldValue getEnumFieldValue() {
+        return EnumFieldValue;
     }
 
-    public void setN1(Integer N1) {
-        this.N1=N1;
+    public void setEnumFieldValue(EnumFieldValue EnumFieldValue) {
+        this.EnumFieldValue=EnumFieldValue;
     }
 
     public void accept(Visitor visitor) {
@@ -26,13 +27,16 @@ public class EnumFieldAss_ass extends EnumFieldAss {
     }
 
     public void childrenAccept(Visitor visitor) {
+        if(EnumFieldValue!=null) EnumFieldValue.accept(visitor);
     }
 
     public void traverseTopDown(Visitor visitor) {
         accept(visitor);
+        if(EnumFieldValue!=null) EnumFieldValue.traverseTopDown(visitor);
     }
 
     public void traverseBottomUp(Visitor visitor) {
+        if(EnumFieldValue!=null) EnumFieldValue.traverseBottomUp(visitor);
         accept(visitor);
     }
 
@@ -41,7 +45,10 @@ public class EnumFieldAss_ass extends EnumFieldAss {
         buffer.append(tab);
         buffer.append("EnumFieldAss_ass(\n");
 
-        buffer.append(" "+tab+N1);
+        if(EnumFieldValue!=null)
+            buffer.append(EnumFieldValue.toString("  "+tab));
+        else
+            buffer.append(tab+"  null");
         buffer.append("\n");
 
         buffer.append(tab);

@@ -3,17 +3,45 @@ program SemTest
 const int pi = 3;
 char x, y, z;
 int r[];
+enum Broj { NULA, JEDAN, PET=5, DESET=10}
+enum Broj2 { NULA, JEDAN, PET=5, SEST, DEVET=9}
 {
 
-	char sex(int p1, char p2) 
+	int sex(int p1, char p2) 
 	int a, b[];
 	char x;
 	{
-	
+		print(b[1]*2 + 3);
+		b = null;
+		b[1]--;
+		a++;
+		return a;
 	}
 	
 	void main()
 	int a;
-	{}
+	{
+		sex();
+		print(false);
+		if(pi > 3 || pi < 2) sex();
+		a = Broj.JEDAN;
+		switch(a){
+			case 3:
+				a++;
+				break;
+			case 5:
+				a--;
+				break;
+			case 6:
+				a = Broj.JEDAN;	
+				break;
+		}
+		
+		a = a < 0 ? r.length : r[5];
+		
+		for(a=0;a<3;a++){
+			break;
+		}
+	}
 	
 }

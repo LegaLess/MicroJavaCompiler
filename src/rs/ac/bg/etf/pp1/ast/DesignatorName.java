@@ -1,6 +1,6 @@
 // generated with ast extension for cup
 // version 0.8
-// 4/2/2026 0:13:49
+// 6/2/2026 3:56:17
 
 
 package rs.ac.bg.etf.pp1.ast;
@@ -9,6 +9,8 @@ public class DesignatorName implements SyntaxNode {
 
     private SyntaxNode parent;
     private int line;
+    public rs.etf.pp1.symboltable.concepts.Obj obj = null;
+
     private String I1;
 
     public DesignatorName (String I1) {

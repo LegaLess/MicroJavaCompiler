@@ -1,6 +1,6 @@
 // generated with ast extension for cup
 // version 0.8
-// 4/2/2026 0:13:49
+// 6/2/2026 3:56:17
 
 
 package rs.ac.bg.etf.pp1.ast;
@@ -9,21 +9,22 @@ public class EnumDecl implements SyntaxNode {
 
     private SyntaxNode parent;
     private int line;
-    private String I1;
+    private EnumName EnumName;
     private EnumFieldDeclRec EnumFieldDeclRec;
 
-    public EnumDecl (String I1, EnumFieldDeclRec EnumFieldDeclRec) {
-        this.I1=I1;
+    public EnumDecl (EnumName EnumName, EnumFieldDeclRec EnumFieldDeclRec) {
+        this.EnumName=EnumName;
+        if(EnumName!=null) EnumName.setParent(this);
         this.EnumFieldDeclRec=EnumFieldDeclRec;
         if(EnumFieldDeclRec!=null) EnumFieldDeclRec.setParent(this);
     }
 
-    public String getI1() {
-        return I1;
+    public EnumName getEnumName() {
+        return EnumName;
     }
 
-    public void setI1(String I1) {
-        this.I1=I1;
+    public void setEnumName(EnumName EnumName) {
+        this.EnumName=EnumName;
     }
 
     public EnumFieldDeclRec getEnumFieldDeclRec() {
@@ -55,15 +56,18 @@ public class EnumDecl implements SyntaxNode {
     }
 
     public void childrenAccept(Visitor visitor) {
+        if(EnumName!=null) EnumName.accept(visitor);
         if(EnumFieldDeclRec!=null) EnumFieldDeclRec.accept(visitor);
     }
 
     public void traverseTopDown(Visitor visitor) {
         accept(visitor);
+        if(EnumName!=null) EnumName.traverseTopDown(visitor);
         if(EnumFieldDeclRec!=null) EnumFieldDeclRec.traverseTopDown(visitor);
     }
 
     public void traverseBottomUp(Visitor visitor) {
+        if(EnumName!=null) EnumName.traverseBottomUp(visitor);
         if(EnumFieldDeclRec!=null) EnumFieldDeclRec.traverseBottomUp(visitor);
         accept(visitor);
     }
@@ -73,7 +77,10 @@ public class EnumDecl implements SyntaxNode {
         buffer.append(tab);
         buffer.append("EnumDecl(\n");
 
-        buffer.append(" "+tab+I1);
+        if(EnumName!=null)
+            buffer.append(EnumName.toString("  "+tab));
+        else
+            buffer.append(tab+"  null");
         buffer.append("\n");
 
         if(EnumFieldDeclRec!=null)

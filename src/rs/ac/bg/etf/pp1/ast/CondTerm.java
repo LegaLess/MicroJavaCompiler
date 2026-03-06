@@ -1,6 +1,6 @@
 // generated with ast extension for cup
 // version 0.8
-// 4/2/2026 0:13:49
+// 6/2/2026 3:56:17
 
 
 package rs.ac.bg.etf.pp1.ast;
@@ -9,30 +9,21 @@ public class CondTerm implements SyntaxNode {
 
     private SyntaxNode parent;
     private int line;
-    private CondFact CondFact;
-    private CondFactMore CondFactMore;
+    public rs.etf.pp1.symboltable.concepts.Struct struct = null;
 
-    public CondTerm (CondFact CondFact, CondFactMore CondFactMore) {
-        this.CondFact=CondFact;
-        if(CondFact!=null) CondFact.setParent(this);
-        this.CondFactMore=CondFactMore;
-        if(CondFactMore!=null) CondFactMore.setParent(this);
+    private CondFactRec CondFactRec;
+
+    public CondTerm (CondFactRec CondFactRec) {
+        this.CondFactRec=CondFactRec;
+        if(CondFactRec!=null) CondFactRec.setParent(this);
     }
 
-    public CondFact getCondFact() {
-        return CondFact;
+    public CondFactRec getCondFactRec() {
+        return CondFactRec;
     }
 
-    public void setCondFact(CondFact CondFact) {
-        this.CondFact=CondFact;
-    }
-
-    public CondFactMore getCondFactMore() {
-        return CondFactMore;
-    }
-
-    public void setCondFactMore(CondFactMore CondFactMore) {
-        this.CondFactMore=CondFactMore;
+    public void setCondFactRec(CondFactRec CondFactRec) {
+        this.CondFactRec=CondFactRec;
     }
 
     public SyntaxNode getParent() {
@@ -56,19 +47,16 @@ public class CondTerm implements SyntaxNode {
     }
 
     public void childrenAccept(Visitor visitor) {
-        if(CondFact!=null) CondFact.accept(visitor);
-        if(CondFactMore!=null) CondFactMore.accept(visitor);
+        if(CondFactRec!=null) CondFactRec.accept(visitor);
     }
 
     public void traverseTopDown(Visitor visitor) {
         accept(visitor);
-        if(CondFact!=null) CondFact.traverseTopDown(visitor);
-        if(CondFactMore!=null) CondFactMore.traverseTopDown(visitor);
+        if(CondFactRec!=null) CondFactRec.traverseTopDown(visitor);
     }
 
     public void traverseBottomUp(Visitor visitor) {
-        if(CondFact!=null) CondFact.traverseBottomUp(visitor);
-        if(CondFactMore!=null) CondFactMore.traverseBottomUp(visitor);
+        if(CondFactRec!=null) CondFactRec.traverseBottomUp(visitor);
         accept(visitor);
     }
 
@@ -77,14 +65,8 @@ public class CondTerm implements SyntaxNode {
         buffer.append(tab);
         buffer.append("CondTerm(\n");
 
-        if(CondFact!=null)
-            buffer.append(CondFact.toString("  "+tab));
-        else
-            buffer.append(tab+"  null");
-        buffer.append("\n");
-
-        if(CondFactMore!=null)
-            buffer.append(CondFactMore.toString("  "+tab));
+        if(CondFactRec!=null)
+            buffer.append(CondFactRec.toString("  "+tab));
         else
             buffer.append(tab+"  null");
         buffer.append("\n");

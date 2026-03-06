@@ -1,39 +1,39 @@
 // generated with ast extension for cup
 // version 0.8
-// 4/2/2026 0:13:49
+// 6/2/2026 3:56:17
 
 
 package rs.ac.bg.etf.pp1.ast;
 
 public interface Visitor { 
 
-    public void visit(Mulop Mulop);
     public void visit(AddopRec AddopRec);
     public void visit(EnumFieldAss EnumFieldAss);
+    public void visit(Mulop Mulop);
     public void visit(Relop Relop);
     public void visit(MulopRec MulopRec);
-    public void visit(DesignatorArrayMore DesignatorArrayMore);
     public void visit(StatementRec StatementRec);
+    public void visit(CondFactRec CondFactRec);
     public void visit(Addop Addop);
     public void visit(MethodReturn MethodReturn);
     public void visit(ForCondition ForCondition);
     public void visit(VarDeclRecMethod VarDeclRecMethod);
     public void visit(CaseDeclRec CaseDeclRec);
-    public void visit(CondTermMore CondTermMore);
+    public void visit(CondTermRec CondTermRec);
     public void visit(Designator Designator);
     public void visit(TypeConstant TypeConstant);
     public void visit(Factors Factors);
     public void visit(EnumFieldDeclMore EnumFieldDeclMore);
     public void visit(FormParmDecl FormParmDecl);
-    public void visit(CondFactMore CondFactMore);
-    public void visit(ElseStatement ElseStatement);
     public void visit(ExprRet ExprRet);
+    public void visit(ElseStatement ElseStatement);
     public void visit(Expr Expr);
-    public void visit(ForDesignatorStatement ForDesignatorStatement);
     public void visit(PrintSecondParam PrintSecondParam);
+    public void visit(ForDesignatorStatement ForDesignatorStatement);
     public void visit(ConstDeclMore ConstDeclMore);
     public void visit(ActPars ActPars);
     public void visit(DesignatorStatement DesignatorStatement);
+    public void visit(UnaryMinus UnaryMinus);
     public void visit(ExprRec ExprRec);
     public void visit(MethodDeclRec MethodDeclRec);
     public void visit(Statement Statement);
@@ -54,9 +54,7 @@ public interface Visitor {
     public void visit(CaseDeclRec_yes CaseDeclRec_yes);
     public void visit(PrintSecondParam_epsilon PrintSecondParam_epsilon);
     public void visit(PrintSecondParam_yes PrintSecondParam_yes);
-    public void visit(DesignatorArrayMore_enum_array DesignatorArrayMore_enum_array);
     public void visit(DesignatorName DesignatorName);
-    public void visit(Designator_enum_array Designator_enum_array);
     public void visit(Designator_array Designator_array);
     public void visit(Designator_array_len Designator_array_len);
     public void visit(Designator_enum Designator_enum);
@@ -65,10 +63,10 @@ public interface Visitor {
     public void visit(ExprRet_yes ExprRet_yes);
     public void visit(ElseStatement_epsilon ElseStatement_epsilon);
     public void visit(ElseStatement_yes ElseStatement_yes);
-    public void visit(CondTermMore_epsiolon CondTermMore_epsiolon);
-    public void visit(CondTermMore_yes CondTermMore_yes);
-    public void visit(CondFactMore_epsilon CondFactMore_epsilon);
-    public void visit(CondFactMore_yes CondFactMore_yes);
+    public void visit(CondTermRec_condterm CondTermRec_condterm);
+    public void visit(CondTermRec_rec CondTermRec_rec);
+    public void visit(CondFactRec_condfact CondFactRec_condfact);
+    public void visit(CondFactRec_rec CondFactRec_rec);
     public void visit(Relop_lte Relop_lte);
     public void visit(Relop_lt Relop_lt);
     public void visit(Relop_gte Relop_gte);
@@ -79,10 +77,10 @@ public interface Visitor {
     public void visit(CondFact_single CondFact_single);
     public void visit(CondTerm CondTerm);
     public void visit(Condition Condition);
-    public void visit(ExprRec_epsilon ExprRec_epsilon);
-    public void visit(ExprRec_yes ExprRec_yes);
+    public void visit(ExprRec_expr ExprRec_expr);
+    public void visit(ExprRec_rec ExprRec_rec);
     public void visit(ActPars_epsilon ActPars_epsilon);
-    public void visit(ActPars_yes ActPars_yes);
+    public void visit(ActPars_rec ActPars_rec);
     public void visit(DesignatorStatement_dec DesignatorStatement_dec);
     public void visit(DesignatorStatement_inc DesignatorStatement_inc);
     public void visit(DesignatorStatement_call DesignatorStatement_call);
@@ -90,18 +88,17 @@ public interface Visitor {
     public void visit(Assignop Assignop);
     public void visit(Addop_minus Addop_minus);
     public void visit(Addop_plus Addop_plus);
-    public void visit(AddopRec_epsilon AddopRec_epsilon);
-    public void visit(AddopRec_yes AddopRec_yes);
+    public void visit(AddopRec_term AddopRec_term);
+    public void visit(AddopRec_rec AddopRec_rec);
     public void visit(Mulop_modul Mulop_modul);
     public void visit(Mulop_div Mulop_div);
     public void visit(Mulop_mul Mulop_mul);
     public void visit(MulopRec_factor MulopRec_factor);
     public void visit(MulopRec_rec MulopRec_rec);
     public void visit(UnaryMinus_epsilon UnaryMinus_epsilon);
-    public void visit(UnaryMinus UnaryMinus);
+    public void visit(UnaryMinus_yes UnaryMinus_yes);
     public void visit(Factor_expr Factor_expr);
     public void visit(Factor_new_array Factor_new_array);
-    public void visit(Factor_new Factor_new);
     public void visit(Factor_bool Factor_bool);
     public void visit(Factor_char Factor_char);
     public void visit(Factor_num Factor_num);
@@ -138,10 +135,12 @@ public interface Visitor {
     public void visit(MethodDeclRec_rec MethodDeclRec_rec);
     public void visit(EnumFieldDeclMore_epsRelopilon EnumFieldDeclMore_epsRelopilon);
     public void visit(EnumFieldDeclMore_comma EnumFieldDeclMore_comma);
+    public void visit(EnumFieldValue EnumFieldValue);
     public void visit(EnumFieldAss_epsilon EnumFieldAss_epsilon);
     public void visit(EnumFieldAss_ass EnumFieldAss_ass);
     public void visit(EnumFieldDecl EnumFieldDecl);
     public void visit(EnumFieldDeclRec EnumFieldDeclRec);
+    public void visit(EnumName EnumName);
     public void visit(EnumDecl EnumDecl);
     public void visit(VarDeclMore_epsilon VarDeclMore_epsilon);
     public void visit(VarDeclMore_comma VarDeclMore_comma);
