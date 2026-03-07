@@ -78,8 +78,6 @@ nonterminal CaseDeclRec CaseDeclRec;
 nonterminal CaseDecl CaseDecl;
 nonterminal ForDesignatorStatement ForDesignatorStatement;
 nonterminal StatementRec StatementRec;
-nonterminal ActPars ActPars;
-nonterminal ExprRec ExprRec;
 nonterminal Relop Relop;
 nonterminal Mulop Mulop;
 nonterminal Addop Addop;
@@ -91,9 +89,11 @@ nonterminal MethodName MethodName;
 nonterminal EnumName EnumName;
 nonterminal EnumFieldValue EnumFieldValue;
 nonterminal DesignatorStatement DesignatorStatement;
+nonterminal NewActParList NewActParList;
 nonterminal rs.etf.pp1.symboltable.concepts.Struct Factor, Factors, MulopRec, AddopRec, Term, Expr, NonTernaryExpr, ExprRet;
 nonterminal rs.etf.pp1.symboltable.concepts.Obj Designator, DesignatorName;
 nonterminal rs.etf.pp1.symboltable.concepts.Struct CondFact, CondTerm, Condition, CondFactRec, CondTermRec, ForCondition;
+nonterminal rs.etf.pp1.symboltable.concepts.Struct ActPars, ExprRec, ActPar;
 
 precedence left ELSE;
 
@@ -209,9 +209,9 @@ Statement ::=		(Statement_designator) DesignatorStatement:D1 SEMICOL {: RESULT=n
 					|
 					(Statement_if) IF OPENROUND Condition:C1 CLOSEROUND Statement:S2 ElseStatement:E3 {: RESULT=new Statement_if(C1, S2, E3); RESULT.setLine(C1left); :} /* X */
 					|
-					(Statement_break) BREAK SEMICOL {: RESULT=new Statement_break(); :}
+					(Statement_break) BREAK SEMICOL {: RESULT=new Statement_break(); :} /* X */
 					|
-					(Statement_continue) CON SEMICOL {: RESULT=new Statement_continue(); :}
+					(Statement_continue) CON SEMICOL {: RESULT=new Statement_continue(); :} /* X */
 					|
 					(Statement_return) RET ExprRet:E1 SEMICOL {: RESULT=new Statement_return(E1); RESULT.setLine(E1left); :} /* X */
 					|
@@ -221,9 +221,9 @@ Statement ::=		(Statement_designator) DesignatorStatement:D1 SEMICOL {: RESULT=n
 					|
 					(Statement_switch) SWITCH OPENROUND Expr:E1 CLOSEROUND OPENCURLY CaseDeclRec:C2 CLOSECURLY {: RESULT=new Statement_switch(E1, C2); RESULT.setLine(E1left); :} /* X */
 					|
-					(Statement_for) FOR OPENROUND ForDesignatorStatement:F1 SEMICOL ForCondition:F2 SEMICOL ForDesignatorStatement:F3 CLOSEROUND Statement:S4 {: RESULT=new Statement_for(F1, F2, F3, S4); RESULT.setLine(F1left); :}
+					(Statement_for) FOR OPENROUND ForDesignatorStatement:F1 SEMICOL ForCondition:F2 SEMICOL ForDesignatorStatement:F3 CLOSEROUND Statement:S4 {: RESULT=new Statement_for(F1, F2, F3, S4); RESULT.setLine(F1left); :} /* X */
 					|
-					(Statement_rec) OPENCURLY StatementRec:S1 CLOSECURLY {: RESULT=new Statement_rec(S1); RESULT.setLine(S1left); :}
+					(Statement_rec) OPENCURLY StatementRec:S1 CLOSECURLY {: RESULT=new Statement_rec(S1); RESULT.setLine(S1left); :} /* X */
 					;
 					
 Expr ::=			(Expr_nonternary) NonTernaryExpr:N1 {: RESULT=new Expr_nonternary(N1); RESULT.setLine(N1left); :} /* X */
@@ -290,15 +290,19 @@ DesignatorStatement ::= (DesignatorStatement_ass) Designator:D1 Assignop:A2 Expr
 						(DesignatorStatement_dec) Designator:D1 DEC {: RESULT=new DesignatorStatement_dec(D1); RESULT.setLine(D1left); :} /* X */
 						;
 
-ActPars ::= 		(ActPars_rec) ExprRec:E1 {: RESULT=new ActPars_rec(E1); RESULT.setLine(E1left); :}
+ActPars ::= 		(ActPars_rec) NewActParList:N1 ExprRec:E2 {: RESULT=new ActPars_rec(N1, E2); RESULT.setLine(N1left); :}
 					|
-					(ActPars_epsilon) {: RESULT=new ActPars_epsilon(); :}
+					(ActPars_newactparlist) NewActParList:N1 {: RESULT=new ActPars_newactparlist(N1); RESULT.setLine(N1left); :}
 					;
+					
+NewActParList ::=	(NewActParList_epsilon) {: RESULT=new NewActParList_epsilon(); :} ;
 
-ExprRec ::=			(ExprRec_rec) ExprRec:E1 COMMA Expr:E2 {: RESULT=new ExprRec_rec(E1, E2); RESULT.setLine(E1left); :}
+ExprRec ::=			(ExprRec_rec) ExprRec:E1 COMMA ActPar:A2 {: RESULT=new ExprRec_rec(E1, A2); RESULT.setLine(E1left); :}
 					|
-					(ExprRec_expr) Expr:E1 {: RESULT=new ExprRec_expr(E1); RESULT.setLine(E1left); :}
+					(ExprRec_actpar) ActPar:A1 {: RESULT=new ExprRec_actpar(A1); RESULT.setLine(A1left); :}
 					;
+					
+ActPar ::=			(ActPar) Expr:E1 {: RESULT=new ActPar(E1); RESULT.setLine(E1left); :};
 
 Condition ::=		(Condition) CondTermRec:C1 {: RESULT=new Condition(C1); RESULT.setLine(C1left); :}; /* X */
 
@@ -362,24 +366,24 @@ PrintSecondParam ::= (PrintSecondParam_yes) COMMA NUM:N1 {: RESULT=new PrintSeco
 					 (PrintSecondParam_epsilon) {: RESULT=new PrintSecondParam_epsilon(); :}
 					 ;
 					 
-CaseDeclRec ::= 	 (CaseDeclRec_yes) CaseDeclRec:C1 CaseDecl:C2 {: RESULT=new CaseDeclRec_yes(C1, C2); RESULT.setLine(C1left); :}
+CaseDeclRec ::= 	 (CaseDeclRec_yes) CaseDeclRec:C1 CaseDecl:C2 {: RESULT=new CaseDeclRec_yes(C1, C2); RESULT.setLine(C1left); :} /* X */
 					 |
 					 (CaseDeclRec_epsilon) {: RESULT=new CaseDeclRec_epsilon(); :}
 					 ;
 
-CaseDecl ::=	(CaseDecl) CASE NUM:N1 COL StatementRec:S2 {: RESULT=new CaseDecl(N1, S2); RESULT.setLine(N1left); :};
+CaseDecl ::=	(CaseDecl) CASE NUM:N1 COL StatementRec:S2 {: RESULT=new CaseDecl(N1, S2); RESULT.setLine(N1left); :}; /* X */
 				
-ForDesignatorStatement ::= (ForDesignatorStatement_yes) DesignatorStatement:D1 {: RESULT=new ForDesignatorStatement_yes(D1); RESULT.setLine(D1left); :}
+ForDesignatorStatement ::= (ForDesignatorStatement_yes) DesignatorStatement:D1 {: RESULT=new ForDesignatorStatement_yes(D1); RESULT.setLine(D1left); :} /* X */
 						   |
 						   (ForDesignatorStatement_epsilon) {: RESULT=new ForDesignatorStatement_epsilon(); :}
 						   ;
 
-ForCondition ::= (ForCondition_yes) Condition:C1 {: RESULT=new ForCondition_yes(C1); RESULT.setLine(C1left); :}
+ForCondition ::= (ForCondition_yes) Condition:C1 {: RESULT=new ForCondition_yes(C1); RESULT.setLine(C1left); :} /* X */
 				 |
 				 (ForCondition_epsilon) {: RESULT=new ForCondition_epsilon(); :}
 				 ;
 
-StatementRec ::= (StatementRec_yes) StatementRec:S1 Statement:S2 {: RESULT=new StatementRec_yes(S1, S2); RESULT.setLine(S1left); :}
+StatementRec ::= (StatementRec_yes) StatementRec:S1 Statement:S2 {: RESULT=new StatementRec_yes(S1, S2); RESULT.setLine(S1left); :} /* X */
 				 |
 				 (StatementRec_epsilon) {: RESULT=new StatementRec_epsilon(); :}
 				 ;

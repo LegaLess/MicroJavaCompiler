@@ -1,6 +1,6 @@
 // generated with ast extension for cup
 // version 0.8
-// 6/2/2026 3:56:17
+// 6/2/2026 21:56:49
 
 
 package rs.ac.bg.etf.pp1.ast;
@@ -12,6 +12,7 @@ public interface Visitor {
     public void visit(Mulop Mulop);
     public void visit(Relop Relop);
     public void visit(MulopRec MulopRec);
+    public void visit(NewActParList NewActParList);
     public void visit(StatementRec StatementRec);
     public void visit(CondFactRec CondFactRec);
     public void visit(Addop Addop);
@@ -77,9 +78,11 @@ public interface Visitor {
     public void visit(CondFact_single CondFact_single);
     public void visit(CondTerm CondTerm);
     public void visit(Condition Condition);
-    public void visit(ExprRec_expr ExprRec_expr);
+    public void visit(ActPar ActPar);
+    public void visit(ExprRec_actpar ExprRec_actpar);
     public void visit(ExprRec_rec ExprRec_rec);
-    public void visit(ActPars_epsilon ActPars_epsilon);
+    public void visit(NewActParList_epsilon NewActParList_epsilon);
+    public void visit(ActPars_newactparlist ActPars_newactparlist);
     public void visit(ActPars_rec ActPars_rec);
     public void visit(DesignatorStatement_dec DesignatorStatement_dec);
     public void visit(DesignatorStatement_inc DesignatorStatement_inc);

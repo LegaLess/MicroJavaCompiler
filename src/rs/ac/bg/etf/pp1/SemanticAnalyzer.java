@@ -2,6 +2,8 @@ package rs.ac.bg.etf.pp1;
 
 import java.util.ArrayList;
 import java.util.Collection;
+import java.util.Iterator;
+import java.util.Stack;
 
 import org.apache.log4j.Logger;
 
@@ -15,13 +17,13 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 	// Obj nodes saved from symbol table
 	private Obj curProg;
 	private Obj curMeth;
-	private Obj curDesignatorMeth;
+//	private Obj curDesignatorMeth;
+	private Obj curEnumObj;
 	
 	// Struct nodes saved from symbol table
 	private Struct curType;
 	private Struct constantType;
 	private final Struct boolType = Tab.find("bool").getType();
-	private Struct curEnum;
 
 	
 	// Other
@@ -36,7 +38,15 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 	private boolean forConditionExists = false;
 	private boolean insideFor = false;
 	private boolean insideSwitch = false;
+	private Stack<ArrayList<Struct>> recActPars = new Stack<>();
 	
+	// Number of global variables for CodeGenerator
+	private int nVars;
+	
+	public int getnVars() {
+		return nVars;
+	}
+
 	// Logging errors
 	
 	Logger log = Logger.getLogger(getClass());
@@ -150,9 +160,9 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 	public void visit(EnumName enumName) {
 		Obj enumObj = Tab.currentScope().findSymbol(enumName.getI1());
 		if (enumObj == null) {	
-			curEnum = new Struct(Struct.Enum);
-			enumObj = Tab.insert(Obj.Type, enumName.getI1(), curEnum);
+			enumObj = Tab.insert(Obj.Type, enumName.getI1(), new Struct(Struct.Enum));
 			
+			curEnumObj = enumObj;
 			Tab.openScope();
 		} else {
 			report_error("Dvostruka deklaracija enum-a " + enumName.getI1(), enumName);
@@ -192,13 +202,13 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 			enumFieldObj.setAdr(conValue);
 
 		} else {
-			report_error("Dvostruka deklaracija konstante " + enumFieldDecl.getI1(), enumFieldDecl);
+			report_error("Dvostruka deklaracija enum-a " + enumFieldDecl.getI1(), enumFieldDecl);
 		}
 	}
 	
 	@Override
 	public void visit(EnumDecl enumDecl) {
-		Tab.chainLocalSymbols(curEnum);
+		Tab.chainLocalSymbols(curEnumObj);
 		Tab.closeScope();
 		enumFieldsValue.clear();
 	}
@@ -290,7 +300,7 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 		Obj fieldObj = null;
 		
 		if (enumObj != null) {
-			Collection<Obj> enumLocalSymbols = enumObj.getType().getMembers();
+			Collection<Obj> enumLocalSymbols = enumObj.getLocalSymbols();
 			
 			for (Obj enumFieldObj : enumLocalSymbols) {
 				if (enumFieldObj.getName().equals(fieldName)) fieldObj = enumFieldObj;
@@ -330,6 +340,13 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 			}
 		} else {
 			desArr.obj = new Obj(Obj.Elem, arrObj.getName() + " elem", arrObj.getType().getElemType());
+			report_info("Pristup elementu niza: " + arrObj.getName() + 
+					" [Kind: " + arrObj.getKind() + ", " +
+					" Name: " + arrObj.getName() + ", " +
+					" Type: " + arrObj.getType().getKind() + ", " +
+					" Adr: " + arrObj.getAdr() + ", " +
+					" Level: " + arrObj.getLevel() + ", " +
+					" fpPos: " + arrObj.getFpPos() + "]", desArr);
 		}
 	}
 	
@@ -341,13 +358,13 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 			report_error("Koriscenje nedefinisane promenljive ili funkcije " + desVar.getI1(), desVar);
 			desVar.obj = Tab.noObj;
 		} else if (varObj.getKind() != Obj.Var && varObj.getKind() != Obj.Con && varObj.getKind() != Obj.Meth) {
-			if (varObj.getKind() == Obj.Meth) curDesignatorMeth = varObj;
+//			if (varObj.getKind() == Obj.Meth) curDesignatorMeth = varObj;
 			
 			report_error("Pogresna promenljiva " + desVar.getI1(), desVar);
 			desVar.obj = Tab.noObj;
 		}
 		else {
-			desVar.obj = varObj;
+			desVar.obj = varObj.getType().getKind() != Struct.Enum ? varObj : new Obj(Obj.Var, varObj.getName() + " field", Tab.intType);
 		}
 	}
 	
@@ -358,14 +375,90 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 	@Override
 	public void visit(Factor_des factorDes) {
 		factorDes.struct = factorDes.getDesignator().obj.getType();
+		Obj symObj = factorDes.getDesignator().obj;
+		
+		if (symObj.getFpPos() == 1) {
+			report_info("Koriscenje formalnog parametra " + symObj.getName() + " funkcije " + curMeth.getName() + 
+					" [Kind: " + symObj.getKind() + ", " +
+					" Name: " + symObj.getName() + ", " +
+					" Type: " + symObj.getType().getKind() + ", " +
+					" Adr: " + symObj.getAdr() + ", " +
+					" Level: " + symObj.getLevel() + ", " +
+					" fpPos: " + symObj.getFpPos() + "]", factorDes);
+		} else if (symObj.getKind() == Obj.Var && symObj.getLevel() == 0) {
+			report_info("Pristup globalnoj promenljivi " + symObj.getName() + 
+					" [Kind: " + symObj.getKind() + ", " +
+					" Name: " + symObj.getName() + ", " +
+					" Type: " + symObj.getType().getKind() + ", " +
+					" Adr: " + symObj.getAdr() + ", " +
+					" Level: " + symObj.getLevel() + ", " +
+					" fpPos: " + symObj.getFpPos() + "]", factorDes);
+		} else if (symObj.getKind() == Obj.Var && symObj.getLevel() == 1) {
+			report_info("Pristup lokalnoj promenljivi " + symObj.getName() + 
+					" [Kind: " + symObj.getKind() + ", " +
+					" Name: " + symObj.getName() + ", " +
+					" Type: " + symObj.getType().getKind() + ", " +
+					" Adr: " + symObj.getAdr() + ", " +
+					" Level: " + symObj.getLevel() + ", " +
+					" fpPos: " + symObj.getFpPos() + "]", factorDes);
+		} else if (symObj.getKind() == Obj.Var) {
+			report_info("Pristup simbolickoj konstanti " + symObj.getName() + 
+					" [Kind: " + symObj.getKind() + ", " +
+					" Name: " + symObj.getName() + ", " +
+					" Type: " + symObj.getType().getKind() + ", " +
+					" Adr: " + symObj.getAdr() + ", " +
+					" Level: " + symObj.getLevel() + ", " +
+					" fpPos: " + symObj.getFpPos() + "]", factorDes);
+		}
 	}
 	
 	@Override
 	public void visit(Factor_call factorCall) {
 		if(factorCall.getDesignator().obj.getKind() != Obj.Meth) {
 			report_error("Pogresan poziv metode", factorCall);
+			factorCall.struct = Tab.noType;
 		} else {
 			factorCall.struct = factorCall.getDesignator().obj.getType();
+			
+			if (factorCall.getDesignator().obj.getKind() == Obj.Meth) {
+				ArrayList<Struct> fpList = new ArrayList<Struct>();
+				
+				for (Obj localObj : factorCall.getDesignator().obj.getLocalSymbols()) {
+					if (localObj.getKind() == Obj.Var && localObj.getFpPos() == 1 ||
+							localObj.getKind() == Obj.Var && localObj.getFpPos() == 0 && (
+									factorCall.getDesignator().obj.getName() == "chr" || 
+									factorCall.getDesignator().obj.getName() == "ord" ||
+									factorCall.getDesignator().obj.getName() == "len")) {
+						fpList.add(localObj.getType());
+					}
+				}
+				
+				if (fpList.size() == recActPars.peek().size()) {
+					for(int i = 0; i < fpList.size(); i++) {
+						Struct fpStruct = fpList.get(i);
+						Struct apStruct = recActPars.peek().get(i);
+						
+						if (!apStruct.assignableTo(fpStruct)) report_error("[Factor_call] Pogresan tip argumenta funkcije " + 
+								factorCall.getDesignator().obj.getName(), factorCall);
+					}
+					
+					Obj symObj = factorCall.getDesignator().obj;
+					report_info("Poziv globalne funkcije " + symObj.getName() + 
+							" [Kind: " + symObj.getKind() + ", " +
+							" Name: " + symObj.getName() + ", " +
+							" Type: " + symObj.getType().getKind() + ", " +
+							" Adr: " + symObj.getAdr() + ", " +
+							" Level: " + symObj.getLevel() + ", " +
+							" fpPos: " + symObj.getFpPos() + "]", factorCall);
+				} else {
+					report_error("[Factor_call] Pogresan broj parametra u pozivu funkcije " + 
+								factorCall.getDesignator().obj.getName(), factorCall);
+				}
+			} else {
+				report_error("[Factor_call] Pogresan poziv metode ", factorCall);
+			}
+			
+			recActPars.pop();
 		}
 	}
 	
@@ -475,6 +568,7 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 	}
 	
 	// Designator statement
+	// Treba proveriti u runtime da li u dati enum moze da se dodeli vrednost koja je u enum
 	@Override
 	public void visit(DesignatorStatement_ass desStAss) {
 		Struct left = desStAss.getDesignator().obj.getType();
@@ -484,7 +578,8 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 			 desStAss.getDesignator().obj.getKind() == Obj.Elem) &&
 				left != null && right != null) {
 			
-			if (!right.assignableTo(left)) {
+			if (!right.assignableTo(left) &&
+					!(left.getKind() == Struct.Enum && right.getKind() == Struct.Int)) {
 				report_error("Dodela nije moguca ne kompatibilni tipovi", desStAss);
 			}
 		} else {
@@ -519,10 +614,63 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 	}
 	
 	@Override
+	public void visit(NewActParList_epsilon newAPL) {
+		recActPars.add(new ArrayList<Struct>());
+	}
+	
+	@Override
+	public void visit(ActPar actPar) {
+		recActPars.peek().add(actPar.getExpr().struct);
+	}
+	
+	@Override
+	public void visit(ActPars_newactparlist eps) {
+		recActPars.add(new ArrayList<Struct>());
+	}
+	
+	@Override
 	public void visit(DesignatorStatement_call desStCall) {
-		if (desStCall.getDesignator().obj.getKind() != Obj.Meth) {
-			report_error("Pogresan poziv metode", desStCall);
+		if (desStCall.getDesignator().obj.getKind() == Obj.Meth) {
+			ArrayList<Struct> fpList = new ArrayList<Struct>();
+			
+			for (Obj localObj : desStCall.getDesignator().obj.getLocalSymbols()) {
+				if (localObj.getKind() == Obj.Var && localObj.getFpPos() == 1 ||
+						localObj.getKind() == Obj.Var && localObj.getFpPos() == 0 && (
+								desStCall.getDesignator().obj.getName() == "chr" || 
+								desStCall.getDesignator().obj.getName() == "ord" ||
+								desStCall.getDesignator().obj.getName() == "len")) {
+					fpList.add(localObj.getType());
+				}
+			}
+			
+			if (fpList.size() == recActPars.peek().size()) {
+				for(int i = 0; i < fpList.size(); i++) {
+					Struct fpStruct = fpList.get(i);
+					Struct apStruct = recActPars.peek().get(i);
+					
+					if (!apStruct.assignableTo(fpStruct)) report_error("[DesignatorStatement_call] Pogresan tip argumenta funkcije " + 
+																	desStCall.getDesignator().obj.getName(), desStCall);
+				}
+				
+				Obj symObj = desStCall.getDesignator().obj;
+				
+				report_info("Poziv globalne funkcije " + symObj.getName() + 
+						" [Kind: " + symObj.getKind() + ", " +
+						" Name: " + symObj.getName() + ", " +
+						" Type: " + symObj.getType().getKind() + ", " +
+						" Adr: " + symObj.getAdr() + ", " +
+						" Level: " + symObj.getLevel() + ", " +
+						" fpPos: " + symObj.getFpPos() + "]", desStCall);
+			} else {
+				report_error("[DesignatorStatement_call] Pogresan broj parametra u pozivu funkcije " + 
+								desStCall.getDesignator().obj.getName(), desStCall);
+			}
+		} else {
+			report_error("[DesignatorStatement_call] Pogresan poziv metode " + 
+						desStCall.getDesignator().obj.getName(), desStCall);
 		}
+		
+		recActPars.pop();
 	}
 	
 	// Condition, CondTerm, CondFact
@@ -727,6 +875,7 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 	
 	@Override
 	public void visit(Program prog) {
+		nVars = Tab.currentScope.getnVars();
 		Tab.chainLocalSymbols(curProg);
 		Tab.closeScope();
 		

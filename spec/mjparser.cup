@@ -55,12 +55,13 @@ nonterminal VarDecl, VarDeclMore, EnumDecl, EnumFieldDeclRec, EnumFieldDecl, Enu
 nonterminal MethodDecl, MethodReturn, FormPars, Statement, FormParmDecl, FormParmDeclMore;
 nonterminal ElseStatement;
 nonterminal PrintSecondParam, CaseDeclRec, CaseDecl, ForDesignatorStatement;
-nonterminal StatementRec, ActPars, ExprRec, Relop, Mulop, Addop;
+nonterminal StatementRec, Relop, Mulop, Addop;
 nonterminal Assignop, UnaryMinus, ProgName, VarDeclRecMethod, MethodName;
-nonterminal EnumName, EnumFieldValue, DesignatorStatement;
+nonterminal EnumName, EnumFieldValue, DesignatorStatement, NewActParList;
 nonterminal rs.etf.pp1.symboltable.concepts.Struct Factor, Factors, MulopRec, AddopRec, Term, Expr, NonTernaryExpr, ExprRet;
 nonterminal rs.etf.pp1.symboltable.concepts.Obj Designator, DesignatorName;
 nonterminal rs.etf.pp1.symboltable.concepts.Struct CondFact, CondTerm, Condition, CondFactRec, CondTermRec, ForCondition;
+nonterminal rs.etf.pp1.symboltable.concepts.Struct ActPars, ExprRec, ActPar;
 
 precedence left ELSE;
 
@@ -257,15 +258,19 @@ DesignatorStatement ::= (DesignatorStatement_ass) Designator Assignop Expr /* X 
 						(DesignatorStatement_dec) Designator DEC /* X */
 						;
 
-ActPars ::= 		(ActPars_rec) ExprRec
+ActPars ::= 		(ActPars_rec) NewActParList ExprRec
 					|
-					(ActPars_epsilon)
+					(ActPars_newactparlist) NewActParList
 					;
+					
+NewActParList ::=	(NewActParList_epsilon) ;
 
-ExprRec ::=			(ExprRec_rec) ExprRec COMMA Expr
+ExprRec ::=			(ExprRec_rec) ExprRec COMMA ActPar
 					|
-					(ExprRec_expr) Expr
+					(ExprRec_actpar) ActPar
 					;
+					
+ActPar ::=			(ActPar) Expr;
 
 Condition ::=		(Condition) CondTermRec; /* X */
 
@@ -329,24 +334,24 @@ PrintSecondParam ::= (PrintSecondParam_yes) COMMA NUM /* X */
 					 (PrintSecondParam_epsilon)
 					 ;
 					 
-CaseDeclRec ::= 	 (CaseDeclRec_yes) CaseDeclRec CaseDecl
+CaseDeclRec ::= 	 (CaseDeclRec_yes) CaseDeclRec CaseDecl /* X */
 					 |
 					 (CaseDeclRec_epsilon)
 					 ;
 
-CaseDecl ::=	(CaseDecl) CASE NUM COL StatementRec;
+CaseDecl ::=	(CaseDecl) CASE NUM COL StatementRec; /* X */
 				
-ForDesignatorStatement ::= (ForDesignatorStatement_yes) DesignatorStatement
+ForDesignatorStatement ::= (ForDesignatorStatement_yes) DesignatorStatement /* X */
 						   |
 						   (ForDesignatorStatement_epsilon)
 						   ;
 
-ForCondition ::= (ForCondition_yes) Condition
+ForCondition ::= (ForCondition_yes) Condition /* X */
 				 |
 				 (ForCondition_epsilon)
 				 ;
 
-StatementRec ::= (StatementRec_yes) StatementRec Statement
+StatementRec ::= (StatementRec_yes) StatementRec Statement /* X */
 				 |
 				 (StatementRec_epsilon)
 				 ;

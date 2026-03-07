@@ -1,13 +1,13 @@
 // generated with ast extension for cup
 // version 0.8
-// 6/2/2026 3:56:17
+// 6/2/2026 21:56:49
 
 
 package rs.ac.bg.etf.pp1.ast;
 
-public class ActPars_epsilon extends ActPars {
+public class NewActParList_epsilon extends NewActParList {
 
-    public ActPars_epsilon () {
+    public NewActParList_epsilon () {
     }
 
     public void accept(Visitor visitor) {
@@ -28,10 +28,10 @@ public class ActPars_epsilon extends ActPars {
     public String toString(String tab) {
         StringBuffer buffer=new StringBuffer();
         buffer.append(tab);
-        buffer.append("ActPars_epsilon(\n");
+        buffer.append("NewActParList_epsilon(\n");
 
         buffer.append(tab);
-        buffer.append(") [ActPars_epsilon]");
+        buffer.append(") [NewActParList_epsilon]");
         return buffer.toString();
     }
 }

@@ -1,0 +1,592 @@
+INFO  21:54:22,631 - Compiling source file: /home/kolegaless/BitniPodaci/Faks/Cetvrta godina/7. sem/PP1/Projekat/projekat_workspace/MJCompiler/test/program.mj
+INFO  21:54:22,651 - #2 program
+INFO  21:54:22,652 - #45 SemTest
+INFO  21:54:22,652 - #5 const
+INFO  21:54:22,652 - #45 int
+INFO  21:54:22,652 - #45 pi
+INFO  21:54:22,652 - #7 =
+INFO  21:54:22,652 - #46 3
+INFO  21:54:22,652 - #6 ;
+INFO  21:54:22,653 - #45 char
+INFO  21:54:22,653 - #45 x
+INFO  21:54:22,653 - #8 ,
+INFO  21:54:22,654 - #45 y
+INFO  21:54:22,654 - #8 ,
+INFO  21:54:22,654 - #45 z
+INFO  21:54:22,654 - #6 ;
+INFO  21:54:22,654 - #45 int
+INFO  21:54:22,654 - #45 r
+INFO  21:54:22,654 - #9 [
+INFO  21:54:22,654 - #10 ]
+INFO  21:54:22,654 - #6 ;
+INFO  21:54:22,655 - #11 enum
+INFO  21:54:22,655 - #45 Broj
+INFO  21:54:22,655 - #3 {
+INFO  21:54:22,655 - #45 NULA
+INFO  21:54:22,655 - #8 ,
+INFO  21:54:22,656 - #45 JEDAN
+INFO  21:54:22,656 - #8 ,
+INFO  21:54:22,656 - #45 PET
+INFO  21:54:22,656 - #7 =
+INFO  21:54:22,656 - #46 5
+INFO  21:54:22,656 - #8 ,
+INFO  21:54:22,656 - #45 DESET
+INFO  21:54:22,656 - #7 =
+INFO  21:54:22,656 - #46 10
+INFO  21:54:22,656 - #4 }
+INFO  21:54:22,657 - #11 enum
+INFO  21:54:22,657 - #45 Broj2
+INFO  21:54:22,657 - #3 {
+INFO  21:54:22,657 - #45 NULA
+INFO  21:54:22,657 - #8 ,
+INFO  21:54:22,658 - #45 JEDAN
+INFO  21:54:22,658 - #8 ,
+INFO  21:54:22,658 - #45 PET
+INFO  21:54:22,658 - #7 =
+INFO  21:54:22,658 - #46 5
+INFO  21:54:22,658 - #8 ,
+INFO  21:54:22,658 - #45 SEST
+INFO  21:54:22,658 - #8 ,
+INFO  21:54:22,658 - #45 DEVET
+INFO  21:54:22,658 - #7 =
+INFO  21:54:22,658 - #46 9
+INFO  21:54:22,658 - #4 }
+INFO  21:54:22,658 - #3 {
+INFO  21:54:22,658 - #45 int
+INFO  21:54:22,659 - #45 f1
+INFO  21:54:22,659 - #12 (
+INFO  21:54:22,659 - #45 int
+INFO  21:54:22,659 - #45 x
+INFO  21:54:22,659 - #13 )
+INFO  21:54:22,659 - #3 {
+INFO  21:54:22,660 - #20 return
+INFO  21:54:22,660 - #45 x
+INFO  21:54:22,660 - #6 ;
+INFO  21:54:22,661 - #4 }
+INFO  21:54:22,661 - #45 int
+INFO  21:54:22,662 - #45 f2
+INFO  21:54:22,662 - #12 (
+INFO  21:54:22,662 - #45 int
+INFO  21:54:22,662 - #45 x
+INFO  21:54:22,662 - #8 ,
+INFO  21:54:22,662 - #45 bool
+INFO  21:54:22,662 - #45 b
+INFO  21:54:22,662 - #8 ,
+INFO  21:54:22,662 - #45 char
+INFO  21:54:22,662 - #45 x
+INFO  21:54:22,662 - #13 )
+INFO  21:54:22,662 - #45 int
+INFO  21:54:22,663 - #45 a
+INFO  21:54:22,663 - #6 ;
+INFO  21:54:22,663 - #3 {
+INFO  21:54:22,663 - #20 return
+INFO  21:54:22,663 - #45 f1
+INFO  21:54:22,663 - #12 (
+INFO  21:54:22,663 - #45 x
+INFO  21:54:22,663 - #13 )
+INFO  21:54:22,664 - #40 +
+INFO  21:54:22,664 - #45 a
+INFO  21:54:22,664 - #6 ;
+INFO  21:54:22,664 - #4 }
+INFO  21:54:22,664 - #45 int
+INFO  21:54:22,664 - #45 f3
+INFO  21:54:22,664 - #12 (
+INFO  21:54:22,664 - #13 )
+INFO  21:54:22,664 - #3 {
+INFO  21:54:22,665 - #45 f2
+INFO  21:54:22,665 - #12 (
+INFO  21:54:22,665 - #46 1
+INFO  21:54:22,665 - #8 ,
+INFO  21:54:22,665 - #47 1
+INFO  21:54:22,665 - #8 ,
+INFO  21:54:22,665 - #47 0
+INFO  21:54:22,665 - #13 )
+INFO  21:54:22,665 - #6 ;
+INFO  21:54:22,665 - #20 return
+INFO  21:54:22,665 - #46 3
+INFO  21:54:22,665 - #6 ;
+INFO  21:54:22,665 - #4 }
+INFO  21:54:22,665 - #14 void
+INFO  21:54:22,665 - #45 main
+INFO  21:54:22,666 - #12 (
+INFO  21:54:22,666 - #13 )
+INFO  21:54:22,666 - #45 int
+INFO  21:54:22,666 - #45 a
+INFO  21:54:22,666 - #6 ;
+INFO  21:54:22,666 - #3 {
+INFO  21:54:22,666 - #4 }
+INFO  21:54:22,666 - #4 }
+INFO  21:54:22,667 - Program(
+  ProgName(
+   SemTest
+  ) [ProgName]
+  DeclsRec_enum(
+    DeclsRec_enum(
+      DeclsRec_var(
+        DeclsRec_var(
+          DeclsRec_const(
+            DeclsRec_epsilon(
+            ) [DeclsRec_epsilon]
+            ConstDeclRec(
+              Type(
+               int
+              ) [Type]
+              ConDecl(
+               pi
+                TypeConstant_num(
+                 3
+                ) [TypeConstant_num]
+              ) [ConDecl]
+              ConstDeclMore_epsilon(
+              ) [ConstDeclMore_epsilon]
+            ) [ConstDeclRec]
+          ) [DeclsRec_const]
+          VarDeclRec(
+            Type(
+             char
+            ) [Type]
+            VarDecl_primitive(
+             x
+            ) [VarDecl_primitive]
+            VarDeclMore_comma(
+              VarDecl_primitive(
+               y
+              ) [VarDecl_primitive]
+              VarDeclMore_comma(
+                VarDecl_primitive(
+                 z
+                ) [VarDecl_primitive]
+                VarDeclMore_epsilon(
+                ) [VarDeclMore_epsilon]
+              ) [VarDeclMore_comma]
+            ) [VarDeclMore_comma]
+          ) [VarDeclRec]
+        ) [DeclsRec_var]
+        VarDeclRec(
+          Type(
+           int
+          ) [Type]
+          VarDecl_array(
+           r
+          ) [VarDecl_array]
+          VarDeclMore_epsilon(
+          ) [VarDeclMore_epsilon]
+        ) [VarDeclRec]
+      ) [DeclsRec_var]
+      EnumDecl(
+        EnumName(
+         Broj
+        ) [EnumName]
+        EnumFieldDeclRec(
+          EnumFieldDecl(
+           NULA
+            EnumFieldAss_epsilon(
+            ) [EnumFieldAss_epsilon]
+          ) [EnumFieldDecl]
+          EnumFieldDeclMore_comma(
+            EnumFieldDecl(
+             JEDAN
+              EnumFieldAss_epsilon(
+              ) [EnumFieldAss_epsilon]
+            ) [EnumFieldDecl]
+            EnumFieldDeclMore_comma(
+              EnumFieldDecl(
+               PET
+                EnumFieldAss_ass(
+                  EnumFieldValue(
+                   5
+                  ) [EnumFieldValue]
+                ) [EnumFieldAss_ass]
+              ) [EnumFieldDecl]
+              EnumFieldDeclMore_comma(
+                EnumFieldDecl(
+                 DESET
+                  EnumFieldAss_ass(
+                    EnumFieldValue(
+                     10
+                    ) [EnumFieldValue]
+                  ) [EnumFieldAss_ass]
+                ) [EnumFieldDecl]
+                EnumFieldDeclMore_epsRelopilon(
+                ) [EnumFieldDeclMore_epsRelopilon]
+              ) [EnumFieldDeclMore_comma]
+            ) [EnumFieldDeclMore_comma]
+          ) [EnumFieldDeclMore_comma]
+        ) [EnumFieldDeclRec]
+      ) [EnumDecl]
+    ) [DeclsRec_enum]
+    EnumDecl(
+      EnumName(
+       Broj2
+      ) [EnumName]
+      EnumFieldDeclRec(
+        EnumFieldDecl(
+         NULA
+          EnumFieldAss_epsilon(
+          ) [EnumFieldAss_epsilon]
+        ) [EnumFieldDecl]
+        EnumFieldDeclMore_comma(
+          EnumFieldDecl(
+           JEDAN
+            EnumFieldAss_epsilon(
+            ) [EnumFieldAss_epsilon]
+          ) [EnumFieldDecl]
+          EnumFieldDeclMore_comma(
+            EnumFieldDecl(
+             PET
+              EnumFieldAss_ass(
+                EnumFieldValue(
+                 5
+                ) [EnumFieldValue]
+              ) [EnumFieldAss_ass]
+            ) [EnumFieldDecl]
+            EnumFieldDeclMore_comma(
+              EnumFieldDecl(
+               SEST
+                EnumFieldAss_epsilon(
+                ) [EnumFieldAss_epsilon]
+              ) [EnumFieldDecl]
+              EnumFieldDeclMore_comma(
+                EnumFieldDecl(
+                 DEVET
+                  EnumFieldAss_ass(
+                    EnumFieldValue(
+                     9
+                    ) [EnumFieldValue]
+                  ) [EnumFieldAss_ass]
+                ) [EnumFieldDecl]
+                EnumFieldDeclMore_epsRelopilon(
+                ) [EnumFieldDeclMore_epsRelopilon]
+              ) [EnumFieldDeclMore_comma]
+            ) [EnumFieldDeclMore_comma]
+          ) [EnumFieldDeclMore_comma]
+        ) [EnumFieldDeclMore_comma]
+      ) [EnumFieldDeclRec]
+    ) [EnumDecl]
+  ) [DeclsRec_enum]
+  MethodDeclRec_rec(
+    MethodDeclRec_rec(
+      MethodDeclRec_rec(
+        MethodDeclRec_rec(
+          MethodDeclRec_epsilon(
+          ) [MethodDeclRec_epsilon]
+          MethodDecl(
+            MethodReturn_type(
+              Type(
+               int
+              ) [Type]
+            ) [MethodReturn_type]
+            MethodName(
+             f1
+            ) [MethodName]
+            FormPars_yes(
+              FormParmDecl_primitive(
+                Type(
+                 int
+                ) [Type]
+               x
+              ) [FormParmDecl_primitive]
+              FormParmDeclMore_epsilon(
+              ) [FormParmDeclMore_epsilon]
+            ) [FormPars_yes]
+            VarDeclRecMethod_epsilon(
+            ) [VarDeclRecMethod_epsilon]
+            StatementRec_yes(
+              StatementRec_epsilon(
+              ) [StatementRec_epsilon]
+              Statement_return(
+                ExprRet_yes(
+                  Expr_nonternary(
+                    NonTernaryExpr(
+                      AddopRec_term(
+                        Term(
+                          MulopRec_factor(
+                            Factor(
+                              UnaryMinus_epsilon(
+                              ) [UnaryMinus_epsilon]
+                              Factor_des(
+                                Designator_ident(
+                                 x
+                                ) [Designator_ident]
+                              ) [Factor_des]
+                            ) [Factor]
+                          ) [MulopRec_factor]
+                        ) [Term]
+                      ) [AddopRec_term]
+                    ) [NonTernaryExpr]
+                  ) [Expr_nonternary]
+                ) [ExprRet_yes]
+              ) [Statement_return]
+            ) [StatementRec_yes]
+          ) [MethodDecl]
+        ) [MethodDeclRec_rec]
+        MethodDecl(
+          MethodReturn_type(
+            Type(
+             int
+            ) [Type]
+          ) [MethodReturn_type]
+          MethodName(
+           f2
+          ) [MethodName]
+          FormPars_yes(
+            FormParmDecl_primitive(
+              Type(
+               int
+              ) [Type]
+             x
+            ) [FormParmDecl_primitive]
+            FormParmDeclMore_comma(
+              FormParmDecl_primitive(
+                Type(
+                 bool
+                ) [Type]
+               b
+              ) [FormParmDecl_primitive]
+              FormParmDeclMore_comma(
+                FormParmDecl_primitive(
+                  Type(
+                   char
+                  ) [Type]
+                 x
+                ) [FormParmDecl_primitive]
+                FormParmDeclMore_epsilon(
+                ) [FormParmDeclMore_epsilon]
+              ) [FormParmDeclMore_comma]
+            ) [FormParmDeclMore_comma]
+          ) [FormPars_yes]
+          VarDeclRecMethod_yes(
+            VarDeclRecMethod_epsilon(
+            ) [VarDeclRecMethod_epsilon]
+            VarDeclRec(
+              Type(
+               int
+              ) [Type]
+              VarDecl_primitive(
+               a
+              ) [VarDecl_primitive]
+              VarDeclMore_epsilon(
+              ) [VarDeclMore_epsilon]
+            ) [VarDeclRec]
+          ) [VarDeclRecMethod_yes]
+          StatementRec_yes(
+            StatementRec_epsilon(
+            ) [StatementRec_epsilon]
+            Statement_return(
+              ExprRet_yes(
+                Expr_nonternary(
+                  NonTernaryExpr(
+                    AddopRec_rec(
+                      AddopRec_term(
+                        Term(
+                          MulopRec_factor(
+                            Factor(
+                              UnaryMinus_epsilon(
+                              ) [UnaryMinus_epsilon]
+                              Factor_call(
+                                Designator_ident(
+                                 f1
+                                ) [Designator_ident]
+                                ActPars_rec(
+                                  NewActParList_epsilon(
+                                  ) [NewActParList_epsilon]
+                                  ExprRec_actpar(
+                                    ActPar(
+                                      Expr_nonternary(
+                                        NonTernaryExpr(
+                                          AddopRec_term(
+                                            Term(
+                                              MulopRec_factor(
+                                                Factor(
+                                                  UnaryMinus_epsilon(
+                                                  ) [UnaryMinus_epsilon]
+                                                  Factor_des(
+                                                    Designator_ident(
+                                                     x
+                                                    ) [Designator_ident]
+                                                  ) [Factor_des]
+                                                ) [Factor]
+                                              ) [MulopRec_factor]
+                                            ) [Term]
+                                          ) [AddopRec_term]
+                                        ) [NonTernaryExpr]
+                                      ) [Expr_nonternary]
+                                    ) [ActPar]
+                                  ) [ExprRec_actpar]
+                                ) [ActPars_rec]
+                              ) [Factor_call]
+                            ) [Factor]
+                          ) [MulopRec_factor]
+                        ) [Term]
+                      ) [AddopRec_term]
+                      Addop_plus(
+                      ) [Addop_plus]
+                      Term(
+                        MulopRec_factor(
+                          Factor(
+                            UnaryMinus_epsilon(
+                            ) [UnaryMinus_epsilon]
+                            Factor_des(
+                              Designator_ident(
+                               a
+                              ) [Designator_ident]
+                            ) [Factor_des]
+                          ) [Factor]
+                        ) [MulopRec_factor]
+                      ) [Term]
+                    ) [AddopRec_rec]
+                  ) [NonTernaryExpr]
+                ) [Expr_nonternary]
+              ) [ExprRet_yes]
+            ) [Statement_return]
+          ) [StatementRec_yes]
+        ) [MethodDecl]
+      ) [MethodDeclRec_rec]
+      MethodDecl(
+        MethodReturn_type(
+          Type(
+           int
+          ) [Type]
+        ) [MethodReturn_type]
+        MethodName(
+         f3
+        ) [MethodName]
+        FormPars_epsilon(
+        ) [FormPars_epsilon]
+        VarDeclRecMethod_epsilon(
+        ) [VarDeclRecMethod_epsilon]
+        StatementRec_yes(
+          StatementRec_yes(
+            StatementRec_epsilon(
+            ) [StatementRec_epsilon]
+            Statement_designator(
+              DesignatorStatement_call(
+                Designator_ident(
+                 f2
+                ) [Designator_ident]
+                ActPars_rec(
+                  NewActParList_epsilon(
+                  ) [NewActParList_epsilon]
+                  ExprRec_rec(
+                    ExprRec_rec(
+                      ExprRec_actpar(
+                        ActPar(
+                          Expr_nonternary(
+                            NonTernaryExpr(
+                              AddopRec_term(
+                                Term(
+                                  MulopRec_factor(
+                                    Factor(
+                                      UnaryMinus_epsilon(
+                                      ) [UnaryMinus_epsilon]
+                                      Factor_num(
+                                       1
+                                      ) [Factor_num]
+                                    ) [Factor]
+                                  ) [MulopRec_factor]
+                                ) [Term]
+                              ) [AddopRec_term]
+                            ) [NonTernaryExpr]
+                          ) [Expr_nonternary]
+                        ) [ActPar]
+                      ) [ExprRec_actpar]
+                      ActPar(
+                        Expr_nonternary(
+                          NonTernaryExpr(
+                            AddopRec_term(
+                              Term(
+                                MulopRec_factor(
+                                  Factor(
+                                    UnaryMinus_epsilon(
+                                    ) [UnaryMinus_epsilon]
+                                    Factor_bool(
+                                     1
+                                    ) [Factor_bool]
+                                  ) [Factor]
+                                ) [MulopRec_factor]
+                              ) [Term]
+                            ) [AddopRec_term]
+                          ) [NonTernaryExpr]
+                        ) [Expr_nonternary]
+                      ) [ActPar]
+                    ) [ExprRec_rec]
+                    ActPar(
+                      Expr_nonternary(
+                        NonTernaryExpr(
+                          AddopRec_term(
+                            Term(
+                              MulopRec_factor(
+                                Factor(
+                                  UnaryMinus_epsilon(
+                                  ) [UnaryMinus_epsilon]
+                                  Factor_bool(
+                                   0
+                                  ) [Factor_bool]
+                                ) [Factor]
+                              ) [MulopRec_factor]
+                            ) [Term]
+                          ) [AddopRec_term]
+                        ) [NonTernaryExpr]
+                      ) [Expr_nonternary]
+                    ) [ActPar]
+                  ) [ExprRec_rec]
+                ) [ActPars_rec]
+              ) [DesignatorStatement_call]
+            ) [Statement_designator]
+          ) [StatementRec_yes]
+          Statement_return(
+            ExprRet_yes(
+              Expr_nonternary(
+                NonTernaryExpr(
+                  AddopRec_term(
+                    Term(
+                      MulopRec_factor(
+                        Factor(
+                          UnaryMinus_epsilon(
+                          ) [UnaryMinus_epsilon]
+                          Factor_num(
+                           3
+                          ) [Factor_num]
+                        ) [Factor]
+                      ) [MulopRec_factor]
+                    ) [Term]
+                  ) [AddopRec_term]
+                ) [NonTernaryExpr]
+              ) [Expr_nonternary]
+            ) [ExprRet_yes]
+          ) [Statement_return]
+        ) [StatementRec_yes]
+      ) [MethodDecl]
+    ) [MethodDeclRec_rec]
+    MethodDecl(
+      MethodReturn_void(
+      ) [MethodReturn_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormPars_epsilon(
+      ) [FormPars_epsilon]
+      VarDeclRecMethod_yes(
+        VarDeclRecMethod_epsilon(
+        ) [VarDeclRecMethod_epsilon]
+        VarDeclRec(
+          Type(
+           int
+          ) [Type]
+          VarDecl_primitive(
+           a
+          ) [VarDecl_primitive]
+          VarDeclMore_epsilon(
+          ) [VarDeclMore_epsilon]
+        ) [VarDeclRec]
+      ) [VarDeclRecMethod_yes]
+      StatementRec_epsilon(
+      ) [StatementRec_epsilon]
+    ) [MethodDecl]
+  ) [MethodDeclRec_rec]
+) [Program]
+INFO  21:54:22,668 - ===================================
+ERROR 21:54:22,672 - Dvostruka deklaracija varijable x na liniji 10
+ERROR 21:54:22,673 - [DesignatorStatement_call] Pogresan broj parametra u pozivu funkcije f2 na liniji 12
+INFO  21:54:22,673 - ===================================
+ERROR 21:54:22,673 - Parsiranje NIJE uspesno
