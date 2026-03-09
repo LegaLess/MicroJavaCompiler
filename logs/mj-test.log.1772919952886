@@ -1,0 +1,431 @@
+INFO  22:44:00,686 - Compiling source file: /home/kolegaless/BitniPodaci/Faks/Cetvrta godina/7. sem/PP1/Projekat/projekat_workspace/MJCompiler/test/program.mj
+INFO  22:44:00,704 - #2 program
+INFO  22:44:00,704 - #45 Test123
+INFO  22:44:00,704 - #5 const
+INFO  22:44:00,705 - #45 int
+INFO  22:44:00,705 - #45 pi
+INFO  22:44:00,705 - #7 =
+INFO  22:44:00,705 - #46 3
+INFO  22:44:00,705 - #6 ;
+INFO  22:44:00,705 - #3 {
+INFO  22:44:00,706 - #14 void
+INFO  22:44:00,706 - #45 main
+INFO  22:44:00,706 - #12 (
+INFO  22:44:00,706 - #13 )
+INFO  22:44:00,706 - #45 int
+INFO  22:44:00,707 - #45 a
+INFO  22:44:00,707 - #8 ,
+INFO  22:44:00,707 - #45 b
+INFO  22:44:00,707 - #6 ;
+INFO  22:44:00,707 - #45 char
+INFO  22:44:00,707 - #45 c
+INFO  22:44:00,707 - #9 [
+INFO  22:44:00,707 - #10 ]
+INFO  22:44:00,708 - #6 ;
+INFO  22:44:00,708 - #45 int
+INFO  22:44:00,708 - #45 x
+INFO  22:44:00,708 - #9 [
+INFO  22:44:00,708 - #10 ]
+INFO  22:44:00,708 - #6 ;
+INFO  22:44:00,708 - #3 {
+INFO  22:44:00,708 - #45 a
+INFO  22:44:00,708 - #7 =
+INFO  22:44:00,708 - #46 2
+INFO  22:44:00,709 - #6 ;
+INFO  22:44:00,709 - #45 a
+INFO  22:44:00,710 - #28 ++
+INFO  22:44:00,710 - #6 ;
+INFO  22:44:00,710 - #45 x
+INFO  22:44:00,710 - #7 =
+INFO  22:44:00,710 - #36 new
+INFO  22:44:00,710 - #45 int
+INFO  22:44:00,710 - #9 [
+INFO  22:44:00,710 - #46 3
+INFO  22:44:00,710 - #10 ]
+INFO  22:44:00,710 - #6 ;
+INFO  22:44:00,710 - #45 x
+INFO  22:44:00,710 - #9 [
+INFO  22:44:00,711 - #46 3
+INFO  22:44:00,711 - #10 ]
+INFO  22:44:00,711 - #7 =
+INFO  22:44:00,711 - #46 5
+INFO  22:44:00,711 - #6 ;
+INFO  22:44:00,711 - #22 print
+INFO  22:44:00,711 - #12 (
+INFO  22:44:00,711 - #45 a
+INFO  22:44:00,711 - #13 )
+INFO  22:44:00,712 - #6 ;
+INFO  22:44:00,712 - #45 a
+INFO  22:44:00,712 - #29 --
+INFO  22:44:00,712 - #6 ;
+INFO  22:44:00,712 - #22 print
+INFO  22:44:00,712 - #12 (
+INFO  22:44:00,712 - #45 a
+INFO  22:44:00,712 - #13 )
+INFO  22:44:00,712 - #6 ;
+INFO  22:44:00,712 - #45 x
+INFO  22:44:00,712 - #9 [
+INFO  22:44:00,712 - #46 3
+INFO  22:44:00,712 - #10 ]
+INFO  22:44:00,712 - #29 --
+INFO  22:44:00,712 - #6 ;
+INFO  22:44:00,712 - #22 print
+INFO  22:44:00,712 - #12 (
+INFO  22:44:00,712 - #45 x
+INFO  22:44:00,712 - #9 [
+INFO  22:44:00,713 - #46 3
+INFO  22:44:00,713 - #10 ]
+INFO  22:44:00,713 - #13 )
+INFO  22:44:00,713 - #6 ;
+INFO  22:44:00,713 - #4 }
+INFO  22:44:00,713 - #4 }
+INFO  22:44:00,714 - Program(
+  ProgName(
+   Test123
+  ) [ProgName]
+  DeclsRec_const(
+    DeclsRec_epsilon(
+    ) [DeclsRec_epsilon]
+    ConstDeclRec(
+      Type(
+       int
+      ) [Type]
+      ConDecl(
+       pi
+        TypeConstant_num(
+         3
+        ) [TypeConstant_num]
+      ) [ConDecl]
+      ConstDeclMore_epsilon(
+      ) [ConstDeclMore_epsilon]
+    ) [ConstDeclRec]
+  ) [DeclsRec_const]
+  MethodDeclRec_rec(
+    MethodDeclRec_epsilon(
+    ) [MethodDeclRec_epsilon]
+    MethodDecl(
+      MethodReturn_void(
+      ) [MethodReturn_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormPars_epsilon(
+      ) [FormPars_epsilon]
+      VarDeclRecMethod_yes(
+        VarDeclRecMethod_yes(
+          VarDeclRecMethod_yes(
+            VarDeclRecMethod_epsilon(
+            ) [VarDeclRecMethod_epsilon]
+            VarDeclRec(
+              Type(
+               int
+              ) [Type]
+              VarDecl_primitive(
+               a
+              ) [VarDecl_primitive]
+              VarDeclMore_comma(
+                VarDecl_primitive(
+                 b
+                ) [VarDecl_primitive]
+                VarDeclMore_epsilon(
+                ) [VarDeclMore_epsilon]
+              ) [VarDeclMore_comma]
+            ) [VarDeclRec]
+          ) [VarDeclRecMethod_yes]
+          VarDeclRec(
+            Type(
+             char
+            ) [Type]
+            VarDecl_array(
+             c
+            ) [VarDecl_array]
+            VarDeclMore_epsilon(
+            ) [VarDeclMore_epsilon]
+          ) [VarDeclRec]
+        ) [VarDeclRecMethod_yes]
+        VarDeclRec(
+          Type(
+           int
+          ) [Type]
+          VarDecl_array(
+           x
+          ) [VarDecl_array]
+          VarDeclMore_epsilon(
+          ) [VarDeclMore_epsilon]
+        ) [VarDeclRec]
+      ) [VarDeclRecMethod_yes]
+      StatementRec_yes(
+        StatementRec_yes(
+          StatementRec_yes(
+            StatementRec_yes(
+              StatementRec_yes(
+                StatementRec_yes(
+                  StatementRec_yes(
+                    StatementRec_yes(
+                      StatementRec_yes(
+                        StatementRec_epsilon(
+                        ) [StatementRec_epsilon]
+                        Statement_designator(
+                          DesignatorStatement_ass(
+                            Designator_ident(
+                             a
+                            ) [Designator_ident]
+                            Assignop(
+                            ) [Assignop]
+                            Expr_nonternary(
+                              NonTernaryExpr(
+                                AddopRec_term(
+                                  Term(
+                                    MulopRec_factor(
+                                      Factor(
+                                        UnaryMinus_epsilon(
+                                        ) [UnaryMinus_epsilon]
+                                        Factor_num(
+                                         2
+                                        ) [Factor_num]
+                                      ) [Factor]
+                                    ) [MulopRec_factor]
+                                  ) [Term]
+                                ) [AddopRec_term]
+                              ) [NonTernaryExpr]
+                            ) [Expr_nonternary]
+                          ) [DesignatorStatement_ass]
+                        ) [Statement_designator]
+                      ) [StatementRec_yes]
+                      Statement_designator(
+                        DesignatorStatement_inc(
+                          Designator_ident(
+                           a
+                          ) [Designator_ident]
+                        ) [DesignatorStatement_inc]
+                      ) [Statement_designator]
+                    ) [StatementRec_yes]
+                    Statement_designator(
+                      DesignatorStatement_ass(
+                        Designator_ident(
+                         x
+                        ) [Designator_ident]
+                        Assignop(
+                        ) [Assignop]
+                        Expr_nonternary(
+                          NonTernaryExpr(
+                            AddopRec_term(
+                              Term(
+                                MulopRec_factor(
+                                  Factor(
+                                    UnaryMinus_epsilon(
+                                    ) [UnaryMinus_epsilon]
+                                    Factor_new_array(
+                                      Type(
+                                       int
+                                      ) [Type]
+                                      Expr_nonternary(
+                                        NonTernaryExpr(
+                                          AddopRec_term(
+                                            Term(
+                                              MulopRec_factor(
+                                                Factor(
+                                                  UnaryMinus_epsilon(
+                                                  ) [UnaryMinus_epsilon]
+                                                  Factor_num(
+                                                   3
+                                                  ) [Factor_num]
+                                                ) [Factor]
+                                              ) [MulopRec_factor]
+                                            ) [Term]
+                                          ) [AddopRec_term]
+                                        ) [NonTernaryExpr]
+                                      ) [Expr_nonternary]
+                                    ) [Factor_new_array]
+                                  ) [Factor]
+                                ) [MulopRec_factor]
+                              ) [Term]
+                            ) [AddopRec_term]
+                          ) [NonTernaryExpr]
+                        ) [Expr_nonternary]
+                      ) [DesignatorStatement_ass]
+                    ) [Statement_designator]
+                  ) [StatementRec_yes]
+                  Statement_designator(
+                    DesignatorStatement_ass(
+                      Designator_array(
+                        DesignatorName(
+                         x
+                        ) [DesignatorName]
+                        Expr_nonternary(
+                          NonTernaryExpr(
+                            AddopRec_term(
+                              Term(
+                                MulopRec_factor(
+                                  Factor(
+                                    UnaryMinus_epsilon(
+                                    ) [UnaryMinus_epsilon]
+                                    Factor_num(
+                                     3
+                                    ) [Factor_num]
+                                  ) [Factor]
+                                ) [MulopRec_factor]
+                              ) [Term]
+                            ) [AddopRec_term]
+                          ) [NonTernaryExpr]
+                        ) [Expr_nonternary]
+                      ) [Designator_array]
+                      Assignop(
+                      ) [Assignop]
+                      Expr_nonternary(
+                        NonTernaryExpr(
+                          AddopRec_term(
+                            Term(
+                              MulopRec_factor(
+                                Factor(
+                                  UnaryMinus_epsilon(
+                                  ) [UnaryMinus_epsilon]
+                                  Factor_num(
+                                   5
+                                  ) [Factor_num]
+                                ) [Factor]
+                              ) [MulopRec_factor]
+                            ) [Term]
+                          ) [AddopRec_term]
+                        ) [NonTernaryExpr]
+                      ) [Expr_nonternary]
+                    ) [DesignatorStatement_ass]
+                  ) [Statement_designator]
+                ) [StatementRec_yes]
+                Statement_print(
+                  Expr_nonternary(
+                    NonTernaryExpr(
+                      AddopRec_term(
+                        Term(
+                          MulopRec_factor(
+                            Factor(
+                              UnaryMinus_epsilon(
+                              ) [UnaryMinus_epsilon]
+                              Factor_des(
+                                Designator_ident(
+                                 a
+                                ) [Designator_ident]
+                              ) [Factor_des]
+                            ) [Factor]
+                          ) [MulopRec_factor]
+                        ) [Term]
+                      ) [AddopRec_term]
+                    ) [NonTernaryExpr]
+                  ) [Expr_nonternary]
+                  PrintSecondParam_epsilon(
+                  ) [PrintSecondParam_epsilon]
+                ) [Statement_print]
+              ) [StatementRec_yes]
+              Statement_designator(
+                DesignatorStatement_dec(
+                  Designator_ident(
+                   a
+                  ) [Designator_ident]
+                ) [DesignatorStatement_dec]
+              ) [Statement_designator]
+            ) [StatementRec_yes]
+            Statement_print(
+              Expr_nonternary(
+                NonTernaryExpr(
+                  AddopRec_term(
+                    Term(
+                      MulopRec_factor(
+                        Factor(
+                          UnaryMinus_epsilon(
+                          ) [UnaryMinus_epsilon]
+                          Factor_des(
+                            Designator_ident(
+                             a
+                            ) [Designator_ident]
+                          ) [Factor_des]
+                        ) [Factor]
+                      ) [MulopRec_factor]
+                    ) [Term]
+                  ) [AddopRec_term]
+                ) [NonTernaryExpr]
+              ) [Expr_nonternary]
+              PrintSecondParam_epsilon(
+              ) [PrintSecondParam_epsilon]
+            ) [Statement_print]
+          ) [StatementRec_yes]
+          Statement_designator(
+            DesignatorStatement_dec(
+              Designator_array(
+                DesignatorName(
+                 x
+                ) [DesignatorName]
+                Expr_nonternary(
+                  NonTernaryExpr(
+                    AddopRec_term(
+                      Term(
+                        MulopRec_factor(
+                          Factor(
+                            UnaryMinus_epsilon(
+                            ) [UnaryMinus_epsilon]
+                            Factor_num(
+                             3
+                            ) [Factor_num]
+                          ) [Factor]
+                        ) [MulopRec_factor]
+                      ) [Term]
+                    ) [AddopRec_term]
+                  ) [NonTernaryExpr]
+                ) [Expr_nonternary]
+              ) [Designator_array]
+            ) [DesignatorStatement_dec]
+          ) [Statement_designator]
+        ) [StatementRec_yes]
+        Statement_print(
+          Expr_nonternary(
+            NonTernaryExpr(
+              AddopRec_term(
+                Term(
+                  MulopRec_factor(
+                    Factor(
+                      UnaryMinus_epsilon(
+                      ) [UnaryMinus_epsilon]
+                      Factor_des(
+                        Designator_array(
+                          DesignatorName(
+                           x
+                          ) [DesignatorName]
+                          Expr_nonternary(
+                            NonTernaryExpr(
+                              AddopRec_term(
+                                Term(
+                                  MulopRec_factor(
+                                    Factor(
+                                      UnaryMinus_epsilon(
+                                      ) [UnaryMinus_epsilon]
+                                      Factor_num(
+                                       3
+                                      ) [Factor_num]
+                                    ) [Factor]
+                                  ) [MulopRec_factor]
+                                ) [Term]
+                              ) [AddopRec_term]
+                            ) [NonTernaryExpr]
+                          ) [Expr_nonternary]
+                        ) [Designator_array]
+                      ) [Factor_des]
+                    ) [Factor]
+                  ) [MulopRec_factor]
+                ) [Term]
+              ) [AddopRec_term]
+            ) [NonTernaryExpr]
+          ) [Expr_nonternary]
+          PrintSecondParam_epsilon(
+          ) [PrintSecondParam_epsilon]
+        ) [Statement_print]
+      ) [StatementRec_yes]
+    ) [MethodDecl]
+  ) [MethodDeclRec_rec]
+) [Program]
+INFO  22:44:00,714 - ===================================
+INFO  22:44:00,719 - Pristup elementu niza: x [Kind: 1,  Name: x,  Type: 3,  Adr: 3,  Level: 1,  fpPos: 0] na liniji 10
+INFO  22:44:00,719 - Pristup lokalnoj promenljivi a [Kind: 1,  Name: a,  Type: 1,  Adr: 0,  Level: 1,  fpPos: 0] na liniji 12
+INFO  22:44:00,719 - Pristup lokalnoj promenljivi a [Kind: 1,  Name: a,  Type: 1,  Adr: 0,  Level: 1,  fpPos: 0] na liniji 15
+INFO  22:44:00,719 - Pristup elementu niza: x [Kind: 1,  Name: x,  Type: 3,  Adr: 3,  Level: 1,  fpPos: 0] na liniji 17
+INFO  22:44:00,719 - Pristup elementu niza: x [Kind: 1,  Name: x,  Type: 3,  Adr: 3,  Level: 1,  fpPos: 0] na liniji 18
+INFO  22:44:00,719 - ===================================
+INFO  22:44:00,721 - Sve faze uspesno izvrsene!

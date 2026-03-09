@@ -1,0 +1,2381 @@
+INFO  01:02:30,774 - Compiling source file: /home/kolegaless/BitniPodaci/Faks/Cetvrta godina/7. sem/PP1/Projekat/projekat_workspace/MJCompiler/test/program.mj
+INFO  01:02:30,796 - #2 program
+INFO  01:02:30,796 - #45 test301
+INFO  01:02:30,796 - #11 enum
+INFO  01:02:30,797 - #45 Broj
+INFO  01:02:30,797 - #3 {
+INFO  01:02:30,797 - #45 NULA
+INFO  01:02:30,797 - #8 ,
+INFO  01:02:30,798 - #45 JEDAN
+INFO  01:02:30,798 - #8 ,
+INFO  01:02:30,798 - #45 PET
+INFO  01:02:30,798 - #7 =
+INFO  01:02:30,798 - #46 5
+INFO  01:02:30,798 - #8 ,
+INFO  01:02:30,798 - #45 DESET
+INFO  01:02:30,798 - #7 =
+INFO  01:02:30,798 - #46 10
+INFO  01:02:30,798 - #4 }
+INFO  01:02:30,799 - #5 const
+INFO  01:02:30,799 - #45 int
+INFO  01:02:30,799 - #45 nula
+INFO  01:02:30,800 - #7 =
+INFO  01:02:30,800 - #46 0
+INFO  01:02:30,800 - #6 ;
+INFO  01:02:30,800 - #5 const
+INFO  01:02:30,801 - #45 int
+INFO  01:02:30,801 - #45 jedan
+INFO  01:02:30,801 - #7 =
+INFO  01:02:30,801 - #46 1
+INFO  01:02:30,801 - #6 ;
+INFO  01:02:30,801 - #5 const
+INFO  01:02:30,801 - #45 int
+INFO  01:02:30,801 - #45 pet
+INFO  01:02:30,801 - #7 =
+INFO  01:02:30,801 - #46 5
+INFO  01:02:30,801 - #6 ;
+INFO  01:02:30,801 - #45 int
+INFO  01:02:30,801 - #45 niz
+INFO  01:02:30,801 - #9 [
+INFO  01:02:30,801 - #10 ]
+INFO  01:02:30,802 - #6 ;
+INFO  01:02:30,802 - #45 char
+INFO  01:02:30,802 - #45 nizch
+INFO  01:02:30,802 - #9 [
+INFO  01:02:30,802 - #10 ]
+INFO  01:02:30,802 - #6 ;
+INFO  01:02:30,803 - #45 int
+INFO  01:02:30,803 - #45 a
+INFO  01:02:30,803 - #6 ;
+INFO  01:02:30,803 - #3 {
+INFO  01:02:30,803 - #14 void
+INFO  01:02:30,803 - #45 main
+INFO  01:02:30,803 - #12 (
+INFO  01:02:30,804 - #13 )
+INFO  01:02:30,804 - #45 int
+INFO  01:02:30,804 - #45 bodovi
+INFO  01:02:30,804 - #6 ;
+INFO  01:02:30,804 - #45 int
+INFO  01:02:30,804 - #45 temp
+INFO  01:02:30,805 - #6 ;
+INFO  01:02:30,805 - #45 Broj
+INFO  01:02:30,805 - #45 nula
+INFO  01:02:30,805 - #8 ,
+INFO  01:02:30,805 - #45 jedan
+INFO  01:02:30,805 - #6 ;
+INFO  01:02:30,805 - #45 bool
+INFO  01:02:30,805 - #45 bt
+INFO  01:02:30,805 - #6 ;
+INFO  01:02:30,805 - #3 {
+INFO  01:02:30,805 - #45 nula
+INFO  01:02:30,806 - #7 =
+INFO  01:02:30,806 - #45 Broj
+INFO  01:02:30,806 - #44 .
+INFO  01:02:30,807 - #45 NULA
+INFO  01:02:30,807 - #6 ;
+INFO  01:02:30,808 - #22 print
+INFO  01:02:30,808 - #12 (
+INFO  01:02:30,808 - #45 nula
+INFO  01:02:30,808 - #13 )
+INFO  01:02:30,808 - #6 ;
+INFO  01:02:30,808 - #45 jedan
+INFO  01:02:30,808 - #7 =
+INFO  01:02:30,808 - #45 Broj
+INFO  01:02:30,808 - #44 .
+INFO  01:02:30,808 - #45 JEDAN
+INFO  01:02:30,808 - #6 ;
+INFO  01:02:30,809 - #45 bodovi
+INFO  01:02:30,809 - #7 =
+INFO  01:02:30,809 - #46 0
+INFO  01:02:30,809 - #6 ;
+INFO  01:02:30,809 - #45 bodovi
+INFO  01:02:30,809 - #28 ++
+INFO  01:02:30,809 - #6 ;
+INFO  01:02:30,809 - #45 bodovi
+INFO  01:02:30,809 - #7 =
+INFO  01:02:30,809 - #45 bodovi
+INFO  01:02:30,809 - #40 +
+INFO  01:02:30,809 - #45 jedan
+INFO  01:02:30,809 - #6 ;
+INFO  01:02:30,809 - #45 bodovi
+INFO  01:02:30,810 - #7 =
+INFO  01:02:30,810 - #45 bodovi
+INFO  01:02:30,810 - #37 *
+INFO  01:02:30,810 - #45 pet
+INFO  01:02:30,810 - #6 ;
+INFO  01:02:30,810 - #45 bodovi
+INFO  01:02:30,810 - #29 --
+INFO  01:02:30,810 - #6 ;
+INFO  01:02:30,810 - #22 print
+INFO  01:02:30,810 - #12 (
+INFO  01:02:30,810 - #45 bodovi
+INFO  01:02:30,810 - #13 )
+INFO  01:02:30,810 - #6 ;
+INFO  01:02:30,810 - #22 print
+INFO  01:02:30,810 - #12 (
+INFO  01:02:30,810 - #45 eol
+INFO  01:02:30,810 - #13 )
+INFO  01:02:30,810 - #6 ;
+INFO  01:02:30,810 - #45 niz
+INFO  01:02:30,810 - #7 =
+INFO  01:02:30,810 - #36 new
+INFO  01:02:30,811 - #45 int
+INFO  01:02:30,811 - #9 [
+INFO  01:02:30,811 - #46 3
+INFO  01:02:30,811 - #10 ]
+INFO  01:02:30,811 - #6 ;
+INFO  01:02:30,811 - #45 niz
+INFO  01:02:30,811 - #9 [
+INFO  01:02:30,811 - #45 nula
+INFO  01:02:30,811 - #10 ]
+INFO  01:02:30,811 - #7 =
+INFO  01:02:30,811 - #46 2
+INFO  01:02:30,811 - #6 ;
+INFO  01:02:30,811 - #45 niz
+INFO  01:02:30,811 - #9 [
+INFO  01:02:30,811 - #45 jedan
+INFO  01:02:30,811 - #10 ]
+INFO  01:02:30,811 - #7 =
+INFO  01:02:30,811 - #46 3
+INFO  01:02:30,811 - #6 ;
+INFO  01:02:30,811 - #45 niz
+INFO  01:02:30,812 - #9 [
+INFO  01:02:30,812 - #45 niz
+INFO  01:02:30,812 - #9 [
+INFO  01:02:30,812 - #45 nula
+INFO  01:02:30,812 - #10 ]
+INFO  01:02:30,812 - #10 ]
+INFO  01:02:30,812 - #7 =
+INFO  01:02:30,812 - #45 niz
+INFO  01:02:30,812 - #9 [
+INFO  01:02:30,812 - #46 1
+INFO  01:02:30,812 - #10 ]
+INFO  01:02:30,812 - #37 *
+INFO  01:02:30,812 - #46 4
+INFO  01:02:30,812 - #6 ;
+INFO  01:02:30,812 - #45 bodovi
+INFO  01:02:30,812 - #7 =
+INFO  01:02:30,812 - #45 niz
+INFO  01:02:30,812 - #9 [
+INFO  01:02:30,812 - #46 2
+INFO  01:02:30,812 - #10 ]
+INFO  01:02:30,812 - #38 /
+INFO  01:02:30,812 - #45 niz
+INFO  01:02:30,813 - #9 [
+INFO  01:02:30,813 - #46 0
+INFO  01:02:30,813 - #10 ]
+INFO  01:02:30,813 - #6 ;
+INFO  01:02:30,813 - #22 print
+INFO  01:02:30,813 - #12 (
+INFO  01:02:30,813 - #45 bodovi
+INFO  01:02:30,813 - #13 )
+INFO  01:02:30,813 - #6 ;
+INFO  01:02:30,813 - #22 print
+INFO  01:02:30,813 - #12 (
+INFO  01:02:30,813 - #45 eol
+INFO  01:02:30,813 - #13 )
+INFO  01:02:30,813 - #6 ;
+INFO  01:02:30,813 - #22 print
+INFO  01:02:30,813 - #12 (
+INFO  01:02:30,813 - #45 niz
+INFO  01:02:30,813 - #9 [
+INFO  01:02:30,813 - #46 2
+INFO  01:02:30,813 - #10 ]
+INFO  01:02:30,814 - #13 )
+INFO  01:02:30,814 - #6 ;
+INFO  01:02:30,814 - #22 print
+INFO  01:02:30,814 - #12 (
+INFO  01:02:30,814 - #45 eol
+INFO  01:02:30,814 - #13 )
+INFO  01:02:30,814 - #6 ;
+INFO  01:02:30,814 - #45 nizch
+INFO  01:02:30,814 - #7 =
+INFO  01:02:30,814 - #36 new
+INFO  01:02:30,814 - #45 char
+INFO  01:02:30,814 - #9 [
+INFO  01:02:30,814 - #46 3
+INFO  01:02:30,814 - #10 ]
+INFO  01:02:30,814 - #6 ;
+INFO  01:02:30,814 - #45 nizch
+INFO  01:02:30,814 - #9 [
+INFO  01:02:30,814 - #46 0
+INFO  01:02:30,814 - #10 ]
+INFO  01:02:30,814 - #7 =
+INFO  01:02:30,814 - #48 a
+INFO  01:02:30,814 - #6 ;
+INFO  01:02:30,814 - #45 nizch
+INFO  01:02:30,814 - #9 [
+INFO  01:02:30,814 - #45 jedan
+INFO  01:02:30,814 - #10 ]
+INFO  01:02:30,815 - #7 =
+INFO  01:02:30,815 - #48 b
+INFO  01:02:30,815 - #6 ;
+INFO  01:02:30,815 - #45 nizch
+INFO  01:02:30,815 - #9 [
+INFO  01:02:30,815 - #45 pet
+INFO  01:02:30,815 - #41 -
+INFO  01:02:30,815 - #46 3
+INFO  01:02:30,815 - #10 ]
+INFO  01:02:30,815 - #7 =
+INFO  01:02:30,815 - #48 c
+INFO  01:02:30,815 - #6 ;
+INFO  01:02:30,817 - #22 print
+INFO  01:02:30,817 - #12 (
+INFO  01:02:30,817 - #45 nizch
+INFO  01:02:30,817 - #9 [
+INFO  01:02:30,817 - #46 1
+INFO  01:02:30,817 - #10 ]
+INFO  01:02:30,817 - #13 )
+INFO  01:02:30,817 - #6 ;
+INFO  01:02:30,817 - #22 print
+INFO  01:02:30,817 - #12 (
+INFO  01:02:30,817 - #45 eol
+INFO  01:02:30,817 - #13 )
+INFO  01:02:30,817 - #6 ;
+INFO  01:02:30,817 - #22 print
+INFO  01:02:30,817 - #12 (
+INFO  01:02:30,817 - #45 nizch
+INFO  01:02:30,817 - #9 [
+INFO  01:02:30,817 - #45 jedan
+INFO  01:02:30,817 - #37 *
+INFO  01:02:30,817 - #46 2
+INFO  01:02:30,817 - #10 ]
+INFO  01:02:30,817 - #13 )
+INFO  01:02:30,817 - #6 ;
+INFO  01:02:30,817 - #22 print
+INFO  01:02:30,817 - #12 (
+INFO  01:02:30,817 - #45 eol
+INFO  01:02:30,817 - #13 )
+INFO  01:02:30,817 - #6 ;
+INFO  01:02:30,817 - #22 print
+INFO  01:02:30,817 - #12 (
+INFO  01:02:30,818 - #45 ord
+INFO  01:02:30,818 - #12 (
+INFO  01:02:30,818 - #45 nizch
+INFO  01:02:30,818 - #9 [
+INFO  01:02:30,818 - #46 0
+INFO  01:02:30,818 - #10 ]
+INFO  01:02:30,818 - #13 )
+INFO  01:02:30,818 - #13 )
+INFO  01:02:30,819 - #6 ;
+INFO  01:02:30,819 - #22 print
+INFO  01:02:30,819 - #12 (
+INFO  01:02:30,819 - #45 nizch
+INFO  01:02:30,819 - #44 .
+INFO  01:02:30,819 - #43 length
+INFO  01:02:30,819 - #13 )
+INFO  01:02:30,819 - #6 ;
+INFO  01:02:30,819 - #22 print
+INFO  01:02:30,819 - #12 (
+INFO  01:02:30,819 - #45 niz
+INFO  01:02:30,819 - #44 .
+INFO  01:02:30,819 - #43 length
+INFO  01:02:30,819 - #13 )
+INFO  01:02:30,819 - #6 ;
+INFO  01:02:30,819 - #45 a
+INFO  01:02:30,819 - #7 =
+INFO  01:02:30,819 - #46 1
+INFO  01:02:30,819 - #6 ;
+INFO  01:02:30,819 - #21 read
+INFO  01:02:30,819 - #12 (
+INFO  01:02:30,819 - #45 bodovi
+INFO  01:02:30,819 - #13 )
+INFO  01:02:30,819 - #6 ;
+INFO  01:02:30,819 - #45 bodovi
+INFO  01:02:30,819 - #7 =
+INFO  01:02:30,819 - #41 -
+INFO  01:02:30,819 - #45 bodovi
+INFO  01:02:30,820 - #40 +
+INFO  01:02:30,820 - #12 (
+INFO  01:02:30,820 - #45 pet
+INFO  01:02:30,820 - #37 *
+INFO  01:02:30,820 - #45 a
+INFO  01:02:30,820 - #38 /
+INFO  01:02:30,820 - #46 2
+INFO  01:02:30,820 - #41 -
+INFO  01:02:30,820 - #45 nula
+INFO  01:02:30,820 - #13 )
+INFO  01:02:30,820 - #37 *
+INFO  01:02:30,820 - #45 bodovi
+INFO  01:02:30,820 - #41 -
+INFO  01:02:30,820 - #12 (
+INFO  01:02:30,820 - #46 3
+INFO  01:02:30,820 - #39 %
+INFO  01:02:30,820 - #46 2
+INFO  01:02:30,820 - #40 +
+INFO  01:02:30,820 - #46 3
+INFO  01:02:30,820 - #37 *
+INFO  01:02:30,820 - #46 2
+INFO  01:02:30,820 - #41 -
+INFO  01:02:30,820 - #46 7
+INFO  01:02:30,820 - #13 )
+INFO  01:02:30,820 - #6 ;
+INFO  01:02:30,820 - #22 print
+INFO  01:02:30,820 - #12 (
+INFO  01:02:30,820 - #45 bodovi
+INFO  01:02:30,820 - #13 )
+INFO  01:02:30,820 - #6 ;
+INFO  01:02:30,820 - #21 read
+INFO  01:02:30,821 - #12 (
+INFO  01:02:30,821 - #45 bodovi
+INFO  01:02:30,821 - #13 )
+INFO  01:02:30,821 - #6 ;
+INFO  01:02:30,821 - #45 bt
+INFO  01:02:30,821 - #7 =
+INFO  01:02:30,821 - #47 1
+INFO  01:02:30,821 - #6 ;
+INFO  01:02:30,821 - #22 print
+INFO  01:02:30,821 - #12 (
+INFO  01:02:30,821 - #45 bt
+INFO  01:02:30,821 - #42 ?
+INFO  01:02:30,822 - #45 bodovi
+INFO  01:02:30,822 - #25 :
+INFO  01:02:30,822 - #45 bodovi
+INFO  01:02:30,822 - #40 +
+INFO  01:02:30,822 - #46 10
+INFO  01:02:30,822 - #13 )
+INFO  01:02:30,822 - #6 ;
+INFO  01:02:30,822 - #22 print
+INFO  01:02:30,822 - #12 (
+INFO  01:02:30,822 - #47 0
+INFO  01:02:30,822 - #42 ?
+INFO  01:02:30,822 - #45 bodovi
+INFO  01:02:30,822 - #40 +
+INFO  01:02:30,822 - #46 20
+INFO  01:02:30,822 - #25 :
+INFO  01:02:30,822 - #45 bodovi
+INFO  01:02:30,822 - #40 +
+INFO  01:02:30,822 - #46 30
+INFO  01:02:30,822 - #13 )
+INFO  01:02:30,822 - #6 ;
+INFO  01:02:30,822 - #22 print
+INFO  01:02:30,822 - #12 (
+INFO  01:02:30,822 - #45 bodovi
+INFO  01:02:30,822 - #32 >
+INFO  01:02:30,822 - #46 10
+INFO  01:02:30,823 - #42 ?
+INFO  01:02:30,823 - #48 +
+INFO  01:02:30,823 - #25 :
+INFO  01:02:30,823 - #48 -
+INFO  01:02:30,823 - #13 )
+INFO  01:02:30,823 - #6 ;
+INFO  01:02:30,823 - #4 }
+INFO  01:02:30,823 - #4 }
+INFO  01:02:30,830 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  DeclsRec_var(
+    DeclsRec_var(
+      DeclsRec_var(
+        DeclsRec_const(
+          DeclsRec_const(
+            DeclsRec_const(
+              DeclsRec_enum(
+                DeclsRec_epsilon(
+                ) [DeclsRec_epsilon]
+                EnumDecl(
+                  EnumName(
+                   Broj
+                  ) [EnumName]
+                  EnumFieldDeclRec(
+                    EnumFieldDecl(
+                     NULA
+                      EnumFieldAss_epsilon(
+                      ) [EnumFieldAss_epsilon]
+                    ) [EnumFieldDecl]
+                    EnumFieldDeclMore_comma(
+                      EnumFieldDecl(
+                       JEDAN
+                        EnumFieldAss_epsilon(
+                        ) [EnumFieldAss_epsilon]
+                      ) [EnumFieldDecl]
+                      EnumFieldDeclMore_comma(
+                        EnumFieldDecl(
+                         PET
+                          EnumFieldAss_ass(
+                            EnumFieldValue(
+                             5
+                            ) [EnumFieldValue]
+                          ) [EnumFieldAss_ass]
+                        ) [EnumFieldDecl]
+                        EnumFieldDeclMore_comma(
+                          EnumFieldDecl(
+                           DESET
+                            EnumFieldAss_ass(
+                              EnumFieldValue(
+                               10
+                              ) [EnumFieldValue]
+                            ) [EnumFieldAss_ass]
+                          ) [EnumFieldDecl]
+                          EnumFieldDeclMore_epsRelopilon(
+                          ) [EnumFieldDeclMore_epsRelopilon]
+                        ) [EnumFieldDeclMore_comma]
+                      ) [EnumFieldDeclMore_comma]
+                    ) [EnumFieldDeclMore_comma]
+                  ) [EnumFieldDeclRec]
+                ) [EnumDecl]
+              ) [DeclsRec_enum]
+              ConstDeclRec(
+                Type(
+                 int
+                ) [Type]
+                ConDecl(
+                 nula
+                  TypeConstant_num(
+                   0
+                  ) [TypeConstant_num]
+                ) [ConDecl]
+                ConstDeclMore_epsilon(
+                ) [ConstDeclMore_epsilon]
+              ) [ConstDeclRec]
+            ) [DeclsRec_const]
+            ConstDeclRec(
+              Type(
+               int
+              ) [Type]
+              ConDecl(
+               jedan
+                TypeConstant_num(
+                 1
+                ) [TypeConstant_num]
+              ) [ConDecl]
+              ConstDeclMore_epsilon(
+              ) [ConstDeclMore_epsilon]
+            ) [ConstDeclRec]
+          ) [DeclsRec_const]
+          ConstDeclRec(
+            Type(
+             int
+            ) [Type]
+            ConDecl(
+             pet
+              TypeConstant_num(
+               5
+              ) [TypeConstant_num]
+            ) [ConDecl]
+            ConstDeclMore_epsilon(
+            ) [ConstDeclMore_epsilon]
+          ) [ConstDeclRec]
+        ) [DeclsRec_const]
+        VarDeclRec(
+          Type(
+           int
+          ) [Type]
+          VarDecl_array(
+           niz
+          ) [VarDecl_array]
+          VarDeclMore_epsilon(
+          ) [VarDeclMore_epsilon]
+        ) [VarDeclRec]
+      ) [DeclsRec_var]
+      VarDeclRec(
+        Type(
+         char
+        ) [Type]
+        VarDecl_array(
+         nizch
+        ) [VarDecl_array]
+        VarDeclMore_epsilon(
+        ) [VarDeclMore_epsilon]
+      ) [VarDeclRec]
+    ) [DeclsRec_var]
+    VarDeclRec(
+      Type(
+       int
+      ) [Type]
+      VarDecl_primitive(
+       a
+      ) [VarDecl_primitive]
+      VarDeclMore_epsilon(
+      ) [VarDeclMore_epsilon]
+    ) [VarDeclRec]
+  ) [DeclsRec_var]
+  MethodDeclRec_rec(
+    MethodDeclRec_epsilon(
+    ) [MethodDeclRec_epsilon]
+    MethodDecl(
+      MethodReturn_void(
+      ) [MethodReturn_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormPars_epsilon(
+      ) [FormPars_epsilon]
+      VarDeclRecMethod_yes(
+        VarDeclRecMethod_yes(
+          VarDeclRecMethod_yes(
+            VarDeclRecMethod_yes(
+              VarDeclRecMethod_epsilon(
+              ) [VarDeclRecMethod_epsilon]
+              VarDeclRec(
+                Type(
+                 int
+                ) [Type]
+                VarDecl_primitive(
+                 bodovi
+                ) [VarDecl_primitive]
+                VarDeclMore_epsilon(
+                ) [VarDeclMore_epsilon]
+              ) [VarDeclRec]
+            ) [VarDeclRecMethod_yes]
+            VarDeclRec(
+              Type(
+               int
+              ) [Type]
+              VarDecl_primitive(
+               temp
+              ) [VarDecl_primitive]
+              VarDeclMore_epsilon(
+              ) [VarDeclMore_epsilon]
+            ) [VarDeclRec]
+          ) [VarDeclRecMethod_yes]
+          VarDeclRec(
+            Type(
+             Broj
+            ) [Type]
+            VarDecl_primitive(
+             nula
+            ) [VarDecl_primitive]
+            VarDeclMore_comma(
+              VarDecl_primitive(
+               jedan
+              ) [VarDecl_primitive]
+              VarDeclMore_epsilon(
+              ) [VarDeclMore_epsilon]
+            ) [VarDeclMore_comma]
+          ) [VarDeclRec]
+        ) [VarDeclRecMethod_yes]
+        VarDeclRec(
+          Type(
+           bool
+          ) [Type]
+          VarDecl_primitive(
+           bt
+          ) [VarDecl_primitive]
+          VarDeclMore_epsilon(
+          ) [VarDeclMore_epsilon]
+        ) [VarDeclRec]
+      ) [VarDeclRecMethod_yes]
+      StatementRec_yes(
+        StatementRec_yes(
+          StatementRec_yes(
+            StatementRec_yes(
+              StatementRec_yes(
+                StatementRec_yes(
+                  StatementRec_yes(
+                    StatementRec_yes(
+                      StatementRec_yes(
+                        StatementRec_yes(
+                          StatementRec_yes(
+                            StatementRec_yes(
+                              StatementRec_yes(
+                                StatementRec_yes(
+                                  StatementRec_yes(
+                                    StatementRec_yes(
+                                      StatementRec_yes(
+                                        StatementRec_yes(
+                                          StatementRec_yes(
+                                            StatementRec_yes(
+                                              StatementRec_yes(
+                                                StatementRec_yes(
+                                                  StatementRec_yes(
+                                                    StatementRec_yes(
+                                                      StatementRec_yes(
+                                                        StatementRec_yes(
+                                                          StatementRec_yes(
+                                                            StatementRec_yes(
+                                                              StatementRec_yes(
+                                                                StatementRec_yes(
+                                                                  StatementRec_yes(
+                                                                    StatementRec_yes(
+                                                                      StatementRec_yes(
+                                                                        StatementRec_yes(
+                                                                          StatementRec_yes(
+                                                                            StatementRec_yes(
+                                                                              StatementRec_yes(
+                                                                                StatementRec_yes(
+                                                                                  StatementRec_yes(
+                                                                                    StatementRec_epsilon(
+                                                                                    ) [StatementRec_epsilon]
+                                                                                    Statement_designator(
+                                                                                      DesignatorStatement_ass(
+                                                                                        Designator_ident(
+                                                                                         nula
+                                                                                        ) [Designator_ident]
+                                                                                        Assignop(
+                                                                                        ) [Assignop]
+                                                                                        Expr_nonternary(
+                                                                                          NonTernaryExpr(
+                                                                                            AddopRec_term(
+                                                                                              Term(
+                                                                                                MulopRec_factor(
+                                                                                                  Factor(
+                                                                                                    UnaryMinus_epsilon(
+                                                                                                    ) [UnaryMinus_epsilon]
+                                                                                                    Factor_des(
+                                                                                                      Designator_enum(
+                                                                                                        DesignatorName(
+                                                                                                         Broj
+                                                                                                        ) [DesignatorName]
+                                                                                                       NULA
+                                                                                                      ) [Designator_enum]
+                                                                                                    ) [Factor_des]
+                                                                                                  ) [Factor]
+                                                                                                ) [MulopRec_factor]
+                                                                                              ) [Term]
+                                                                                            ) [AddopRec_term]
+                                                                                          ) [NonTernaryExpr]
+                                                                                        ) [Expr_nonternary]
+                                                                                      ) [DesignatorStatement_ass]
+                                                                                    ) [Statement_designator]
+                                                                                  ) [StatementRec_yes]
+                                                                                  Statement_print(
+                                                                                    Expr_nonternary(
+                                                                                      NonTernaryExpr(
+                                                                                        AddopRec_term(
+                                                                                          Term(
+                                                                                            MulopRec_factor(
+                                                                                              Factor(
+                                                                                                UnaryMinus_epsilon(
+                                                                                                ) [UnaryMinus_epsilon]
+                                                                                                Factor_des(
+                                                                                                  Designator_ident(
+                                                                                                   nula
+                                                                                                  ) [Designator_ident]
+                                                                                                ) [Factor_des]
+                                                                                              ) [Factor]
+                                                                                            ) [MulopRec_factor]
+                                                                                          ) [Term]
+                                                                                        ) [AddopRec_term]
+                                                                                      ) [NonTernaryExpr]
+                                                                                    ) [Expr_nonternary]
+                                                                                    PrintSecondParam_epsilon(
+                                                                                    ) [PrintSecondParam_epsilon]
+                                                                                  ) [Statement_print]
+                                                                                ) [StatementRec_yes]
+                                                                                Statement_designator(
+                                                                                  DesignatorStatement_ass(
+                                                                                    Designator_ident(
+                                                                                     jedan
+                                                                                    ) [Designator_ident]
+                                                                                    Assignop(
+                                                                                    ) [Assignop]
+                                                                                    Expr_nonternary(
+                                                                                      NonTernaryExpr(
+                                                                                        AddopRec_term(
+                                                                                          Term(
+                                                                                            MulopRec_factor(
+                                                                                              Factor(
+                                                                                                UnaryMinus_epsilon(
+                                                                                                ) [UnaryMinus_epsilon]
+                                                                                                Factor_des(
+                                                                                                  Designator_enum(
+                                                                                                    DesignatorName(
+                                                                                                     Broj
+                                                                                                    ) [DesignatorName]
+                                                                                                   JEDAN
+                                                                                                  ) [Designator_enum]
+                                                                                                ) [Factor_des]
+                                                                                              ) [Factor]
+                                                                                            ) [MulopRec_factor]
+                                                                                          ) [Term]
+                                                                                        ) [AddopRec_term]
+                                                                                      ) [NonTernaryExpr]
+                                                                                    ) [Expr_nonternary]
+                                                                                  ) [DesignatorStatement_ass]
+                                                                                ) [Statement_designator]
+                                                                              ) [StatementRec_yes]
+                                                                              Statement_designator(
+                                                                                DesignatorStatement_ass(
+                                                                                  Designator_ident(
+                                                                                   bodovi
+                                                                                  ) [Designator_ident]
+                                                                                  Assignop(
+                                                                                  ) [Assignop]
+                                                                                  Expr_nonternary(
+                                                                                    NonTernaryExpr(
+                                                                                      AddopRec_term(
+                                                                                        Term(
+                                                                                          MulopRec_factor(
+                                                                                            Factor(
+                                                                                              UnaryMinus_epsilon(
+                                                                                              ) [UnaryMinus_epsilon]
+                                                                                              Factor_num(
+                                                                                               0
+                                                                                              ) [Factor_num]
+                                                                                            ) [Factor]
+                                                                                          ) [MulopRec_factor]
+                                                                                        ) [Term]
+                                                                                      ) [AddopRec_term]
+                                                                                    ) [NonTernaryExpr]
+                                                                                  ) [Expr_nonternary]
+                                                                                ) [DesignatorStatement_ass]
+                                                                              ) [Statement_designator]
+                                                                            ) [StatementRec_yes]
+                                                                            Statement_designator(
+                                                                              DesignatorStatement_inc(
+                                                                                Designator_ident(
+                                                                                 bodovi
+                                                                                ) [Designator_ident]
+                                                                              ) [DesignatorStatement_inc]
+                                                                            ) [Statement_designator]
+                                                                          ) [StatementRec_yes]
+                                                                          Statement_designator(
+                                                                            DesignatorStatement_ass(
+                                                                              Designator_ident(
+                                                                               bodovi
+                                                                              ) [Designator_ident]
+                                                                              Assignop(
+                                                                              ) [Assignop]
+                                                                              Expr_nonternary(
+                                                                                NonTernaryExpr(
+                                                                                  AddopRec_rec(
+                                                                                    AddopRec_term(
+                                                                                      Term(
+                                                                                        MulopRec_factor(
+                                                                                          Factor(
+                                                                                            UnaryMinus_epsilon(
+                                                                                            ) [UnaryMinus_epsilon]
+                                                                                            Factor_des(
+                                                                                              Designator_ident(
+                                                                                               bodovi
+                                                                                              ) [Designator_ident]
+                                                                                            ) [Factor_des]
+                                                                                          ) [Factor]
+                                                                                        ) [MulopRec_factor]
+                                                                                      ) [Term]
+                                                                                    ) [AddopRec_term]
+                                                                                    Addop_plus(
+                                                                                    ) [Addop_plus]
+                                                                                    Term(
+                                                                                      MulopRec_factor(
+                                                                                        Factor(
+                                                                                          UnaryMinus_epsilon(
+                                                                                          ) [UnaryMinus_epsilon]
+                                                                                          Factor_des(
+                                                                                            Designator_ident(
+                                                                                             jedan
+                                                                                            ) [Designator_ident]
+                                                                                          ) [Factor_des]
+                                                                                        ) [Factor]
+                                                                                      ) [MulopRec_factor]
+                                                                                    ) [Term]
+                                                                                  ) [AddopRec_rec]
+                                                                                ) [NonTernaryExpr]
+                                                                              ) [Expr_nonternary]
+                                                                            ) [DesignatorStatement_ass]
+                                                                          ) [Statement_designator]
+                                                                        ) [StatementRec_yes]
+                                                                        Statement_designator(
+                                                                          DesignatorStatement_ass(
+                                                                            Designator_ident(
+                                                                             bodovi
+                                                                            ) [Designator_ident]
+                                                                            Assignop(
+                                                                            ) [Assignop]
+                                                                            Expr_nonternary(
+                                                                              NonTernaryExpr(
+                                                                                AddopRec_term(
+                                                                                  Term(
+                                                                                    MulopRec_rec(
+                                                                                      MulopRec_factor(
+                                                                                        Factor(
+                                                                                          UnaryMinus_epsilon(
+                                                                                          ) [UnaryMinus_epsilon]
+                                                                                          Factor_des(
+                                                                                            Designator_ident(
+                                                                                             bodovi
+                                                                                            ) [Designator_ident]
+                                                                                          ) [Factor_des]
+                                                                                        ) [Factor]
+                                                                                      ) [MulopRec_factor]
+                                                                                      Mulop_mul(
+                                                                                      ) [Mulop_mul]
+                                                                                      Factor(
+                                                                                        UnaryMinus_epsilon(
+                                                                                        ) [UnaryMinus_epsilon]
+                                                                                        Factor_des(
+                                                                                          Designator_ident(
+                                                                                           pet
+                                                                                          ) [Designator_ident]
+                                                                                        ) [Factor_des]
+                                                                                      ) [Factor]
+                                                                                    ) [MulopRec_rec]
+                                                                                  ) [Term]
+                                                                                ) [AddopRec_term]
+                                                                              ) [NonTernaryExpr]
+                                                                            ) [Expr_nonternary]
+                                                                          ) [DesignatorStatement_ass]
+                                                                        ) [Statement_designator]
+                                                                      ) [StatementRec_yes]
+                                                                      Statement_designator(
+                                                                        DesignatorStatement_dec(
+                                                                          Designator_ident(
+                                                                           bodovi
+                                                                          ) [Designator_ident]
+                                                                        ) [DesignatorStatement_dec]
+                                                                      ) [Statement_designator]
+                                                                    ) [StatementRec_yes]
+                                                                    Statement_print(
+                                                                      Expr_nonternary(
+                                                                        NonTernaryExpr(
+                                                                          AddopRec_term(
+                                                                            Term(
+                                                                              MulopRec_factor(
+                                                                                Factor(
+                                                                                  UnaryMinus_epsilon(
+                                                                                  ) [UnaryMinus_epsilon]
+                                                                                  Factor_des(
+                                                                                    Designator_ident(
+                                                                                     bodovi
+                                                                                    ) [Designator_ident]
+                                                                                  ) [Factor_des]
+                                                                                ) [Factor]
+                                                                              ) [MulopRec_factor]
+                                                                            ) [Term]
+                                                                          ) [AddopRec_term]
+                                                                        ) [NonTernaryExpr]
+                                                                      ) [Expr_nonternary]
+                                                                      PrintSecondParam_epsilon(
+                                                                      ) [PrintSecondParam_epsilon]
+                                                                    ) [Statement_print]
+                                                                  ) [StatementRec_yes]
+                                                                  Statement_print(
+                                                                    Expr_nonternary(
+                                                                      NonTernaryExpr(
+                                                                        AddopRec_term(
+                                                                          Term(
+                                                                            MulopRec_factor(
+                                                                              Factor(
+                                                                                UnaryMinus_epsilon(
+                                                                                ) [UnaryMinus_epsilon]
+                                                                                Factor_des(
+                                                                                  Designator_ident(
+                                                                                   eol
+                                                                                  ) [Designator_ident]
+                                                                                ) [Factor_des]
+                                                                              ) [Factor]
+                                                                            ) [MulopRec_factor]
+                                                                          ) [Term]
+                                                                        ) [AddopRec_term]
+                                                                      ) [NonTernaryExpr]
+                                                                    ) [Expr_nonternary]
+                                                                    PrintSecondParam_epsilon(
+                                                                    ) [PrintSecondParam_epsilon]
+                                                                  ) [Statement_print]
+                                                                ) [StatementRec_yes]
+                                                                Statement_designator(
+                                                                  DesignatorStatement_ass(
+                                                                    Designator_ident(
+                                                                     niz
+                                                                    ) [Designator_ident]
+                                                                    Assignop(
+                                                                    ) [Assignop]
+                                                                    Expr_nonternary(
+                                                                      NonTernaryExpr(
+                                                                        AddopRec_term(
+                                                                          Term(
+                                                                            MulopRec_factor(
+                                                                              Factor(
+                                                                                UnaryMinus_epsilon(
+                                                                                ) [UnaryMinus_epsilon]
+                                                                                Factor_new_array(
+                                                                                  Type(
+                                                                                   int
+                                                                                  ) [Type]
+                                                                                  Expr_nonternary(
+                                                                                    NonTernaryExpr(
+                                                                                      AddopRec_term(
+                                                                                        Term(
+                                                                                          MulopRec_factor(
+                                                                                            Factor(
+                                                                                              UnaryMinus_epsilon(
+                                                                                              ) [UnaryMinus_epsilon]
+                                                                                              Factor_num(
+                                                                                               3
+                                                                                              ) [Factor_num]
+                                                                                            ) [Factor]
+                                                                                          ) [MulopRec_factor]
+                                                                                        ) [Term]
+                                                                                      ) [AddopRec_term]
+                                                                                    ) [NonTernaryExpr]
+                                                                                  ) [Expr_nonternary]
+                                                                                ) [Factor_new_array]
+                                                                              ) [Factor]
+                                                                            ) [MulopRec_factor]
+                                                                          ) [Term]
+                                                                        ) [AddopRec_term]
+                                                                      ) [NonTernaryExpr]
+                                                                    ) [Expr_nonternary]
+                                                                  ) [DesignatorStatement_ass]
+                                                                ) [Statement_designator]
+                                                              ) [StatementRec_yes]
+                                                              Statement_designator(
+                                                                DesignatorStatement_ass(
+                                                                  Designator_array(
+                                                                    DesignatorName(
+                                                                     niz
+                                                                    ) [DesignatorName]
+                                                                    Expr_nonternary(
+                                                                      NonTernaryExpr(
+                                                                        AddopRec_term(
+                                                                          Term(
+                                                                            MulopRec_factor(
+                                                                              Factor(
+                                                                                UnaryMinus_epsilon(
+                                                                                ) [UnaryMinus_epsilon]
+                                                                                Factor_des(
+                                                                                  Designator_ident(
+                                                                                   nula
+                                                                                  ) [Designator_ident]
+                                                                                ) [Factor_des]
+                                                                              ) [Factor]
+                                                                            ) [MulopRec_factor]
+                                                                          ) [Term]
+                                                                        ) [AddopRec_term]
+                                                                      ) [NonTernaryExpr]
+                                                                    ) [Expr_nonternary]
+                                                                  ) [Designator_array]
+                                                                  Assignop(
+                                                                  ) [Assignop]
+                                                                  Expr_nonternary(
+                                                                    NonTernaryExpr(
+                                                                      AddopRec_term(
+                                                                        Term(
+                                                                          MulopRec_factor(
+                                                                            Factor(
+                                                                              UnaryMinus_epsilon(
+                                                                              ) [UnaryMinus_epsilon]
+                                                                              Factor_num(
+                                                                               2
+                                                                              ) [Factor_num]
+                                                                            ) [Factor]
+                                                                          ) [MulopRec_factor]
+                                                                        ) [Term]
+                                                                      ) [AddopRec_term]
+                                                                    ) [NonTernaryExpr]
+                                                                  ) [Expr_nonternary]
+                                                                ) [DesignatorStatement_ass]
+                                                              ) [Statement_designator]
+                                                            ) [StatementRec_yes]
+                                                            Statement_designator(
+                                                              DesignatorStatement_ass(
+                                                                Designator_array(
+                                                                  DesignatorName(
+                                                                   niz
+                                                                  ) [DesignatorName]
+                                                                  Expr_nonternary(
+                                                                    NonTernaryExpr(
+                                                                      AddopRec_term(
+                                                                        Term(
+                                                                          MulopRec_factor(
+                                                                            Factor(
+                                                                              UnaryMinus_epsilon(
+                                                                              ) [UnaryMinus_epsilon]
+                                                                              Factor_des(
+                                                                                Designator_ident(
+                                                                                 jedan
+                                                                                ) [Designator_ident]
+                                                                              ) [Factor_des]
+                                                                            ) [Factor]
+                                                                          ) [MulopRec_factor]
+                                                                        ) [Term]
+                                                                      ) [AddopRec_term]
+                                                                    ) [NonTernaryExpr]
+                                                                  ) [Expr_nonternary]
+                                                                ) [Designator_array]
+                                                                Assignop(
+                                                                ) [Assignop]
+                                                                Expr_nonternary(
+                                                                  NonTernaryExpr(
+                                                                    AddopRec_term(
+                                                                      Term(
+                                                                        MulopRec_factor(
+                                                                          Factor(
+                                                                            UnaryMinus_epsilon(
+                                                                            ) [UnaryMinus_epsilon]
+                                                                            Factor_num(
+                                                                             3
+                                                                            ) [Factor_num]
+                                                                          ) [Factor]
+                                                                        ) [MulopRec_factor]
+                                                                      ) [Term]
+                                                                    ) [AddopRec_term]
+                                                                  ) [NonTernaryExpr]
+                                                                ) [Expr_nonternary]
+                                                              ) [DesignatorStatement_ass]
+                                                            ) [Statement_designator]
+                                                          ) [StatementRec_yes]
+                                                          Statement_designator(
+                                                            DesignatorStatement_ass(
+                                                              Designator_array(
+                                                                DesignatorName(
+                                                                 niz
+                                                                ) [DesignatorName]
+                                                                Expr_nonternary(
+                                                                  NonTernaryExpr(
+                                                                    AddopRec_term(
+                                                                      Term(
+                                                                        MulopRec_factor(
+                                                                          Factor(
+                                                                            UnaryMinus_epsilon(
+                                                                            ) [UnaryMinus_epsilon]
+                                                                            Factor_des(
+                                                                              Designator_array(
+                                                                                DesignatorName(
+                                                                                 niz
+                                                                                ) [DesignatorName]
+                                                                                Expr_nonternary(
+                                                                                  NonTernaryExpr(
+                                                                                    AddopRec_term(
+                                                                                      Term(
+                                                                                        MulopRec_factor(
+                                                                                          Factor(
+                                                                                            UnaryMinus_epsilon(
+                                                                                            ) [UnaryMinus_epsilon]
+                                                                                            Factor_des(
+                                                                                              Designator_ident(
+                                                                                               nula
+                                                                                              ) [Designator_ident]
+                                                                                            ) [Factor_des]
+                                                                                          ) [Factor]
+                                                                                        ) [MulopRec_factor]
+                                                                                      ) [Term]
+                                                                                    ) [AddopRec_term]
+                                                                                  ) [NonTernaryExpr]
+                                                                                ) [Expr_nonternary]
+                                                                              ) [Designator_array]
+                                                                            ) [Factor_des]
+                                                                          ) [Factor]
+                                                                        ) [MulopRec_factor]
+                                                                      ) [Term]
+                                                                    ) [AddopRec_term]
+                                                                  ) [NonTernaryExpr]
+                                                                ) [Expr_nonternary]
+                                                              ) [Designator_array]
+                                                              Assignop(
+                                                              ) [Assignop]
+                                                              Expr_nonternary(
+                                                                NonTernaryExpr(
+                                                                  AddopRec_term(
+                                                                    Term(
+                                                                      MulopRec_rec(
+                                                                        MulopRec_factor(
+                                                                          Factor(
+                                                                            UnaryMinus_epsilon(
+                                                                            ) [UnaryMinus_epsilon]
+                                                                            Factor_des(
+                                                                              Designator_array(
+                                                                                DesignatorName(
+                                                                                 niz
+                                                                                ) [DesignatorName]
+                                                                                Expr_nonternary(
+                                                                                  NonTernaryExpr(
+                                                                                    AddopRec_term(
+                                                                                      Term(
+                                                                                        MulopRec_factor(
+                                                                                          Factor(
+                                                                                            UnaryMinus_epsilon(
+                                                                                            ) [UnaryMinus_epsilon]
+                                                                                            Factor_num(
+                                                                                             1
+                                                                                            ) [Factor_num]
+                                                                                          ) [Factor]
+                                                                                        ) [MulopRec_factor]
+                                                                                      ) [Term]
+                                                                                    ) [AddopRec_term]
+                                                                                  ) [NonTernaryExpr]
+                                                                                ) [Expr_nonternary]
+                                                                              ) [Designator_array]
+                                                                            ) [Factor_des]
+                                                                          ) [Factor]
+                                                                        ) [MulopRec_factor]
+                                                                        Mulop_mul(
+                                                                        ) [Mulop_mul]
+                                                                        Factor(
+                                                                          UnaryMinus_epsilon(
+                                                                          ) [UnaryMinus_epsilon]
+                                                                          Factor_num(
+                                                                           4
+                                                                          ) [Factor_num]
+                                                                        ) [Factor]
+                                                                      ) [MulopRec_rec]
+                                                                    ) [Term]
+                                                                  ) [AddopRec_term]
+                                                                ) [NonTernaryExpr]
+                                                              ) [Expr_nonternary]
+                                                            ) [DesignatorStatement_ass]
+                                                          ) [Statement_designator]
+                                                        ) [StatementRec_yes]
+                                                        Statement_designator(
+                                                          DesignatorStatement_ass(
+                                                            Designator_ident(
+                                                             bodovi
+                                                            ) [Designator_ident]
+                                                            Assignop(
+                                                            ) [Assignop]
+                                                            Expr_nonternary(
+                                                              NonTernaryExpr(
+                                                                AddopRec_term(
+                                                                  Term(
+                                                                    MulopRec_rec(
+                                                                      MulopRec_factor(
+                                                                        Factor(
+                                                                          UnaryMinus_epsilon(
+                                                                          ) [UnaryMinus_epsilon]
+                                                                          Factor_des(
+                                                                            Designator_array(
+                                                                              DesignatorName(
+                                                                               niz
+                                                                              ) [DesignatorName]
+                                                                              Expr_nonternary(
+                                                                                NonTernaryExpr(
+                                                                                  AddopRec_term(
+                                                                                    Term(
+                                                                                      MulopRec_factor(
+                                                                                        Factor(
+                                                                                          UnaryMinus_epsilon(
+                                                                                          ) [UnaryMinus_epsilon]
+                                                                                          Factor_num(
+                                                                                           2
+                                                                                          ) [Factor_num]
+                                                                                        ) [Factor]
+                                                                                      ) [MulopRec_factor]
+                                                                                    ) [Term]
+                                                                                  ) [AddopRec_term]
+                                                                                ) [NonTernaryExpr]
+                                                                              ) [Expr_nonternary]
+                                                                            ) [Designator_array]
+                                                                          ) [Factor_des]
+                                                                        ) [Factor]
+                                                                      ) [MulopRec_factor]
+                                                                      Mulop_div(
+                                                                      ) [Mulop_div]
+                                                                      Factor(
+                                                                        UnaryMinus_epsilon(
+                                                                        ) [UnaryMinus_epsilon]
+                                                                        Factor_des(
+                                                                          Designator_array(
+                                                                            DesignatorName(
+                                                                             niz
+                                                                            ) [DesignatorName]
+                                                                            Expr_nonternary(
+                                                                              NonTernaryExpr(
+                                                                                AddopRec_term(
+                                                                                  Term(
+                                                                                    MulopRec_factor(
+                                                                                      Factor(
+                                                                                        UnaryMinus_epsilon(
+                                                                                        ) [UnaryMinus_epsilon]
+                                                                                        Factor_num(
+                                                                                         0
+                                                                                        ) [Factor_num]
+                                                                                      ) [Factor]
+                                                                                    ) [MulopRec_factor]
+                                                                                  ) [Term]
+                                                                                ) [AddopRec_term]
+                                                                              ) [NonTernaryExpr]
+                                                                            ) [Expr_nonternary]
+                                                                          ) [Designator_array]
+                                                                        ) [Factor_des]
+                                                                      ) [Factor]
+                                                                    ) [MulopRec_rec]
+                                                                  ) [Term]
+                                                                ) [AddopRec_term]
+                                                              ) [NonTernaryExpr]
+                                                            ) [Expr_nonternary]
+                                                          ) [DesignatorStatement_ass]
+                                                        ) [Statement_designator]
+                                                      ) [StatementRec_yes]
+                                                      Statement_print(
+                                                        Expr_nonternary(
+                                                          NonTernaryExpr(
+                                                            AddopRec_term(
+                                                              Term(
+                                                                MulopRec_factor(
+                                                                  Factor(
+                                                                    UnaryMinus_epsilon(
+                                                                    ) [UnaryMinus_epsilon]
+                                                                    Factor_des(
+                                                                      Designator_ident(
+                                                                       bodovi
+                                                                      ) [Designator_ident]
+                                                                    ) [Factor_des]
+                                                                  ) [Factor]
+                                                                ) [MulopRec_factor]
+                                                              ) [Term]
+                                                            ) [AddopRec_term]
+                                                          ) [NonTernaryExpr]
+                                                        ) [Expr_nonternary]
+                                                        PrintSecondParam_epsilon(
+                                                        ) [PrintSecondParam_epsilon]
+                                                      ) [Statement_print]
+                                                    ) [StatementRec_yes]
+                                                    Statement_print(
+                                                      Expr_nonternary(
+                                                        NonTernaryExpr(
+                                                          AddopRec_term(
+                                                            Term(
+                                                              MulopRec_factor(
+                                                                Factor(
+                                                                  UnaryMinus_epsilon(
+                                                                  ) [UnaryMinus_epsilon]
+                                                                  Factor_des(
+                                                                    Designator_ident(
+                                                                     eol
+                                                                    ) [Designator_ident]
+                                                                  ) [Factor_des]
+                                                                ) [Factor]
+                                                              ) [MulopRec_factor]
+                                                            ) [Term]
+                                                          ) [AddopRec_term]
+                                                        ) [NonTernaryExpr]
+                                                      ) [Expr_nonternary]
+                                                      PrintSecondParam_epsilon(
+                                                      ) [PrintSecondParam_epsilon]
+                                                    ) [Statement_print]
+                                                  ) [StatementRec_yes]
+                                                  Statement_print(
+                                                    Expr_nonternary(
+                                                      NonTernaryExpr(
+                                                        AddopRec_term(
+                                                          Term(
+                                                            MulopRec_factor(
+                                                              Factor(
+                                                                UnaryMinus_epsilon(
+                                                                ) [UnaryMinus_epsilon]
+                                                                Factor_des(
+                                                                  Designator_array(
+                                                                    DesignatorName(
+                                                                     niz
+                                                                    ) [DesignatorName]
+                                                                    Expr_nonternary(
+                                                                      NonTernaryExpr(
+                                                                        AddopRec_term(
+                                                                          Term(
+                                                                            MulopRec_factor(
+                                                                              Factor(
+                                                                                UnaryMinus_epsilon(
+                                                                                ) [UnaryMinus_epsilon]
+                                                                                Factor_num(
+                                                                                 2
+                                                                                ) [Factor_num]
+                                                                              ) [Factor]
+                                                                            ) [MulopRec_factor]
+                                                                          ) [Term]
+                                                                        ) [AddopRec_term]
+                                                                      ) [NonTernaryExpr]
+                                                                    ) [Expr_nonternary]
+                                                                  ) [Designator_array]
+                                                                ) [Factor_des]
+                                                              ) [Factor]
+                                                            ) [MulopRec_factor]
+                                                          ) [Term]
+                                                        ) [AddopRec_term]
+                                                      ) [NonTernaryExpr]
+                                                    ) [Expr_nonternary]
+                                                    PrintSecondParam_epsilon(
+                                                    ) [PrintSecondParam_epsilon]
+                                                  ) [Statement_print]
+                                                ) [StatementRec_yes]
+                                                Statement_print(
+                                                  Expr_nonternary(
+                                                    NonTernaryExpr(
+                                                      AddopRec_term(
+                                                        Term(
+                                                          MulopRec_factor(
+                                                            Factor(
+                                                              UnaryMinus_epsilon(
+                                                              ) [UnaryMinus_epsilon]
+                                                              Factor_des(
+                                                                Designator_ident(
+                                                                 eol
+                                                                ) [Designator_ident]
+                                                              ) [Factor_des]
+                                                            ) [Factor]
+                                                          ) [MulopRec_factor]
+                                                        ) [Term]
+                                                      ) [AddopRec_term]
+                                                    ) [NonTernaryExpr]
+                                                  ) [Expr_nonternary]
+                                                  PrintSecondParam_epsilon(
+                                                  ) [PrintSecondParam_epsilon]
+                                                ) [Statement_print]
+                                              ) [StatementRec_yes]
+                                              Statement_designator(
+                                                DesignatorStatement_ass(
+                                                  Designator_ident(
+                                                   nizch
+                                                  ) [Designator_ident]
+                                                  Assignop(
+                                                  ) [Assignop]
+                                                  Expr_nonternary(
+                                                    NonTernaryExpr(
+                                                      AddopRec_term(
+                                                        Term(
+                                                          MulopRec_factor(
+                                                            Factor(
+                                                              UnaryMinus_epsilon(
+                                                              ) [UnaryMinus_epsilon]
+                                                              Factor_new_array(
+                                                                Type(
+                                                                 char
+                                                                ) [Type]
+                                                                Expr_nonternary(
+                                                                  NonTernaryExpr(
+                                                                    AddopRec_term(
+                                                                      Term(
+                                                                        MulopRec_factor(
+                                                                          Factor(
+                                                                            UnaryMinus_epsilon(
+                                                                            ) [UnaryMinus_epsilon]
+                                                                            Factor_num(
+                                                                             3
+                                                                            ) [Factor_num]
+                                                                          ) [Factor]
+                                                                        ) [MulopRec_factor]
+                                                                      ) [Term]
+                                                                    ) [AddopRec_term]
+                                                                  ) [NonTernaryExpr]
+                                                                ) [Expr_nonternary]
+                                                              ) [Factor_new_array]
+                                                            ) [Factor]
+                                                          ) [MulopRec_factor]
+                                                        ) [Term]
+                                                      ) [AddopRec_term]
+                                                    ) [NonTernaryExpr]
+                                                  ) [Expr_nonternary]
+                                                ) [DesignatorStatement_ass]
+                                              ) [Statement_designator]
+                                            ) [StatementRec_yes]
+                                            Statement_designator(
+                                              DesignatorStatement_ass(
+                                                Designator_array(
+                                                  DesignatorName(
+                                                   nizch
+                                                  ) [DesignatorName]
+                                                  Expr_nonternary(
+                                                    NonTernaryExpr(
+                                                      AddopRec_term(
+                                                        Term(
+                                                          MulopRec_factor(
+                                                            Factor(
+                                                              UnaryMinus_epsilon(
+                                                              ) [UnaryMinus_epsilon]
+                                                              Factor_num(
+                                                               0
+                                                              ) [Factor_num]
+                                                            ) [Factor]
+                                                          ) [MulopRec_factor]
+                                                        ) [Term]
+                                                      ) [AddopRec_term]
+                                                    ) [NonTernaryExpr]
+                                                  ) [Expr_nonternary]
+                                                ) [Designator_array]
+                                                Assignop(
+                                                ) [Assignop]
+                                                Expr_nonternary(
+                                                  NonTernaryExpr(
+                                                    AddopRec_term(
+                                                      Term(
+                                                        MulopRec_factor(
+                                                          Factor(
+                                                            UnaryMinus_epsilon(
+                                                            ) [UnaryMinus_epsilon]
+                                                            Factor_char(
+                                                             a
+                                                            ) [Factor_char]
+                                                          ) [Factor]
+                                                        ) [MulopRec_factor]
+                                                      ) [Term]
+                                                    ) [AddopRec_term]
+                                                  ) [NonTernaryExpr]
+                                                ) [Expr_nonternary]
+                                              ) [DesignatorStatement_ass]
+                                            ) [Statement_designator]
+                                          ) [StatementRec_yes]
+                                          Statement_designator(
+                                            DesignatorStatement_ass(
+                                              Designator_array(
+                                                DesignatorName(
+                                                 nizch
+                                                ) [DesignatorName]
+                                                Expr_nonternary(
+                                                  NonTernaryExpr(
+                                                    AddopRec_term(
+                                                      Term(
+                                                        MulopRec_factor(
+                                                          Factor(
+                                                            UnaryMinus_epsilon(
+                                                            ) [UnaryMinus_epsilon]
+                                                            Factor_des(
+                                                              Designator_ident(
+                                                               jedan
+                                                              ) [Designator_ident]
+                                                            ) [Factor_des]
+                                                          ) [Factor]
+                                                        ) [MulopRec_factor]
+                                                      ) [Term]
+                                                    ) [AddopRec_term]
+                                                  ) [NonTernaryExpr]
+                                                ) [Expr_nonternary]
+                                              ) [Designator_array]
+                                              Assignop(
+                                              ) [Assignop]
+                                              Expr_nonternary(
+                                                NonTernaryExpr(
+                                                  AddopRec_term(
+                                                    Term(
+                                                      MulopRec_factor(
+                                                        Factor(
+                                                          UnaryMinus_epsilon(
+                                                          ) [UnaryMinus_epsilon]
+                                                          Factor_char(
+                                                           b
+                                                          ) [Factor_char]
+                                                        ) [Factor]
+                                                      ) [MulopRec_factor]
+                                                    ) [Term]
+                                                  ) [AddopRec_term]
+                                                ) [NonTernaryExpr]
+                                              ) [Expr_nonternary]
+                                            ) [DesignatorStatement_ass]
+                                          ) [Statement_designator]
+                                        ) [StatementRec_yes]
+                                        Statement_designator(
+                                          DesignatorStatement_ass(
+                                            Designator_array(
+                                              DesignatorName(
+                                               nizch
+                                              ) [DesignatorName]
+                                              Expr_nonternary(
+                                                NonTernaryExpr(
+                                                  AddopRec_rec(
+                                                    AddopRec_term(
+                                                      Term(
+                                                        MulopRec_factor(
+                                                          Factor(
+                                                            UnaryMinus_epsilon(
+                                                            ) [UnaryMinus_epsilon]
+                                                            Factor_des(
+                                                              Designator_ident(
+                                                               pet
+                                                              ) [Designator_ident]
+                                                            ) [Factor_des]
+                                                          ) [Factor]
+                                                        ) [MulopRec_factor]
+                                                      ) [Term]
+                                                    ) [AddopRec_term]
+                                                    Addop_minus(
+                                                    ) [Addop_minus]
+                                                    Term(
+                                                      MulopRec_factor(
+                                                        Factor(
+                                                          UnaryMinus_epsilon(
+                                                          ) [UnaryMinus_epsilon]
+                                                          Factor_num(
+                                                           3
+                                                          ) [Factor_num]
+                                                        ) [Factor]
+                                                      ) [MulopRec_factor]
+                                                    ) [Term]
+                                                  ) [AddopRec_rec]
+                                                ) [NonTernaryExpr]
+                                              ) [Expr_nonternary]
+                                            ) [Designator_array]
+                                            Assignop(
+                                            ) [Assignop]
+                                            Expr_nonternary(
+                                              NonTernaryExpr(
+                                                AddopRec_term(
+                                                  Term(
+                                                    MulopRec_factor(
+                                                      Factor(
+                                                        UnaryMinus_epsilon(
+                                                        ) [UnaryMinus_epsilon]
+                                                        Factor_char(
+                                                         c
+                                                        ) [Factor_char]
+                                                      ) [Factor]
+                                                    ) [MulopRec_factor]
+                                                  ) [Term]
+                                                ) [AddopRec_term]
+                                              ) [NonTernaryExpr]
+                                            ) [Expr_nonternary]
+                                          ) [DesignatorStatement_ass]
+                                        ) [Statement_designator]
+                                      ) [StatementRec_yes]
+                                      Statement_print(
+                                        Expr_nonternary(
+                                          NonTernaryExpr(
+                                            AddopRec_term(
+                                              Term(
+                                                MulopRec_factor(
+                                                  Factor(
+                                                    UnaryMinus_epsilon(
+                                                    ) [UnaryMinus_epsilon]
+                                                    Factor_des(
+                                                      Designator_array(
+                                                        DesignatorName(
+                                                         nizch
+                                                        ) [DesignatorName]
+                                                        Expr_nonternary(
+                                                          NonTernaryExpr(
+                                                            AddopRec_term(
+                                                              Term(
+                                                                MulopRec_factor(
+                                                                  Factor(
+                                                                    UnaryMinus_epsilon(
+                                                                    ) [UnaryMinus_epsilon]
+                                                                    Factor_num(
+                                                                     1
+                                                                    ) [Factor_num]
+                                                                  ) [Factor]
+                                                                ) [MulopRec_factor]
+                                                              ) [Term]
+                                                            ) [AddopRec_term]
+                                                          ) [NonTernaryExpr]
+                                                        ) [Expr_nonternary]
+                                                      ) [Designator_array]
+                                                    ) [Factor_des]
+                                                  ) [Factor]
+                                                ) [MulopRec_factor]
+                                              ) [Term]
+                                            ) [AddopRec_term]
+                                          ) [NonTernaryExpr]
+                                        ) [Expr_nonternary]
+                                        PrintSecondParam_epsilon(
+                                        ) [PrintSecondParam_epsilon]
+                                      ) [Statement_print]
+                                    ) [StatementRec_yes]
+                                    Statement_print(
+                                      Expr_nonternary(
+                                        NonTernaryExpr(
+                                          AddopRec_term(
+                                            Term(
+                                              MulopRec_factor(
+                                                Factor(
+                                                  UnaryMinus_epsilon(
+                                                  ) [UnaryMinus_epsilon]
+                                                  Factor_des(
+                                                    Designator_ident(
+                                                     eol
+                                                    ) [Designator_ident]
+                                                  ) [Factor_des]
+                                                ) [Factor]
+                                              ) [MulopRec_factor]
+                                            ) [Term]
+                                          ) [AddopRec_term]
+                                        ) [NonTernaryExpr]
+                                      ) [Expr_nonternary]
+                                      PrintSecondParam_epsilon(
+                                      ) [PrintSecondParam_epsilon]
+                                    ) [Statement_print]
+                                  ) [StatementRec_yes]
+                                  Statement_print(
+                                    Expr_nonternary(
+                                      NonTernaryExpr(
+                                        AddopRec_term(
+                                          Term(
+                                            MulopRec_factor(
+                                              Factor(
+                                                UnaryMinus_epsilon(
+                                                ) [UnaryMinus_epsilon]
+                                                Factor_des(
+                                                  Designator_array(
+                                                    DesignatorName(
+                                                     nizch
+                                                    ) [DesignatorName]
+                                                    Expr_nonternary(
+                                                      NonTernaryExpr(
+                                                        AddopRec_term(
+                                                          Term(
+                                                            MulopRec_rec(
+                                                              MulopRec_factor(
+                                                                Factor(
+                                                                  UnaryMinus_epsilon(
+                                                                  ) [UnaryMinus_epsilon]
+                                                                  Factor_des(
+                                                                    Designator_ident(
+                                                                     jedan
+                                                                    ) [Designator_ident]
+                                                                  ) [Factor_des]
+                                                                ) [Factor]
+                                                              ) [MulopRec_factor]
+                                                              Mulop_mul(
+                                                              ) [Mulop_mul]
+                                                              Factor(
+                                                                UnaryMinus_epsilon(
+                                                                ) [UnaryMinus_epsilon]
+                                                                Factor_num(
+                                                                 2
+                                                                ) [Factor_num]
+                                                              ) [Factor]
+                                                            ) [MulopRec_rec]
+                                                          ) [Term]
+                                                        ) [AddopRec_term]
+                                                      ) [NonTernaryExpr]
+                                                    ) [Expr_nonternary]
+                                                  ) [Designator_array]
+                                                ) [Factor_des]
+                                              ) [Factor]
+                                            ) [MulopRec_factor]
+                                          ) [Term]
+                                        ) [AddopRec_term]
+                                      ) [NonTernaryExpr]
+                                    ) [Expr_nonternary]
+                                    PrintSecondParam_epsilon(
+                                    ) [PrintSecondParam_epsilon]
+                                  ) [Statement_print]
+                                ) [StatementRec_yes]
+                                Statement_print(
+                                  Expr_nonternary(
+                                    NonTernaryExpr(
+                                      AddopRec_term(
+                                        Term(
+                                          MulopRec_factor(
+                                            Factor(
+                                              UnaryMinus_epsilon(
+                                              ) [UnaryMinus_epsilon]
+                                              Factor_des(
+                                                Designator_ident(
+                                                 eol
+                                                ) [Designator_ident]
+                                              ) [Factor_des]
+                                            ) [Factor]
+                                          ) [MulopRec_factor]
+                                        ) [Term]
+                                      ) [AddopRec_term]
+                                    ) [NonTernaryExpr]
+                                  ) [Expr_nonternary]
+                                  PrintSecondParam_epsilon(
+                                  ) [PrintSecondParam_epsilon]
+                                ) [Statement_print]
+                              ) [StatementRec_yes]
+                              Statement_print(
+                                Expr_nonternary(
+                                  NonTernaryExpr(
+                                    AddopRec_term(
+                                      Term(
+                                        MulopRec_factor(
+                                          Factor(
+                                            UnaryMinus_epsilon(
+                                            ) [UnaryMinus_epsilon]
+                                            Factor_call(
+                                              Designator_ident(
+                                               ord
+                                              ) [Designator_ident]
+                                              ActPars_rec(
+                                                NewActParList_epsilon(
+                                                ) [NewActParList_epsilon]
+                                                ExprRec_actpar(
+                                                  ActPar(
+                                                    Expr_nonternary(
+                                                      NonTernaryExpr(
+                                                        AddopRec_term(
+                                                          Term(
+                                                            MulopRec_factor(
+                                                              Factor(
+                                                                UnaryMinus_epsilon(
+                                                                ) [UnaryMinus_epsilon]
+                                                                Factor_des(
+                                                                  Designator_array(
+                                                                    DesignatorName(
+                                                                     nizch
+                                                                    ) [DesignatorName]
+                                                                    Expr_nonternary(
+                                                                      NonTernaryExpr(
+                                                                        AddopRec_term(
+                                                                          Term(
+                                                                            MulopRec_factor(
+                                                                              Factor(
+                                                                                UnaryMinus_epsilon(
+                                                                                ) [UnaryMinus_epsilon]
+                                                                                Factor_num(
+                                                                                 0
+                                                                                ) [Factor_num]
+                                                                              ) [Factor]
+                                                                            ) [MulopRec_factor]
+                                                                          ) [Term]
+                                                                        ) [AddopRec_term]
+                                                                      ) [NonTernaryExpr]
+                                                                    ) [Expr_nonternary]
+                                                                  ) [Designator_array]
+                                                                ) [Factor_des]
+                                                              ) [Factor]
+                                                            ) [MulopRec_factor]
+                                                          ) [Term]
+                                                        ) [AddopRec_term]
+                                                      ) [NonTernaryExpr]
+                                                    ) [Expr_nonternary]
+                                                  ) [ActPar]
+                                                ) [ExprRec_actpar]
+                                              ) [ActPars_rec]
+                                            ) [Factor_call]
+                                          ) [Factor]
+                                        ) [MulopRec_factor]
+                                      ) [Term]
+                                    ) [AddopRec_term]
+                                  ) [NonTernaryExpr]
+                                ) [Expr_nonternary]
+                                PrintSecondParam_epsilon(
+                                ) [PrintSecondParam_epsilon]
+                              ) [Statement_print]
+                            ) [StatementRec_yes]
+                            Statement_print(
+                              Expr_nonternary(
+                                NonTernaryExpr(
+                                  AddopRec_term(
+                                    Term(
+                                      MulopRec_factor(
+                                        Factor(
+                                          UnaryMinus_epsilon(
+                                          ) [UnaryMinus_epsilon]
+                                          Factor_des(
+                                            Designator_array_len(
+                                              DesignatorName(
+                                               nizch
+                                              ) [DesignatorName]
+                                            ) [Designator_array_len]
+                                          ) [Factor_des]
+                                        ) [Factor]
+                                      ) [MulopRec_factor]
+                                    ) [Term]
+                                  ) [AddopRec_term]
+                                ) [NonTernaryExpr]
+                              ) [Expr_nonternary]
+                              PrintSecondParam_epsilon(
+                              ) [PrintSecondParam_epsilon]
+                            ) [Statement_print]
+                          ) [StatementRec_yes]
+                          Statement_print(
+                            Expr_nonternary(
+                              NonTernaryExpr(
+                                AddopRec_term(
+                                  Term(
+                                    MulopRec_factor(
+                                      Factor(
+                                        UnaryMinus_epsilon(
+                                        ) [UnaryMinus_epsilon]
+                                        Factor_des(
+                                          Designator_array_len(
+                                            DesignatorName(
+                                             niz
+                                            ) [DesignatorName]
+                                          ) [Designator_array_len]
+                                        ) [Factor_des]
+                                      ) [Factor]
+                                    ) [MulopRec_factor]
+                                  ) [Term]
+                                ) [AddopRec_term]
+                              ) [NonTernaryExpr]
+                            ) [Expr_nonternary]
+                            PrintSecondParam_epsilon(
+                            ) [PrintSecondParam_epsilon]
+                          ) [Statement_print]
+                        ) [StatementRec_yes]
+                        Statement_designator(
+                          DesignatorStatement_ass(
+                            Designator_ident(
+                             a
+                            ) [Designator_ident]
+                            Assignop(
+                            ) [Assignop]
+                            Expr_nonternary(
+                              NonTernaryExpr(
+                                AddopRec_term(
+                                  Term(
+                                    MulopRec_factor(
+                                      Factor(
+                                        UnaryMinus_epsilon(
+                                        ) [UnaryMinus_epsilon]
+                                        Factor_num(
+                                         1
+                                        ) [Factor_num]
+                                      ) [Factor]
+                                    ) [MulopRec_factor]
+                                  ) [Term]
+                                ) [AddopRec_term]
+                              ) [NonTernaryExpr]
+                            ) [Expr_nonternary]
+                          ) [DesignatorStatement_ass]
+                        ) [Statement_designator]
+                      ) [StatementRec_yes]
+                      Statement_read(
+                        Designator_ident(
+                         bodovi
+                        ) [Designator_ident]
+                      ) [Statement_read]
+                    ) [StatementRec_yes]
+                    Statement_designator(
+                      DesignatorStatement_ass(
+                        Designator_ident(
+                         bodovi
+                        ) [Designator_ident]
+                        Assignop(
+                        ) [Assignop]
+                        Expr_nonternary(
+                          NonTernaryExpr(
+                            AddopRec_rec(
+                              AddopRec_rec(
+                                AddopRec_term(
+                                  Term(
+                                    MulopRec_factor(
+                                      Factor(
+                                        UnaryMinus_yes(
+                                        ) [UnaryMinus_yes]
+                                        Factor_des(
+                                          Designator_ident(
+                                           bodovi
+                                          ) [Designator_ident]
+                                        ) [Factor_des]
+                                      ) [Factor]
+                                    ) [MulopRec_factor]
+                                  ) [Term]
+                                ) [AddopRec_term]
+                                Addop_plus(
+                                ) [Addop_plus]
+                                Term(
+                                  MulopRec_rec(
+                                    MulopRec_factor(
+                                      Factor(
+                                        UnaryMinus_epsilon(
+                                        ) [UnaryMinus_epsilon]
+                                        Factor_expr(
+                                          Expr_nonternary(
+                                            NonTernaryExpr(
+                                              AddopRec_rec(
+                                                AddopRec_term(
+                                                  Term(
+                                                    MulopRec_rec(
+                                                      MulopRec_rec(
+                                                        MulopRec_factor(
+                                                          Factor(
+                                                            UnaryMinus_epsilon(
+                                                            ) [UnaryMinus_epsilon]
+                                                            Factor_des(
+                                                              Designator_ident(
+                                                               pet
+                                                              ) [Designator_ident]
+                                                            ) [Factor_des]
+                                                          ) [Factor]
+                                                        ) [MulopRec_factor]
+                                                        Mulop_mul(
+                                                        ) [Mulop_mul]
+                                                        Factor(
+                                                          UnaryMinus_epsilon(
+                                                          ) [UnaryMinus_epsilon]
+                                                          Factor_des(
+                                                            Designator_ident(
+                                                             a
+                                                            ) [Designator_ident]
+                                                          ) [Factor_des]
+                                                        ) [Factor]
+                                                      ) [MulopRec_rec]
+                                                      Mulop_div(
+                                                      ) [Mulop_div]
+                                                      Factor(
+                                                        UnaryMinus_epsilon(
+                                                        ) [UnaryMinus_epsilon]
+                                                        Factor_num(
+                                                         2
+                                                        ) [Factor_num]
+                                                      ) [Factor]
+                                                    ) [MulopRec_rec]
+                                                  ) [Term]
+                                                ) [AddopRec_term]
+                                                Addop_minus(
+                                                ) [Addop_minus]
+                                                Term(
+                                                  MulopRec_factor(
+                                                    Factor(
+                                                      UnaryMinus_epsilon(
+                                                      ) [UnaryMinus_epsilon]
+                                                      Factor_des(
+                                                        Designator_ident(
+                                                         nula
+                                                        ) [Designator_ident]
+                                                      ) [Factor_des]
+                                                    ) [Factor]
+                                                  ) [MulopRec_factor]
+                                                ) [Term]
+                                              ) [AddopRec_rec]
+                                            ) [NonTernaryExpr]
+                                          ) [Expr_nonternary]
+                                        ) [Factor_expr]
+                                      ) [Factor]
+                                    ) [MulopRec_factor]
+                                    Mulop_mul(
+                                    ) [Mulop_mul]
+                                    Factor(
+                                      UnaryMinus_epsilon(
+                                      ) [UnaryMinus_epsilon]
+                                      Factor_des(
+                                        Designator_ident(
+                                         bodovi
+                                        ) [Designator_ident]
+                                      ) [Factor_des]
+                                    ) [Factor]
+                                  ) [MulopRec_rec]
+                                ) [Term]
+                              ) [AddopRec_rec]
+                              Addop_minus(
+                              ) [Addop_minus]
+                              Term(
+                                MulopRec_factor(
+                                  Factor(
+                                    UnaryMinus_epsilon(
+                                    ) [UnaryMinus_epsilon]
+                                    Factor_expr(
+                                      Expr_nonternary(
+                                        NonTernaryExpr(
+                                          AddopRec_rec(
+                                            AddopRec_rec(
+                                              AddopRec_term(
+                                                Term(
+                                                  MulopRec_rec(
+                                                    MulopRec_factor(
+                                                      Factor(
+                                                        UnaryMinus_epsilon(
+                                                        ) [UnaryMinus_epsilon]
+                                                        Factor_num(
+                                                         3
+                                                        ) [Factor_num]
+                                                      ) [Factor]
+                                                    ) [MulopRec_factor]
+                                                    Mulop_modul(
+                                                    ) [Mulop_modul]
+                                                    Factor(
+                                                      UnaryMinus_epsilon(
+                                                      ) [UnaryMinus_epsilon]
+                                                      Factor_num(
+                                                       2
+                                                      ) [Factor_num]
+                                                    ) [Factor]
+                                                  ) [MulopRec_rec]
+                                                ) [Term]
+                                              ) [AddopRec_term]
+                                              Addop_plus(
+                                              ) [Addop_plus]
+                                              Term(
+                                                MulopRec_rec(
+                                                  MulopRec_factor(
+                                                    Factor(
+                                                      UnaryMinus_epsilon(
+                                                      ) [UnaryMinus_epsilon]
+                                                      Factor_num(
+                                                       3
+                                                      ) [Factor_num]
+                                                    ) [Factor]
+                                                  ) [MulopRec_factor]
+                                                  Mulop_mul(
+                                                  ) [Mulop_mul]
+                                                  Factor(
+                                                    UnaryMinus_epsilon(
+                                                    ) [UnaryMinus_epsilon]
+                                                    Factor_num(
+                                                     2
+                                                    ) [Factor_num]
+                                                  ) [Factor]
+                                                ) [MulopRec_rec]
+                                              ) [Term]
+                                            ) [AddopRec_rec]
+                                            Addop_minus(
+                                            ) [Addop_minus]
+                                            Term(
+                                              MulopRec_factor(
+                                                Factor(
+                                                  UnaryMinus_epsilon(
+                                                  ) [UnaryMinus_epsilon]
+                                                  Factor_num(
+                                                   7
+                                                  ) [Factor_num]
+                                                ) [Factor]
+                                              ) [MulopRec_factor]
+                                            ) [Term]
+                                          ) [AddopRec_rec]
+                                        ) [NonTernaryExpr]
+                                      ) [Expr_nonternary]
+                                    ) [Factor_expr]
+                                  ) [Factor]
+                                ) [MulopRec_factor]
+                              ) [Term]
+                            ) [AddopRec_rec]
+                          ) [NonTernaryExpr]
+                        ) [Expr_nonternary]
+                      ) [DesignatorStatement_ass]
+                    ) [Statement_designator]
+                  ) [StatementRec_yes]
+                  Statement_print(
+                    Expr_nonternary(
+                      NonTernaryExpr(
+                        AddopRec_term(
+                          Term(
+                            MulopRec_factor(
+                              Factor(
+                                UnaryMinus_epsilon(
+                                ) [UnaryMinus_epsilon]
+                                Factor_des(
+                                  Designator_ident(
+                                   bodovi
+                                  ) [Designator_ident]
+                                ) [Factor_des]
+                              ) [Factor]
+                            ) [MulopRec_factor]
+                          ) [Term]
+                        ) [AddopRec_term]
+                      ) [NonTernaryExpr]
+                    ) [Expr_nonternary]
+                    PrintSecondParam_epsilon(
+                    ) [PrintSecondParam_epsilon]
+                  ) [Statement_print]
+                ) [StatementRec_yes]
+                Statement_read(
+                  Designator_ident(
+                   bodovi
+                  ) [Designator_ident]
+                ) [Statement_read]
+              ) [StatementRec_yes]
+              Statement_designator(
+                DesignatorStatement_ass(
+                  Designator_ident(
+                   bt
+                  ) [Designator_ident]
+                  Assignop(
+                  ) [Assignop]
+                  Expr_nonternary(
+                    NonTernaryExpr(
+                      AddopRec_term(
+                        Term(
+                          MulopRec_factor(
+                            Factor(
+                              UnaryMinus_epsilon(
+                              ) [UnaryMinus_epsilon]
+                              Factor_bool(
+                               1
+                              ) [Factor_bool]
+                            ) [Factor]
+                          ) [MulopRec_factor]
+                        ) [Term]
+                      ) [AddopRec_term]
+                    ) [NonTernaryExpr]
+                  ) [Expr_nonternary]
+                ) [DesignatorStatement_ass]
+              ) [Statement_designator]
+            ) [StatementRec_yes]
+            Statement_print(
+              Expr_ternary(
+                Condition(
+                  CondTermRec_condterm(
+                    CondTerm(
+                      CondFactRec_condfact(
+                        CondFact_single(
+                          NonTernaryExpr(
+                            AddopRec_term(
+                              Term(
+                                MulopRec_factor(
+                                  Factor(
+                                    UnaryMinus_epsilon(
+                                    ) [UnaryMinus_epsilon]
+                                    Factor_des(
+                                      Designator_ident(
+                                       bt
+                                      ) [Designator_ident]
+                                    ) [Factor_des]
+                                  ) [Factor]
+                                ) [MulopRec_factor]
+                              ) [Term]
+                            ) [AddopRec_term]
+                          ) [NonTernaryExpr]
+                        ) [CondFact_single]
+                      ) [CondFactRec_condfact]
+                    ) [CondTerm]
+                  ) [CondTermRec_condterm]
+                ) [Condition]
+                Expr_nonternary(
+                  NonTernaryExpr(
+                    AddopRec_term(
+                      Term(
+                        MulopRec_factor(
+                          Factor(
+                            UnaryMinus_epsilon(
+                            ) [UnaryMinus_epsilon]
+                            Factor_des(
+                              Designator_ident(
+                               bodovi
+                              ) [Designator_ident]
+                            ) [Factor_des]
+                          ) [Factor]
+                        ) [MulopRec_factor]
+                      ) [Term]
+                    ) [AddopRec_term]
+                  ) [NonTernaryExpr]
+                ) [Expr_nonternary]
+                Expr_nonternary(
+                  NonTernaryExpr(
+                    AddopRec_rec(
+                      AddopRec_term(
+                        Term(
+                          MulopRec_factor(
+                            Factor(
+                              UnaryMinus_epsilon(
+                              ) [UnaryMinus_epsilon]
+                              Factor_des(
+                                Designator_ident(
+                                 bodovi
+                                ) [Designator_ident]
+                              ) [Factor_des]
+                            ) [Factor]
+                          ) [MulopRec_factor]
+                        ) [Term]
+                      ) [AddopRec_term]
+                      Addop_plus(
+                      ) [Addop_plus]
+                      Term(
+                        MulopRec_factor(
+                          Factor(
+                            UnaryMinus_epsilon(
+                            ) [UnaryMinus_epsilon]
+                            Factor_num(
+                             10
+                            ) [Factor_num]
+                          ) [Factor]
+                        ) [MulopRec_factor]
+                      ) [Term]
+                    ) [AddopRec_rec]
+                  ) [NonTernaryExpr]
+                ) [Expr_nonternary]
+              ) [Expr_ternary]
+              PrintSecondParam_epsilon(
+              ) [PrintSecondParam_epsilon]
+            ) [Statement_print]
+          ) [StatementRec_yes]
+          Statement_print(
+            Expr_ternary(
+              Condition(
+                CondTermRec_condterm(
+                  CondTerm(
+                    CondFactRec_condfact(
+                      CondFact_single(
+                        NonTernaryExpr(
+                          AddopRec_term(
+                            Term(
+                              MulopRec_factor(
+                                Factor(
+                                  UnaryMinus_epsilon(
+                                  ) [UnaryMinus_epsilon]
+                                  Factor_bool(
+                                   0
+                                  ) [Factor_bool]
+                                ) [Factor]
+                              ) [MulopRec_factor]
+                            ) [Term]
+                          ) [AddopRec_term]
+                        ) [NonTernaryExpr]
+                      ) [CondFact_single]
+                    ) [CondFactRec_condfact]
+                  ) [CondTerm]
+                ) [CondTermRec_condterm]
+              ) [Condition]
+              Expr_nonternary(
+                NonTernaryExpr(
+                  AddopRec_rec(
+                    AddopRec_term(
+                      Term(
+                        MulopRec_factor(
+                          Factor(
+                            UnaryMinus_epsilon(
+                            ) [UnaryMinus_epsilon]
+                            Factor_des(
+                              Designator_ident(
+                               bodovi
+                              ) [Designator_ident]
+                            ) [Factor_des]
+                          ) [Factor]
+                        ) [MulopRec_factor]
+                      ) [Term]
+                    ) [AddopRec_term]
+                    Addop_plus(
+                    ) [Addop_plus]
+                    Term(
+                      MulopRec_factor(
+                        Factor(
+                          UnaryMinus_epsilon(
+                          ) [UnaryMinus_epsilon]
+                          Factor_num(
+                           20
+                          ) [Factor_num]
+                        ) [Factor]
+                      ) [MulopRec_factor]
+                    ) [Term]
+                  ) [AddopRec_rec]
+                ) [NonTernaryExpr]
+              ) [Expr_nonternary]
+              Expr_nonternary(
+                NonTernaryExpr(
+                  AddopRec_rec(
+                    AddopRec_term(
+                      Term(
+                        MulopRec_factor(
+                          Factor(
+                            UnaryMinus_epsilon(
+                            ) [UnaryMinus_epsilon]
+                            Factor_des(
+                              Designator_ident(
+                               bodovi
+                              ) [Designator_ident]
+                            ) [Factor_des]
+                          ) [Factor]
+                        ) [MulopRec_factor]
+                      ) [Term]
+                    ) [AddopRec_term]
+                    Addop_plus(
+                    ) [Addop_plus]
+                    Term(
+                      MulopRec_factor(
+                        Factor(
+                          UnaryMinus_epsilon(
+                          ) [UnaryMinus_epsilon]
+                          Factor_num(
+                           30
+                          ) [Factor_num]
+                        ) [Factor]
+                      ) [MulopRec_factor]
+                    ) [Term]
+                  ) [AddopRec_rec]
+                ) [NonTernaryExpr]
+              ) [Expr_nonternary]
+            ) [Expr_ternary]
+            PrintSecondParam_epsilon(
+            ) [PrintSecondParam_epsilon]
+          ) [Statement_print]
+        ) [StatementRec_yes]
+        Statement_print(
+          Expr_ternary(
+            Condition(
+              CondTermRec_condterm(
+                CondTerm(
+                  CondFactRec_condfact(
+                    CondFact_two(
+                      NonTernaryExpr(
+                        AddopRec_term(
+                          Term(
+                            MulopRec_factor(
+                              Factor(
+                                UnaryMinus_epsilon(
+                                ) [UnaryMinus_epsilon]
+                                Factor_des(
+                                  Designator_ident(
+                                   bodovi
+                                  ) [Designator_ident]
+                                ) [Factor_des]
+                              ) [Factor]
+                            ) [MulopRec_factor]
+                          ) [Term]
+                        ) [AddopRec_term]
+                      ) [NonTernaryExpr]
+                      Relop_gt(
+                      ) [Relop_gt]
+                      NonTernaryExpr(
+                        AddopRec_term(
+                          Term(
+                            MulopRec_factor(
+                              Factor(
+                                UnaryMinus_epsilon(
+                                ) [UnaryMinus_epsilon]
+                                Factor_num(
+                                 10
+                                ) [Factor_num]
+                              ) [Factor]
+                            ) [MulopRec_factor]
+                          ) [Term]
+                        ) [AddopRec_term]
+                      ) [NonTernaryExpr]
+                    ) [CondFact_two]
+                  ) [CondFactRec_condfact]
+                ) [CondTerm]
+              ) [CondTermRec_condterm]
+            ) [Condition]
+            Expr_nonternary(
+              NonTernaryExpr(
+                AddopRec_term(
+                  Term(
+                    MulopRec_factor(
+                      Factor(
+                        UnaryMinus_epsilon(
+                        ) [UnaryMinus_epsilon]
+                        Factor_char(
+                         +
+                        ) [Factor_char]
+                      ) [Factor]
+                    ) [MulopRec_factor]
+                  ) [Term]
+                ) [AddopRec_term]
+              ) [NonTernaryExpr]
+            ) [Expr_nonternary]
+            Expr_nonternary(
+              NonTernaryExpr(
+                AddopRec_term(
+                  Term(
+                    MulopRec_factor(
+                      Factor(
+                        UnaryMinus_epsilon(
+                        ) [UnaryMinus_epsilon]
+                        Factor_char(
+                         -
+                        ) [Factor_char]
+                      ) [Factor]
+                    ) [MulopRec_factor]
+                  ) [Term]
+                ) [AddopRec_term]
+              ) [NonTernaryExpr]
+            ) [Expr_nonternary]
+          ) [Expr_ternary]
+          PrintSecondParam_epsilon(
+          ) [PrintSecondParam_epsilon]
+        ) [Statement_print]
+      ) [StatementRec_yes]
+    ) [MethodDecl]
+  ) [MethodDeclRec_rec]
+) [Program]
+INFO  01:02:30,833 - ===================================
+INFO  01:02:30,838 - Pristup simbolickoj konstanti nula field [Kind: 1,  Name: nula field,  Type: 1,  Adr: -1,  Level: -1,  fpPos: 0] na liniji 24
+INFO  01:02:30,838 - Pristup lokalnoj promenljivi bodovi [Kind: 1,  Name: bodovi,  Type: 1,  Adr: 0,  Level: 1,  fpPos: 0] na liniji 28
+INFO  01:02:30,838 - Pristup simbolickoj konstanti jedan field [Kind: 1,  Name: jedan field,  Type: 1,  Adr: -1,  Level: -1,  fpPos: 0] na liniji 28
+INFO  01:02:30,838 - Pristup lokalnoj promenljivi bodovi [Kind: 1,  Name: bodovi,  Type: 1,  Adr: 0,  Level: 1,  fpPos: 0] na liniji 29
+INFO  01:02:30,838 - Pristup lokalnoj promenljivi bodovi [Kind: 1,  Name: bodovi,  Type: 1,  Adr: 0,  Level: 1,  fpPos: 0] na liniji 31
+INFO  01:02:30,838 - Pristup simbolickoj konstanti nula field [Kind: 1,  Name: nula field,  Type: 1,  Adr: -1,  Level: -1,  fpPos: 0] na liniji 35
+INFO  01:02:30,838 - Pristup elementu niza: niz [Kind: 1,  Name: niz,  Type: 3,  Adr: 0,  Level: 0,  fpPos: 0] na liniji 35
+INFO  01:02:30,838 - Pristup simbolickoj konstanti jedan field [Kind: 1,  Name: jedan field,  Type: 1,  Adr: -1,  Level: -1,  fpPos: 0] na liniji 36
+INFO  01:02:30,838 - Pristup elementu niza: niz [Kind: 1,  Name: niz,  Type: 3,  Adr: 0,  Level: 0,  fpPos: 0] na liniji 36
+INFO  01:02:30,838 - Pristup simbolickoj konstanti nula field [Kind: 1,  Name: nula field,  Type: 1,  Adr: -1,  Level: -1,  fpPos: 0] na liniji 37
+INFO  01:02:30,838 - Pristup elementu niza: niz [Kind: 1,  Name: niz,  Type: 3,  Adr: 0,  Level: 0,  fpPos: 0] na liniji 37
+INFO  01:02:30,838 - Pristup elementu niza: niz [Kind: 1,  Name: niz,  Type: 3,  Adr: 0,  Level: 0,  fpPos: 0] na liniji 37
+INFO  01:02:30,838 - Pristup elementu niza: niz [Kind: 1,  Name: niz,  Type: 3,  Adr: 0,  Level: 0,  fpPos: 0] na liniji 37
+INFO  01:02:30,838 - Pristup elementu niza: niz [Kind: 1,  Name: niz,  Type: 3,  Adr: 0,  Level: 0,  fpPos: 0] na liniji 38
+INFO  01:02:30,838 - Pristup elementu niza: niz [Kind: 1,  Name: niz,  Type: 3,  Adr: 0,  Level: 0,  fpPos: 0] na liniji 38
+INFO  01:02:30,838 - Pristup lokalnoj promenljivi bodovi [Kind: 1,  Name: bodovi,  Type: 1,  Adr: 0,  Level: 1,  fpPos: 0] na liniji 39
+INFO  01:02:30,838 - Pristup elementu niza: niz [Kind: 1,  Name: niz,  Type: 3,  Adr: 0,  Level: 0,  fpPos: 0] na liniji 41
+INFO  01:02:30,838 - Pristup elementu niza: nizch [Kind: 1,  Name: nizch,  Type: 3,  Adr: 1,  Level: 0,  fpPos: 0] na liniji 45
+INFO  01:02:30,838 - Pristup simbolickoj konstanti jedan field [Kind: 1,  Name: jedan field,  Type: 1,  Adr: -1,  Level: -1,  fpPos: 0] na liniji 46
+INFO  01:02:30,838 - Pristup elementu niza: nizch [Kind: 1,  Name: nizch,  Type: 3,  Adr: 1,  Level: 0,  fpPos: 0] na liniji 46
+INFO  01:02:30,839 - Pristup elementu niza: nizch [Kind: 1,  Name: nizch,  Type: 3,  Adr: 1,  Level: 0,  fpPos: 0] na liniji 47
+INFO  01:02:30,839 - Pristup elementu niza: nizch [Kind: 1,  Name: nizch,  Type: 3,  Adr: 1,  Level: 0,  fpPos: 0] na liniji 48
+INFO  01:02:30,839 - Pristup simbolickoj konstanti jedan field [Kind: 1,  Name: jedan field,  Type: 1,  Adr: -1,  Level: -1,  fpPos: 0] na liniji 50
+INFO  01:02:30,839 - Pristup elementu niza: nizch [Kind: 1,  Name: nizch,  Type: 3,  Adr: 1,  Level: 0,  fpPos: 0] na liniji 50
+INFO  01:02:30,839 - Pristup elementu niza: nizch [Kind: 1,  Name: nizch,  Type: 3,  Adr: 1,  Level: 0,  fpPos: 0] na liniji 52
+INFO  01:02:30,839 - Poziv globalne funkcije ord [Kind: 3,  Name: ord,  Type: 1,  Adr: 0,  Level: 1,  fpPos: 0] na liniji 52
+INFO  01:02:30,839 - Pristup lokalnoj promenljivi bodovi [Kind: 1,  Name: bodovi,  Type: 1,  Adr: 0,  Level: 1,  fpPos: 0] na liniji 59
+INFO  01:02:30,839 - Pristup globalnoj promenljivi a [Kind: 1,  Name: a,  Type: 1,  Adr: 2,  Level: 0,  fpPos: 0] na liniji 59
+INFO  01:02:30,839 - Pristup simbolickoj konstanti nula field [Kind: 1,  Name: nula field,  Type: 1,  Adr: -1,  Level: -1,  fpPos: 0] na liniji 59
+INFO  01:02:30,839 - Pristup lokalnoj promenljivi bodovi [Kind: 1,  Name: bodovi,  Type: 1,  Adr: 0,  Level: 1,  fpPos: 0] na liniji 59
+INFO  01:02:30,839 - Pristup lokalnoj promenljivi bodovi [Kind: 1,  Name: bodovi,  Type: 1,  Adr: 0,  Level: 1,  fpPos: 0] na liniji 60
+INFO  01:02:30,839 - Pristup lokalnoj promenljivi bt [Kind: 1,  Name: bt,  Type: 5,  Adr: 4,  Level: 1,  fpPos: 0] na liniji 65
+INFO  01:02:30,839 - Pristup lokalnoj promenljivi bodovi [Kind: 1,  Name: bodovi,  Type: 1,  Adr: 0,  Level: 1,  fpPos: 0] na liniji 65
+INFO  01:02:30,839 - Pristup lokalnoj promenljivi bodovi [Kind: 1,  Name: bodovi,  Type: 1,  Adr: 0,  Level: 1,  fpPos: 0] na liniji 65
+INFO  01:02:30,839 - Pristup lokalnoj promenljivi bodovi [Kind: 1,  Name: bodovi,  Type: 1,  Adr: 0,  Level: 1,  fpPos: 0] na liniji 66
+INFO  01:02:30,839 - Pristup lokalnoj promenljivi bodovi [Kind: 1,  Name: bodovi,  Type: 1,  Adr: 0,  Level: 1,  fpPos: 0] na liniji 66
+INFO  01:02:30,839 - Pristup lokalnoj promenljivi bodovi [Kind: 1,  Name: bodovi,  Type: 1,  Adr: 0,  Level: 1,  fpPos: 0] na liniji 67
+INFO  01:02:30,839 - ===================================
+INFO  01:02:30,841 - Sve faze uspesno izvrsene!

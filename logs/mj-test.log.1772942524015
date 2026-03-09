@@ -1,0 +1,233 @@
+INFO  05:01:33,683 - Compiling source file: /home/kolegaless/BitniPodaci/Faks/Cetvrta godina/7. sem/PP1/Projekat/projekat_workspace/MJCompiler/test/program.mj
+INFO  05:01:33,703 - #2 program
+INFO  05:01:33,703 - #45 Test123
+INFO  05:01:33,703 - #11 enum
+INFO  05:01:33,704 - #45 Broj
+INFO  05:01:33,704 - #3 {
+INFO  05:01:33,704 - #45 NULA
+INFO  05:01:33,704 - #8 ,
+INFO  05:01:33,705 - #45 JEDAN
+INFO  05:01:33,705 - #8 ,
+INFO  05:01:33,705 - #45 PET
+INFO  05:01:33,705 - #7 =
+INFO  05:01:33,705 - #46 5
+INFO  05:01:33,705 - #4 }
+INFO  05:01:33,705 - #11 enum
+INFO  05:01:33,706 - #45 Broj2
+INFO  05:01:33,706 - #3 {
+INFO  05:01:33,706 - #45 TRI
+INFO  05:01:33,706 - #7 =
+INFO  05:01:33,706 - #46 3
+INFO  05:01:33,706 - #8 ,
+INFO  05:01:33,706 - #45 CETIRI
+INFO  05:01:33,706 - #4 }
+INFO  05:01:33,706 - #5 const
+INFO  05:01:33,706 - #45 int
+INFO  05:01:33,706 - #45 pi
+INFO  05:01:33,707 - #7 =
+INFO  05:01:33,707 - #46 3
+INFO  05:01:33,707 - #6 ;
+INFO  05:01:33,707 - #3 {
+INFO  05:01:33,707 - #14 void
+INFO  05:01:33,708 - #45 main
+INFO  05:01:33,708 - #12 (
+INFO  05:01:33,708 - #13 )
+INFO  05:01:33,708 - #45 Broj
+INFO  05:01:33,708 - #45 nula
+INFO  05:01:33,709 - #8 ,
+INFO  05:01:33,709 - #45 jedan
+INFO  05:01:33,709 - #6 ;
+INFO  05:01:33,709 - #3 {
+INFO  05:01:33,709 - #45 nula
+INFO  05:01:33,710 - #7 =
+INFO  05:01:33,710 - #45 Broj
+INFO  05:01:33,710 - #44 .
+INFO  05:01:33,710 - #45 TRI
+INFO  05:01:33,711 - #6 ;
+INFO  05:01:33,711 - #22 print
+INFO  05:01:33,712 - #12 (
+INFO  05:01:33,712 - #45 nula
+INFO  05:01:33,712 - #13 )
+INFO  05:01:33,712 - #6 ;
+INFO  05:01:33,712 - #4 }
+INFO  05:01:33,712 - #4 }
+INFO  05:01:33,713 - Program(
+  ProgName(
+   Test123
+  ) [ProgName]
+  DeclsRec_const(
+    DeclsRec_enum(
+      DeclsRec_enum(
+        DeclsRec_epsilon(
+        ) [DeclsRec_epsilon]
+        EnumDecl(
+          EnumName(
+           Broj
+          ) [EnumName]
+          EnumFieldDeclRec(
+            EnumFieldDecl(
+             NULA
+              EnumFieldAss_epsilon(
+              ) [EnumFieldAss_epsilon]
+            ) [EnumFieldDecl]
+            EnumFieldDeclMore_comma(
+              EnumFieldDecl(
+               JEDAN
+                EnumFieldAss_epsilon(
+                ) [EnumFieldAss_epsilon]
+              ) [EnumFieldDecl]
+              EnumFieldDeclMore_comma(
+                EnumFieldDecl(
+                 PET
+                  EnumFieldAss_ass(
+                    EnumFieldValue(
+                     5
+                    ) [EnumFieldValue]
+                  ) [EnumFieldAss_ass]
+                ) [EnumFieldDecl]
+                EnumFieldDeclMore_epsRelopilon(
+                ) [EnumFieldDeclMore_epsRelopilon]
+              ) [EnumFieldDeclMore_comma]
+            ) [EnumFieldDeclMore_comma]
+          ) [EnumFieldDeclRec]
+        ) [EnumDecl]
+      ) [DeclsRec_enum]
+      EnumDecl(
+        EnumName(
+         Broj2
+        ) [EnumName]
+        EnumFieldDeclRec(
+          EnumFieldDecl(
+           TRI
+            EnumFieldAss_ass(
+              EnumFieldValue(
+               3
+              ) [EnumFieldValue]
+            ) [EnumFieldAss_ass]
+          ) [EnumFieldDecl]
+          EnumFieldDeclMore_comma(
+            EnumFieldDecl(
+             CETIRI
+              EnumFieldAss_epsilon(
+              ) [EnumFieldAss_epsilon]
+            ) [EnumFieldDecl]
+            EnumFieldDeclMore_epsRelopilon(
+            ) [EnumFieldDeclMore_epsRelopilon]
+          ) [EnumFieldDeclMore_comma]
+        ) [EnumFieldDeclRec]
+      ) [EnumDecl]
+    ) [DeclsRec_enum]
+    ConstDeclRec(
+      Type(
+       int
+      ) [Type]
+      ConDecl(
+       pi
+        TypeConstant_num(
+         3
+        ) [TypeConstant_num]
+      ) [ConDecl]
+      ConstDeclMore_epsilon(
+      ) [ConstDeclMore_epsilon]
+    ) [ConstDeclRec]
+  ) [DeclsRec_const]
+  MethodDeclRec_rec(
+    MethodDeclRec_epsilon(
+    ) [MethodDeclRec_epsilon]
+    MethodDecl(
+      MethodReturn_void(
+      ) [MethodReturn_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormPars_epsilon(
+      ) [FormPars_epsilon]
+      VarDeclRecMethod_yes(
+        VarDeclRecMethod_epsilon(
+        ) [VarDeclRecMethod_epsilon]
+        VarDeclRec(
+          Type(
+           Broj
+          ) [Type]
+          VarDecl_primitive(
+           nula
+          ) [VarDecl_primitive]
+          VarDeclMore_comma(
+            VarDecl_primitive(
+             jedan
+            ) [VarDecl_primitive]
+            VarDeclMore_epsilon(
+            ) [VarDeclMore_epsilon]
+          ) [VarDeclMore_comma]
+        ) [VarDeclRec]
+      ) [VarDeclRecMethod_yes]
+      StatementRec_yes(
+        StatementRec_yes(
+          StatementRec_epsilon(
+          ) [StatementRec_epsilon]
+          Statement_designator(
+            DesignatorStatement_ass(
+              Designator_ident(
+               nula
+              ) [Designator_ident]
+              Assignop(
+              ) [Assignop]
+              Expr_nonternary(
+                NonTernaryExpr(
+                  AddopRec_term(
+                    Term(
+                      MulopRec_factor(
+                        Factor(
+                          UnaryMinus_epsilon(
+                          ) [UnaryMinus_epsilon]
+                          Factor_des(
+                            Designator_enum(
+                              DesignatorName(
+                               Broj
+                              ) [DesignatorName]
+                             TRI
+                            ) [Designator_enum]
+                          ) [Factor_des]
+                        ) [Factor]
+                      ) [MulopRec_factor]
+                    ) [Term]
+                  ) [AddopRec_term]
+                ) [NonTernaryExpr]
+              ) [Expr_nonternary]
+            ) [DesignatorStatement_ass]
+          ) [Statement_designator]
+        ) [StatementRec_yes]
+        Statement_print(
+          Expr_nonternary(
+            NonTernaryExpr(
+              AddopRec_term(
+                Term(
+                  MulopRec_factor(
+                    Factor(
+                      UnaryMinus_epsilon(
+                      ) [UnaryMinus_epsilon]
+                      Factor_des(
+                        Designator_ident(
+                         nula
+                        ) [Designator_ident]
+                      ) [Factor_des]
+                    ) [Factor]
+                  ) [MulopRec_factor]
+                ) [Term]
+              ) [AddopRec_term]
+            ) [NonTernaryExpr]
+          ) [Expr_nonternary]
+          PrintSecondParam_epsilon(
+          ) [PrintSecondParam_epsilon]
+        ) [Statement_print]
+      ) [StatementRec_yes]
+    ) [MethodDecl]
+  ) [MethodDeclRec_rec]
+) [Program]
+INFO  05:01:33,713 - ===================================
+ERROR 05:01:33,718 - Nepostojece polje u datom enum na liniji 9
+INFO  05:01:33,718 - Pristup simbolickoj konstanti noObj [Kind: 1,  Name: noObj,  Type: 0,  Adr: -1,  Level: -1,  fpPos: 0] na liniji 9
+ERROR 05:01:33,718 - Dodela nije moguca ne kompatibilni tipovi na liniji 9
+INFO  05:01:33,718 - Pristup lokalnoj promenljivi nula [Kind: 1,  Name: nula,  Type: 6,  Adr: 0,  Level: 1,  fpPos: 0] na liniji 10
+INFO  05:01:33,718 - ===================================
+ERROR 05:01:33,719 - Neka faza NIJE uspesno izvrsena!

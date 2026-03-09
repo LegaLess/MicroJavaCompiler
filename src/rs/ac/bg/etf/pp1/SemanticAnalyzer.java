@@ -24,6 +24,8 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 	private Struct curType;
 	private Struct constantType;
 	private final Struct boolType = Tab.find("bool").getType();
+	private Struct rightEnumStruct;
+	private Struct leftEnumStruct;
 
 	
 	// Other
@@ -36,8 +38,8 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 	private boolean returnHappend = false;
 	private ArrayList<Integer> curCaseConstants = new ArrayList<Integer>();
 	private boolean forConditionExists = false;
-	private boolean insideFor = false;
-	private boolean insideSwitch = false;
+	private int insideFor = 0;
+	private int insideSwitch = 0;
 	private Stack<ArrayList<Struct>> recActPars = new Stack<>();
 	
 	// Number of global variables for CodeGenerator
@@ -97,6 +99,7 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 		} else {
 			curType = typeObj.getType();
 		}
+		type.struct = curType;
 	}
 	
 	@Override
@@ -226,6 +229,7 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 		if(curType.getKind() != Struct.None) returnNeeded = true;
 		
 		curMeth = Tab.insert(Obj.Meth, methodName.getI1(), curType);
+		methodName.obj = curMeth;
 		Tab.openScope();
 	}
 	
@@ -274,6 +278,7 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 		curMeth = null;
 	}
 	
+	// Moze ovo i lepse
 	// Designator
 	@Override
 	public void visit(DesignatorName desName) {
@@ -290,6 +295,18 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 			else {
 				desName.obj = arrObj;
 			}
+		} else if (desName.getParent() instanceof Designator_enum) {
+			Obj enumObj = Tab.find(desName.getI1());
+			if (desName.equals(Tab.noObj)) {
+				report_error("Koriscenje nedefinisanog enum-a " + desName.getI1(), desName);
+				desName.obj = Tab.noObj;
+			} else if (enumObj.getKind() != Obj.Type || enumObj.getType().getKind() != Struct.Enum ) {
+				report_error("Pogresna promenljiva " + desName.getI1(), desName);
+				desName.obj = Tab.noObj;
+			}
+			else {
+				desName.obj = enumObj;
+			}
 		}
 	}
 	
@@ -299,8 +316,10 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 		String fieldName = desEnum.getI2();
 		Obj fieldObj = null;
 		
+		
 		if (enumObj != null) {
 			Collection<Obj> enumLocalSymbols = enumObj.getLocalSymbols();
+			rightEnumStruct = enumObj.getType();
 			
 			for (Obj enumFieldObj : enumLocalSymbols) {
 				if (enumFieldObj.getName().equals(fieldName)) fieldObj = enumFieldObj;
@@ -364,7 +383,14 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 			desVar.obj = Tab.noObj;
 		}
 		else {
-			desVar.obj = varObj.getType().getKind() != Struct.Enum ? varObj : new Obj(Obj.Var, varObj.getName() + " field", Tab.intType);
+			desVar.obj = varObj;
+			if (varObj.getType().getKind() != Struct.Enum) {
+			} else {
+//				desVar.obj = new Obj(Obj.Var, varObj.getName() + " field", Tab.intType);
+				leftEnumStruct = varObj.getType();
+			}
+			
+//			desVar.obj = varObj.getType().getKind() != Struct.Enum ? varObj : new Obj(Obj.Var, varObj.getName() + " field", Tab.intType);
 		}
 	}
 	
@@ -515,7 +541,11 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 	@Override
 	public void visit(MulopRec_rec mulopRec) {
 		if (mulopRec.getMulopRec().struct.equals(Tab.intType) &&
-			mulopRec.getFactor().struct.equals(Tab.intType)) {
+				mulopRec.getFactor().struct.equals(Tab.intType) || 
+				(mulopRec.getMulopRec().struct.getKind() == Struct.Enum &&
+						mulopRec.getFactor().struct.equals(Tab.intType)) ||
+				(mulopRec.getMulopRec().struct.equals(Tab.intType) &&
+						mulopRec.getFactor().struct.getKind() == Struct.Enum)) {
 			mulopRec.struct = Tab.intType;
 		} else {
 			report_error("[MulopRec_rec] Nisu svi faktori u izrazu tipa int", mulopRec);
@@ -532,7 +562,11 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 	@Override
 	public void visit(AddopRec_rec addopRec) {
 		if (addopRec.getAddopRec().struct.equals(Tab.intType) &&
-			addopRec.getTerm().struct.equals(Tab.intType)) {
+			addopRec.getTerm().struct.equals(Tab.intType) || 
+			(addopRec.getAddopRec().struct.getKind() == Struct.Enum &&
+					addopRec.getTerm().struct.equals(Tab.intType)) ||
+			(addopRec.getAddopRec().struct.equals(Tab.intType) &&
+					addopRec.getTerm().struct.getKind() == Struct.Enum)) {
 			addopRec.struct = Tab.intType;
 		} else {
 			report_error("[AddopRec_rec] Nisu svi faktori u izrazu tipa int", addopRec);
@@ -574,17 +608,22 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 		Struct left = desStAss.getDesignator().obj.getType();
 		Struct right = desStAss.getExpr().struct;
 		
-		if ((desStAss.getDesignator().obj.getKind() == Obj.Var ||
-			 desStAss.getDesignator().obj.getKind() == Obj.Elem) &&
-				left != null && right != null) {
-			
-			if (!right.assignableTo(left) &&
-					!(left.getKind() == Struct.Enum && right.getKind() == Struct.Int)) {
-				report_error("Dodela nije moguca ne kompatibilni tipovi", desStAss);
+		if (leftEnumStruct == rightEnumStruct) {			
+			if ((desStAss.getDesignator().obj.getKind() == Obj.Var ||
+					desStAss.getDesignator().obj.getKind() == Obj.Elem) &&
+					left != null && right != null) {
+				
+				if (!right.assignableTo(left) &&
+						!(left.getKind() == Struct.Enum && right.getKind() == Struct.Int)) {
+					report_error("Dodela nije moguca ne kompatibilni tipovi", desStAss);
+				}
+			} else {
+				report_error("Dodela nije moguca, leva strana nije promenljiva ili element niza", desStAss);
 			}
 		} else {
-			report_error("Dodela nije moguca, leva strana nije promenljiva ili element niza", desStAss);
+			report_error("Nemoguca dodela iz razlicitih enum-a", desStAss);
 		}
+		
 	}
 	
 	@Override
@@ -758,14 +797,14 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 	
 	@Override
 	public void visit(Statement_break stmtBreak) {
-		if(!insideFor && !insideSwitch) {
+		if (insideFor == 0 && insideSwitch == 0) {
 			report_error("Break moze da se koristi samo u for i switch", stmtBreak);
 		}
 	}
 	
 	@Override
 	public void visit(Statement_continue stmtContinue) {
-		if(!insideFor) {
+		if (insideFor == 0) {
 			report_error("continue moze da se koristi samo u for", stmtContinue);
 		}
 	}
@@ -812,7 +851,8 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 	public void visit(Statement_print stmtPrint) {
 		if(!stmtPrint.getExpr().struct.equals(Tab.intType) &&
 				!stmtPrint.getExpr().struct.equals(Tab.charType) &&
-				!stmtPrint.getExpr().struct.equals(boolType)) {
+				!stmtPrint.getExpr().struct.equals(boolType) &&
+				!(stmtPrint.getExpr().struct.getKind() == Struct.Enum)) {
 			report_error("Pogresan tip parametra funkcije print", stmtPrint);
 		}
 	}
@@ -820,23 +860,21 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 	// CASE
 	@Override
 	public void visit(CaseDeclRec_yes caseDeclYes) {
-		insideSwitch = true;
+		insideSwitch++;
 	}
 	
 	@Override
 	public void visit(CaseDeclRec_epsilon caseDeclNo) {
-		insideSwitch = true;
+		insideSwitch++;
 	}
 	
 	@Override
-	public void visit(CaseDecl caseDecl) {
-		if (!curCaseConstants.contains(caseDecl.getN1())) {			
-			curCaseConstants.add(caseDecl.getN1());
+	public void visit(CaseNum casenum) {
+		if (!curCaseConstants.contains(casenum.getN1())) {			
+			curCaseConstants.add(casenum.getN1());
 		} else {
-			report_error("Case grana sa tom int konstantom vec postoji", caseDecl);
+			report_error("Case grana sa tom int konstantom vec postoji", casenum);
 		}
-		
-		insideSwitch = false;
 	}
 	
 	@Override
@@ -844,6 +882,8 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 		if (stmtSwitch.getExpr().struct.getKind() != Struct.Int) {			
 			report_error("Izraz unutar switch-a mora biti int", stmtSwitch);
 		}
+		
+		insideSwitch--;
 	}
 	
 	// FOR
@@ -851,14 +891,14 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 	@Override
 	public void visit(ForCondition_yes forCondYes) {
 		forCondYes.struct = forCondYes.getCondition().struct;
-		insideFor = true;
+		insideFor++;
 		forConditionExists = true;
 	}
 	
 	// Ne svidja mi se ovo bas mozda bi trebalo popraviti
 	@Override
 	public void visit(ForCondition_epsilon forCondNo) {
-		insideFor = true;
+		insideFor++;
 		forConditionExists = false;
 	}
 	
@@ -870,7 +910,7 @@ public class SemanticAnalyzer extends VisitorAdaptor {
 			}
 		}
 		
-		insideFor = false;
+		insideFor--;
 	}
 	
 	@Override

@@ -1,0 +1,270 @@
+INFO  05:09:55,194 - Compiling source file: /home/kolegaless/BitniPodaci/Faks/Cetvrta godina/7. sem/PP1/Projekat/projekat_workspace/MJCompiler/test/program.mj
+INFO  05:09:55,210 - #2 program
+INFO  05:09:55,210 - #45 Test123
+INFO  05:09:55,210 - #11 enum
+INFO  05:09:55,211 - #45 Broj
+INFO  05:09:55,211 - #3 {
+INFO  05:09:55,211 - #45 NULA
+INFO  05:09:55,211 - #8 ,
+INFO  05:09:55,211 - #45 JEDAN
+INFO  05:09:55,212 - #8 ,
+INFO  05:09:55,212 - #45 PET
+INFO  05:09:55,212 - #7 =
+INFO  05:09:55,212 - #46 5
+INFO  05:09:55,212 - #4 }
+INFO  05:09:55,212 - #11 enum
+INFO  05:09:55,213 - #45 Broj2
+INFO  05:09:55,213 - #3 {
+INFO  05:09:55,213 - #45 TRI
+INFO  05:09:55,213 - #7 =
+INFO  05:09:55,213 - #46 3
+INFO  05:09:55,213 - #8 ,
+INFO  05:09:55,213 - #45 CETIRI
+INFO  05:09:55,213 - #4 }
+INFO  05:09:55,213 - #5 const
+INFO  05:09:55,213 - #45 int
+INFO  05:09:55,213 - #45 pi
+INFO  05:09:55,213 - #7 =
+INFO  05:09:55,213 - #46 3
+INFO  05:09:55,213 - #6 ;
+INFO  05:09:55,214 - #3 {
+INFO  05:09:55,214 - #14 void
+INFO  05:09:55,214 - #45 test
+INFO  05:09:55,214 - #12 (
+INFO  05:09:55,215 - #13 )
+INFO  05:09:55,215 - #45 int
+INFO  05:09:55,215 - #45 a
+INFO  05:09:55,215 - #6 ;
+INFO  05:09:55,215 - #3 {
+INFO  05:09:55,216 - #22 print
+INFO  05:09:55,216 - #12 (
+INFO  05:09:55,216 - #46 1
+INFO  05:09:55,217 - #13 )
+INFO  05:09:55,218 - #6 ;
+INFO  05:09:55,218 - #4 }
+INFO  05:09:55,218 - #14 void
+INFO  05:09:55,218 - #45 main
+INFO  05:09:55,218 - #12 (
+INFO  05:09:55,218 - #13 )
+INFO  05:09:55,218 - #45 Broj
+INFO  05:09:55,218 - #45 nula
+INFO  05:09:55,218 - #8 ,
+INFO  05:09:55,218 - #45 jedan
+INFO  05:09:55,218 - #6 ;
+INFO  05:09:55,219 - #3 {
+INFO  05:09:55,219 - #45 test
+INFO  05:09:55,219 - #12 (
+INFO  05:09:55,219 - #13 )
+INFO  05:09:55,219 - #6 ;
+INFO  05:09:55,219 - #22 print
+INFO  05:09:55,219 - #12 (
+INFO  05:09:55,219 - #48 d
+INFO  05:09:55,219 - #13 )
+INFO  05:09:55,219 - #6 ;
+INFO  05:09:55,219 - #4 }
+INFO  05:09:55,220 - #4 }
+INFO  05:09:55,220 - Program(
+  ProgName(
+   Test123
+  ) [ProgName]
+  DeclsRec_const(
+    DeclsRec_enum(
+      DeclsRec_enum(
+        DeclsRec_epsilon(
+        ) [DeclsRec_epsilon]
+        EnumDecl(
+          EnumName(
+           Broj
+          ) [EnumName]
+          EnumFieldDeclRec(
+            EnumFieldDecl(
+             NULA
+              EnumFieldAss_epsilon(
+              ) [EnumFieldAss_epsilon]
+            ) [EnumFieldDecl]
+            EnumFieldDeclMore_comma(
+              EnumFieldDecl(
+               JEDAN
+                EnumFieldAss_epsilon(
+                ) [EnumFieldAss_epsilon]
+              ) [EnumFieldDecl]
+              EnumFieldDeclMore_comma(
+                EnumFieldDecl(
+                 PET
+                  EnumFieldAss_ass(
+                    EnumFieldValue(
+                     5
+                    ) [EnumFieldValue]
+                  ) [EnumFieldAss_ass]
+                ) [EnumFieldDecl]
+                EnumFieldDeclMore_epsRelopilon(
+                ) [EnumFieldDeclMore_epsRelopilon]
+              ) [EnumFieldDeclMore_comma]
+            ) [EnumFieldDeclMore_comma]
+          ) [EnumFieldDeclRec]
+        ) [EnumDecl]
+      ) [DeclsRec_enum]
+      EnumDecl(
+        EnumName(
+         Broj2
+        ) [EnumName]
+        EnumFieldDeclRec(
+          EnumFieldDecl(
+           TRI
+            EnumFieldAss_ass(
+              EnumFieldValue(
+               3
+              ) [EnumFieldValue]
+            ) [EnumFieldAss_ass]
+          ) [EnumFieldDecl]
+          EnumFieldDeclMore_comma(
+            EnumFieldDecl(
+             CETIRI
+              EnumFieldAss_epsilon(
+              ) [EnumFieldAss_epsilon]
+            ) [EnumFieldDecl]
+            EnumFieldDeclMore_epsRelopilon(
+            ) [EnumFieldDeclMore_epsRelopilon]
+          ) [EnumFieldDeclMore_comma]
+        ) [EnumFieldDeclRec]
+      ) [EnumDecl]
+    ) [DeclsRec_enum]
+    ConstDeclRec(
+      Type(
+       int
+      ) [Type]
+      ConDecl(
+       pi
+        TypeConstant_num(
+         3
+        ) [TypeConstant_num]
+      ) [ConDecl]
+      ConstDeclMore_epsilon(
+      ) [ConstDeclMore_epsilon]
+    ) [ConstDeclRec]
+  ) [DeclsRec_const]
+  MethodDeclRec_rec(
+    MethodDeclRec_rec(
+      MethodDeclRec_epsilon(
+      ) [MethodDeclRec_epsilon]
+      MethodDecl(
+        MethodReturn_void(
+        ) [MethodReturn_void]
+        MethodName(
+         test
+        ) [MethodName]
+        FormPars_epsilon(
+        ) [FormPars_epsilon]
+        VarDeclRecMethod_yes(
+          VarDeclRecMethod_epsilon(
+          ) [VarDeclRecMethod_epsilon]
+          VarDeclRec(
+            Type(
+             int
+            ) [Type]
+            VarDecl_primitive(
+             a
+            ) [VarDecl_primitive]
+            VarDeclMore_epsilon(
+            ) [VarDeclMore_epsilon]
+          ) [VarDeclRec]
+        ) [VarDeclRecMethod_yes]
+        StatementRec_yes(
+          StatementRec_epsilon(
+          ) [StatementRec_epsilon]
+          Statement_print(
+            Expr_nonternary(
+              NonTernaryExpr(
+                AddopRec_term(
+                  Term(
+                    MulopRec_factor(
+                      Factor(
+                        UnaryMinus_epsilon(
+                        ) [UnaryMinus_epsilon]
+                        Factor_num(
+                         1
+                        ) [Factor_num]
+                      ) [Factor]
+                    ) [MulopRec_factor]
+                  ) [Term]
+                ) [AddopRec_term]
+              ) [NonTernaryExpr]
+            ) [Expr_nonternary]
+            PrintSecondParam_epsilon(
+            ) [PrintSecondParam_epsilon]
+          ) [Statement_print]
+        ) [StatementRec_yes]
+      ) [MethodDecl]
+    ) [MethodDeclRec_rec]
+    MethodDecl(
+      MethodReturn_void(
+      ) [MethodReturn_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormPars_epsilon(
+      ) [FormPars_epsilon]
+      VarDeclRecMethod_yes(
+        VarDeclRecMethod_epsilon(
+        ) [VarDeclRecMethod_epsilon]
+        VarDeclRec(
+          Type(
+           Broj
+          ) [Type]
+          VarDecl_primitive(
+           nula
+          ) [VarDecl_primitive]
+          VarDeclMore_comma(
+            VarDecl_primitive(
+             jedan
+            ) [VarDecl_primitive]
+            VarDeclMore_epsilon(
+            ) [VarDeclMore_epsilon]
+          ) [VarDeclMore_comma]
+        ) [VarDeclRec]
+      ) [VarDeclRecMethod_yes]
+      StatementRec_yes(
+        StatementRec_yes(
+          StatementRec_epsilon(
+          ) [StatementRec_epsilon]
+          Statement_designator(
+            DesignatorStatement_call(
+              Designator_ident(
+               test
+              ) [Designator_ident]
+              ActPars_newactparlist(
+                NewActParList_epsilon(
+                ) [NewActParList_epsilon]
+              ) [ActPars_newactparlist]
+            ) [DesignatorStatement_call]
+          ) [Statement_designator]
+        ) [StatementRec_yes]
+        Statement_print(
+          Expr_nonternary(
+            NonTernaryExpr(
+              AddopRec_term(
+                Term(
+                  MulopRec_factor(
+                    Factor(
+                      UnaryMinus_epsilon(
+                      ) [UnaryMinus_epsilon]
+                      Factor_char(
+                       d
+                      ) [Factor_char]
+                    ) [Factor]
+                  ) [MulopRec_factor]
+                ) [Term]
+              ) [AddopRec_term]
+            ) [NonTernaryExpr]
+          ) [Expr_nonternary]
+          PrintSecondParam_epsilon(
+          ) [PrintSecondParam_epsilon]
+        ) [Statement_print]
+      ) [StatementRec_yes]
+    ) [MethodDecl]
+  ) [MethodDeclRec_rec]
+) [Program]
+INFO  05:09:55,221 - ===================================
+INFO  05:09:55,225 - Poziv globalne funkcije test [Kind: 3,  Name: test,  Type: 0,  Adr: 0,  Level: 0,  fpPos: 0] na liniji 11
+INFO  05:09:55,225 - ===================================
+INFO  05:09:55,226 - Sve faze uspesno izvrsene!

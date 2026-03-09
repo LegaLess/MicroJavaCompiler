@@ -1,0 +1,210 @@
+INFO  04:27:56,852 - Compiling source file: /home/kolegaless/BitniPodaci/Faks/Cetvrta godina/7. sem/PP1/Projekat/projekat_workspace/MJCompiler/test/program.mj
+INFO  04:27:56,871 - #2 program
+INFO  04:27:56,871 - #45 test301
+INFO  04:27:56,871 - #3 {
+INFO  04:27:56,872 - #14 void
+INFO  04:27:56,872 - #45 main
+INFO  04:27:56,872 - #12 (
+INFO  04:27:56,872 - #13 )
+INFO  04:27:56,872 - #45 int
+INFO  04:27:56,873 - #45 i
+INFO  04:27:56,873 - #8 ,
+INFO  04:27:56,873 - #45 j
+INFO  04:27:56,873 - #6 ;
+INFO  04:27:56,873 - #3 {
+INFO  04:27:56,874 - #45 i
+INFO  04:27:56,874 - #7 =
+INFO  04:27:56,874 - #46 1
+INFO  04:27:56,874 - #6 ;
+INFO  04:27:56,875 - #23 switch
+INFO  04:27:56,876 - #12 (
+INFO  04:27:56,876 - #45 i
+INFO  04:27:56,876 - #13 )
+INFO  04:27:56,876 - #3 {
+INFO  04:27:56,876 - #24 case
+INFO  04:27:56,876 - #46 1
+INFO  04:27:56,876 - #25 :
+INFO  04:27:56,877 - #22 print
+INFO  04:27:56,877 - #12 (
+INFO  04:27:56,877 - #48 x
+INFO  04:27:56,877 - #13 )
+INFO  04:27:56,877 - #6 ;
+INFO  04:27:56,877 - #24 case
+INFO  04:27:56,878 - #46 2
+INFO  04:27:56,878 - #25 :
+INFO  04:27:56,878 - #22 print
+INFO  04:27:56,878 - #12 (
+INFO  04:27:56,878 - #48 y
+INFO  04:27:56,878 - #13 )
+INFO  04:27:56,878 - #6 ;
+INFO  04:27:56,878 - #4 }
+INFO  04:27:56,878 - #4 }
+INFO  04:27:56,878 - #4 }
+INFO  04:27:56,879 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  DeclsRec_epsilon(
+  ) [DeclsRec_epsilon]
+  MethodDeclRec_rec(
+    MethodDeclRec_epsilon(
+    ) [MethodDeclRec_epsilon]
+    MethodDecl(
+      MethodReturn_void(
+      ) [MethodReturn_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormPars_epsilon(
+      ) [FormPars_epsilon]
+      VarDeclRecMethod_yes(
+        VarDeclRecMethod_epsilon(
+        ) [VarDeclRecMethod_epsilon]
+        VarDeclRec(
+          Type(
+           int
+          ) [Type]
+          VarDecl_primitive(
+           i
+          ) [VarDecl_primitive]
+          VarDeclMore_comma(
+            VarDecl_primitive(
+             j
+            ) [VarDecl_primitive]
+            VarDeclMore_epsilon(
+            ) [VarDeclMore_epsilon]
+          ) [VarDeclMore_comma]
+        ) [VarDeclRec]
+      ) [VarDeclRecMethod_yes]
+      StatementRec_yes(
+        StatementRec_yes(
+          StatementRec_epsilon(
+          ) [StatementRec_epsilon]
+          Statement_designator(
+            DesignatorStatement_ass(
+              Designator_ident(
+               i
+              ) [Designator_ident]
+              Assignop(
+              ) [Assignop]
+              Expr_nonternary(
+                NonTernaryExpr(
+                  AddopRec_term(
+                    Term(
+                      MulopRec_factor(
+                        Factor(
+                          UnaryMinus_epsilon(
+                          ) [UnaryMinus_epsilon]
+                          Factor_num(
+                           1
+                          ) [Factor_num]
+                        ) [Factor]
+                      ) [MulopRec_factor]
+                    ) [Term]
+                  ) [AddopRec_term]
+                ) [NonTernaryExpr]
+              ) [Expr_nonternary]
+            ) [DesignatorStatement_ass]
+          ) [Statement_designator]
+        ) [StatementRec_yes]
+        Statement_switch(
+          SwitchEnter(
+          ) [SwitchEnter]
+          Expr_nonternary(
+            NonTernaryExpr(
+              AddopRec_term(
+                Term(
+                  MulopRec_factor(
+                    Factor(
+                      UnaryMinus_epsilon(
+                      ) [UnaryMinus_epsilon]
+                      Factor_des(
+                        Designator_ident(
+                         i
+                        ) [Designator_ident]
+                      ) [Factor_des]
+                    ) [Factor]
+                  ) [MulopRec_factor]
+                ) [Term]
+              ) [AddopRec_term]
+            ) [NonTernaryExpr]
+          ) [Expr_nonternary]
+          CaseDeclRec_yes(
+            CaseDeclRec_yes(
+              CaseDeclRec_epsilon(
+              ) [CaseDeclRec_epsilon]
+              CaseDecl(
+                CaseNum(
+                 1
+                ) [CaseNum]
+                CaseStatements(
+                  StatementRec_yes(
+                    StatementRec_epsilon(
+                    ) [StatementRec_epsilon]
+                    Statement_print(
+                      Expr_nonternary(
+                        NonTernaryExpr(
+                          AddopRec_term(
+                            Term(
+                              MulopRec_factor(
+                                Factor(
+                                  UnaryMinus_epsilon(
+                                  ) [UnaryMinus_epsilon]
+                                  Factor_char(
+                                   x
+                                  ) [Factor_char]
+                                ) [Factor]
+                              ) [MulopRec_factor]
+                            ) [Term]
+                          ) [AddopRec_term]
+                        ) [NonTernaryExpr]
+                      ) [Expr_nonternary]
+                      PrintSecondParam_epsilon(
+                      ) [PrintSecondParam_epsilon]
+                    ) [Statement_print]
+                  ) [StatementRec_yes]
+                ) [CaseStatements]
+              ) [CaseDecl]
+            ) [CaseDeclRec_yes]
+            CaseDecl(
+              CaseNum(
+               2
+              ) [CaseNum]
+              CaseStatements(
+                StatementRec_yes(
+                  StatementRec_epsilon(
+                  ) [StatementRec_epsilon]
+                  Statement_print(
+                    Expr_nonternary(
+                      NonTernaryExpr(
+                        AddopRec_term(
+                          Term(
+                            MulopRec_factor(
+                              Factor(
+                                UnaryMinus_epsilon(
+                                ) [UnaryMinus_epsilon]
+                                Factor_char(
+                                 y
+                                ) [Factor_char]
+                              ) [Factor]
+                            ) [MulopRec_factor]
+                          ) [Term]
+                        ) [AddopRec_term]
+                      ) [NonTernaryExpr]
+                    ) [Expr_nonternary]
+                    PrintSecondParam_epsilon(
+                    ) [PrintSecondParam_epsilon]
+                  ) [Statement_print]
+                ) [StatementRec_yes]
+              ) [CaseStatements]
+            ) [CaseDecl]
+          ) [CaseDeclRec_yes]
+        ) [Statement_switch]
+      ) [StatementRec_yes]
+    ) [MethodDecl]
+  ) [MethodDeclRec_rec]
+) [Program]
+INFO  04:27:56,880 - ===================================
+INFO  04:27:56,885 - Pristup lokalnoj promenljivi i [Kind: 1,  Name: i,  Type: 1,  Adr: 0,  Level: 1,  fpPos: 0] na liniji 11
+INFO  04:27:56,885 - ===================================
+INFO  04:27:56,886 - Sve faze uspesno izvrsene!

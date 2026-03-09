@@ -1,6 +1,6 @@
 // generated with ast extension for cup
 // version 0.8
-// 6/2/2026 21:56:49
+// 9/2/2026 5:56:37
 
 
 package rs.ac.bg.etf.pp1.ast;
@@ -8,8 +8,8 @@ package rs.ac.bg.etf.pp1.ast;
 public abstract class VisitorAdaptor implements Visitor { 
 
     public void visit(AddopRec AddopRec) { }
-    public void visit(EnumFieldAss EnumFieldAss) { }
     public void visit(Mulop Mulop) { }
+    public void visit(EnumFieldAss EnumFieldAss) { }
     public void visit(Relop Relop) { }
     public void visit(MulopRec MulopRec) { }
     public void visit(NewActParList NewActParList) { }
@@ -18,6 +18,7 @@ public abstract class VisitorAdaptor implements Visitor {
     public void visit(Addop Addop) { }
     public void visit(MethodReturn MethodReturn) { }
     public void visit(ForCondition ForCondition) { }
+    public void visit(ForDesignatorStatementRepeat ForDesignatorStatementRepeat) { }
     public void visit(VarDeclRecMethod VarDeclRecMethod) { }
     public void visit(CaseDeclRec CaseDeclRec) { }
     public void visit(CondTermRec CondTermRec) { }
@@ -30,7 +31,6 @@ public abstract class VisitorAdaptor implements Visitor {
     public void visit(ElseStatement ElseStatement) { }
     public void visit(Expr Expr) { }
     public void visit(PrintSecondParam PrintSecondParam) { }
-    public void visit(ForDesignatorStatement ForDesignatorStatement) { }
     public void visit(ConstDeclMore ConstDeclMore) { }
     public void visit(ActPars ActPars) { }
     public void visit(DesignatorStatement DesignatorStatement) { }
@@ -41,16 +41,26 @@ public abstract class VisitorAdaptor implements Visitor {
     public void visit(DeclsRec DeclsRec) { }
     public void visit(VarDecl VarDecl) { }
     public void visit(VarDeclMore VarDeclMore) { }
+    public void visit(ForDesignatorStatementOnce ForDesignatorStatementOnce) { }
     public void visit(CondFact CondFact) { }
     public void visit(FormParmDeclMore FormParmDeclMore) { }
     public void visit(FormPars FormPars) { }
     public void visit(StatementRec_epsilon StatementRec_epsilon) { visit(); }
     public void visit(StatementRec_yes StatementRec_yes) { visit(); }
+    public void visit(ForStatementsRepeatBegin ForStatementsRepeatBegin) { visit(); }
+    public void visit(ForRepeatBegin ForRepeatBegin) { visit(); }
+    public void visit(ForConditionBegin ForConditionBegin) { visit(); }
     public void visit(ForCondition_epsilon ForCondition_epsilon) { visit(); }
     public void visit(ForCondition_yes ForCondition_yes) { visit(); }
-    public void visit(ForDesignatorStatement_epsilon ForDesignatorStatement_epsilon) { visit(); }
-    public void visit(ForDesignatorStatement_yes ForDesignatorStatement_yes) { visit(); }
+    public void visit(ForDesignatorStatementRepeat_epsilon ForDesignatorStatementRepeat_epsilon) { visit(); }
+    public void visit(ForDesignatorStatementRepeat_yes ForDesignatorStatementRepeat_yes) { visit(); }
+    public void visit(ForDesignatorStatementOnce_epsilon ForDesignatorStatementOnce_epsilon) { visit(); }
+    public void visit(ForDesignatorStatementOnce_yes ForDesignatorStatementOnce_yes) { visit(); }
+    public void visit(ForEnter ForEnter) { visit(); }
+    public void visit(CaseNum CaseNum) { visit(); }
+    public void visit(CaseStatements CaseStatements) { visit(); }
     public void visit(CaseDecl CaseDecl) { visit(); }
+    public void visit(SwitchEnter SwitchEnter) { visit(); }
     public void visit(CaseDeclRec_epsilon CaseDeclRec_epsilon) { visit(); }
     public void visit(CaseDeclRec_yes CaseDeclRec_yes) { visit(); }
     public void visit(PrintSecondParam_epsilon PrintSecondParam_epsilon) { visit(); }
@@ -62,6 +72,7 @@ public abstract class VisitorAdaptor implements Visitor {
     public void visit(Designator_ident Designator_ident) { visit(); }
     public void visit(ExprRet_epsilon ExprRet_epsilon) { visit(); }
     public void visit(ExprRet_yes ExprRet_yes) { visit(); }
+    public void visit(BeginElse BeginElse) { visit(); }
     public void visit(ElseStatement_epsilon ElseStatement_epsilon) { visit(); }
     public void visit(ElseStatement_yes ElseStatement_yes) { visit(); }
     public void visit(CondTermRec_condterm CondTermRec_condterm) { visit(); }
@@ -110,6 +121,7 @@ public abstract class VisitorAdaptor implements Visitor {
     public void visit(Factor Factor) { visit(); }
     public void visit(Term Term) { visit(); }
     public void visit(NonTernaryExpr NonTernaryExpr) { visit(); }
+    public void visit(TernaryElseBegin TernaryElseBegin) { visit(); }
     public void visit(Expr_ternary Expr_ternary) { visit(); }
     public void visit(Expr_nonternary Expr_nonternary) { visit(); }
     public void visit(Statement_rec Statement_rec) { visit(); }
@@ -136,7 +148,7 @@ public abstract class VisitorAdaptor implements Visitor {
     public void visit(MethodDecl MethodDecl) { visit(); }
     public void visit(MethodDeclRec_epsilon MethodDeclRec_epsilon) { visit(); }
     public void visit(MethodDeclRec_rec MethodDeclRec_rec) { visit(); }
-    public void visit(EnumFieldDeclMore_epsRelopilon EnumFieldDeclMore_epsRelopilon) { visit(); }
+    public void visit(EnumFieldDeclMore_epsilon EnumFieldDeclMore_epsilon) { visit(); }
     public void visit(EnumFieldDeclMore_comma EnumFieldDeclMore_comma) { visit(); }
     public void visit(EnumFieldValue EnumFieldValue) { visit(); }
     public void visit(EnumFieldAss_epsilon EnumFieldAss_epsilon) { visit(); }

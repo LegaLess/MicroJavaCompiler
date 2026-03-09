@@ -8,6 +8,8 @@
 				<exclude name="util/Log4JUtils.java"/>
 				<exclude name="RuleVisitor.java"/>
 				<exclude name="SemanticAnalyzer.java"/>
+				<exclude name="CodeGenerator.java"/>
+				<exclude name="CaseNumCounter.java"/>
 			</fileset>
 		</delete>
 	</target>
@@ -61,7 +63,7 @@
 	</target>
 	
 	<target name="debugObj" depends="disasm" >
-		<java classname="rs.etf.pp1.mj.runtime.Run">
+		<java classname="rs.etf.pp1.mj.runtime.Run" input="test/inputs.txt">
 			<arg value="test/program.obj"/>
 			<arg value="-debug"/>
 			<classpath>
@@ -71,7 +73,7 @@
 	</target>
 
 	<target name="runObj" depends="debugObj" >
-		<java classname="rs.etf.pp1.mj.runtime.Run">
+		<java classname="rs.etf.pp1.mj.runtime.Run" input="test/inputs.txt">
 			<arg value="test/program.obj"/>
 			<classpath>
 				<pathelement location="lib/mj-runtime-1.1.jar"/>

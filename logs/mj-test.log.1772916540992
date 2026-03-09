@@ -1,0 +1,178 @@
+INFO  21:48:00,919 - Compiling source file: /home/kolegaless/BitniPodaci/Faks/Cetvrta godina/7. sem/PP1/Projekat/projekat_workspace/MJCompiler/test/program.mj
+INFO  21:48:00,937 - #2 program
+INFO  21:48:00,937 - #45 Test123
+INFO  21:48:00,937 - #5 const
+INFO  21:48:00,937 - #45 int
+INFO  21:48:00,937 - #45 pi
+INFO  21:48:00,938 - #7 =
+INFO  21:48:00,938 - #46 3
+INFO  21:48:00,938 - #6 ;
+INFO  21:48:00,938 - #45 int
+INFO  21:48:00,939 - #45 a
+INFO  21:48:00,939 - #8 ,
+INFO  21:48:00,939 - #45 b
+INFO  21:48:00,939 - #6 ;
+INFO  21:48:00,939 - #3 {
+INFO  21:48:00,939 - #14 void
+INFO  21:48:00,940 - #45 main
+INFO  21:48:00,940 - #12 (
+INFO  21:48:00,940 - #13 )
+INFO  21:48:00,940 - #45 int
+INFO  21:48:00,940 - #45 a
+INFO  21:48:00,940 - #8 ,
+INFO  21:48:00,940 - #45 b
+INFO  21:48:00,940 - #6 ;
+INFO  21:48:00,941 - #45 char
+INFO  21:48:00,941 - #45 c
+INFO  21:48:00,941 - #9 [
+INFO  21:48:00,941 - #10 ]
+INFO  21:48:00,941 - #6 ;
+INFO  21:48:00,941 - #3 {
+INFO  21:48:00,941 - #22 print
+INFO  21:48:00,941 - #12 (
+INFO  21:48:00,941 - #46 1
+INFO  21:48:00,941 - #40 +
+INFO  21:48:00,942 - #46 2
+INFO  21:48:00,942 - #37 *
+INFO  21:48:00,943 - #46 3
+INFO  21:48:00,943 - #13 )
+INFO  21:48:00,944 - #6 ;
+INFO  21:48:00,944 - #4 }
+INFO  21:48:00,944 - #4 }
+INFO  21:48:00,945 - Program(
+  ProgName(
+   Test123
+  ) [ProgName]
+  DeclsRec_var(
+    DeclsRec_const(
+      DeclsRec_epsilon(
+      ) [DeclsRec_epsilon]
+      ConstDeclRec(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         pi
+          TypeConstant_num(
+           3
+          ) [TypeConstant_num]
+        ) [ConDecl]
+        ConstDeclMore_epsilon(
+        ) [ConstDeclMore_epsilon]
+      ) [ConstDeclRec]
+    ) [DeclsRec_const]
+    VarDeclRec(
+      Type(
+       int
+      ) [Type]
+      VarDecl_primitive(
+       a
+      ) [VarDecl_primitive]
+      VarDeclMore_comma(
+        VarDecl_primitive(
+         b
+        ) [VarDecl_primitive]
+        VarDeclMore_epsilon(
+        ) [VarDeclMore_epsilon]
+      ) [VarDeclMore_comma]
+    ) [VarDeclRec]
+  ) [DeclsRec_var]
+  MethodDeclRec_rec(
+    MethodDeclRec_epsilon(
+    ) [MethodDeclRec_epsilon]
+    MethodDecl(
+      MethodReturn_void(
+      ) [MethodReturn_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormPars_epsilon(
+      ) [FormPars_epsilon]
+      VarDeclRecMethod_yes(
+        VarDeclRecMethod_yes(
+          VarDeclRecMethod_epsilon(
+          ) [VarDeclRecMethod_epsilon]
+          VarDeclRec(
+            Type(
+             int
+            ) [Type]
+            VarDecl_primitive(
+             a
+            ) [VarDecl_primitive]
+            VarDeclMore_comma(
+              VarDecl_primitive(
+               b
+              ) [VarDecl_primitive]
+              VarDeclMore_epsilon(
+              ) [VarDeclMore_epsilon]
+            ) [VarDeclMore_comma]
+          ) [VarDeclRec]
+        ) [VarDeclRecMethod_yes]
+        VarDeclRec(
+          Type(
+           char
+          ) [Type]
+          VarDecl_array(
+           c
+          ) [VarDecl_array]
+          VarDeclMore_epsilon(
+          ) [VarDeclMore_epsilon]
+        ) [VarDeclRec]
+      ) [VarDeclRecMethod_yes]
+      StatementRec_yes(
+        StatementRec_epsilon(
+        ) [StatementRec_epsilon]
+        Statement_print(
+          Expr_nonternary(
+            NonTernaryExpr(
+              AddopRec_rec(
+                AddopRec_term(
+                  Term(
+                    MulopRec_factor(
+                      Factor(
+                        UnaryMinus_epsilon(
+                        ) [UnaryMinus_epsilon]
+                        Factor_num(
+                         1
+                        ) [Factor_num]
+                      ) [Factor]
+                    ) [MulopRec_factor]
+                  ) [Term]
+                ) [AddopRec_term]
+                Addop_plus(
+                ) [Addop_plus]
+                Term(
+                  MulopRec_rec(
+                    MulopRec_factor(
+                      Factor(
+                        UnaryMinus_epsilon(
+                        ) [UnaryMinus_epsilon]
+                        Factor_num(
+                         2
+                        ) [Factor_num]
+                      ) [Factor]
+                    ) [MulopRec_factor]
+                    Mulop_mul(
+                    ) [Mulop_mul]
+                    Factor(
+                      UnaryMinus_epsilon(
+                      ) [UnaryMinus_epsilon]
+                      Factor_num(
+                       3
+                      ) [Factor_num]
+                    ) [Factor]
+                  ) [MulopRec_rec]
+                ) [Term]
+              ) [AddopRec_rec]
+            ) [NonTernaryExpr]
+          ) [Expr_nonternary]
+          PrintSecondParam_epsilon(
+          ) [PrintSecondParam_epsilon]
+        ) [Statement_print]
+      ) [StatementRec_yes]
+    ) [MethodDecl]
+  ) [MethodDeclRec_rec]
+) [Program]
+INFO  21:48:00,945 - ===================================
+INFO  21:48:00,950 - ===================================
+INFO  21:48:00,951 - Sve faze uspesno izvrsene!

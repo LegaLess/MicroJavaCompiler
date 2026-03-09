@@ -1,0 +1,38 @@
+INFO  22:23:27,742 - Compiling source file: /home/kolegaless/BitniPodaci/Faks/Cetvrta godina/7. sem/PP1/Projekat/projekat_workspace/MJCompiler/test/program.mj
+INFO  22:23:27,758 - #2 program
+INFO  22:23:27,758 - #45 test301
+INFO  22:23:27,758 - #3 {
+INFO  22:23:27,759 - #14 void
+INFO  22:23:27,759 - #45 main
+INFO  22:23:27,759 - #12 (
+INFO  22:23:27,760 - #13 )
+INFO  22:23:27,760 - #3 {
+INFO  22:23:27,760 - #4 }
+INFO  22:23:27,760 - #4 }
+INFO  22:23:27,761 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  DeclsRec_epsilon(
+  ) [DeclsRec_epsilon]
+  MethodDeclRec_rec(
+    MethodDeclRec_epsilon(
+    ) [MethodDeclRec_epsilon]
+    MethodDecl(
+      MethodReturn_void(
+      ) [MethodReturn_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormPars_epsilon(
+      ) [FormPars_epsilon]
+      VarDeclRecMethod_epsilon(
+      ) [VarDeclRecMethod_epsilon]
+      StatementRec_epsilon(
+      ) [StatementRec_epsilon]
+    ) [MethodDecl]
+  ) [MethodDeclRec_rec]
+) [Program]
+INFO  22:23:27,761 - ===================================
+INFO  22:23:27,766 - ===================================
+INFO  22:23:27,768 - Sve faze uspesno izvrsene!

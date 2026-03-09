@@ -1,6 +1,6 @@
 // generated with ast extension for cup
 // version 0.8
-// 6/2/2026 21:56:49
+// 9/2/2026 5:56:37
 
 
 package rs.ac.bg.etf.pp1.ast;
@@ -9,29 +9,30 @@ public class CaseDecl implements SyntaxNode {
 
     private SyntaxNode parent;
     private int line;
-    private Integer N1;
-    private StatementRec StatementRec;
+    private CaseNum CaseNum;
+    private CaseStatements CaseStatements;
 
-    public CaseDecl (Integer N1, StatementRec StatementRec) {
-        this.N1=N1;
-        this.StatementRec=StatementRec;
-        if(StatementRec!=null) StatementRec.setParent(this);
+    public CaseDecl (CaseNum CaseNum, CaseStatements CaseStatements) {
+        this.CaseNum=CaseNum;
+        if(CaseNum!=null) CaseNum.setParent(this);
+        this.CaseStatements=CaseStatements;
+        if(CaseStatements!=null) CaseStatements.setParent(this);
     }
 
-    public Integer getN1() {
-        return N1;
+    public CaseNum getCaseNum() {
+        return CaseNum;
     }
 
-    public void setN1(Integer N1) {
-        this.N1=N1;
+    public void setCaseNum(CaseNum CaseNum) {
+        this.CaseNum=CaseNum;
     }
 
-    public StatementRec getStatementRec() {
-        return StatementRec;
+    public CaseStatements getCaseStatements() {
+        return CaseStatements;
     }
 
-    public void setStatementRec(StatementRec StatementRec) {
-        this.StatementRec=StatementRec;
+    public void setCaseStatements(CaseStatements CaseStatements) {
+        this.CaseStatements=CaseStatements;
     }
 
     public SyntaxNode getParent() {
@@ -55,16 +56,19 @@ public class CaseDecl implements SyntaxNode {
     }
 
     public void childrenAccept(Visitor visitor) {
-        if(StatementRec!=null) StatementRec.accept(visitor);
+        if(CaseNum!=null) CaseNum.accept(visitor);
+        if(CaseStatements!=null) CaseStatements.accept(visitor);
     }
 
     public void traverseTopDown(Visitor visitor) {
         accept(visitor);
-        if(StatementRec!=null) StatementRec.traverseTopDown(visitor);
+        if(CaseNum!=null) CaseNum.traverseTopDown(visitor);
+        if(CaseStatements!=null) CaseStatements.traverseTopDown(visitor);
     }
 
     public void traverseBottomUp(Visitor visitor) {
-        if(StatementRec!=null) StatementRec.traverseBottomUp(visitor);
+        if(CaseNum!=null) CaseNum.traverseBottomUp(visitor);
+        if(CaseStatements!=null) CaseStatements.traverseBottomUp(visitor);
         accept(visitor);
     }
 
@@ -73,11 +77,14 @@ public class CaseDecl implements SyntaxNode {
         buffer.append(tab);
         buffer.append("CaseDecl(\n");
 
-        buffer.append(" "+tab+N1);
+        if(CaseNum!=null)
+            buffer.append(CaseNum.toString("  "+tab));
+        else
+            buffer.append(tab+"  null");
         buffer.append("\n");
 
-        if(StatementRec!=null)
-            buffer.append(StatementRec.toString("  "+tab));
+        if(CaseStatements!=null)
+            buffer.append(CaseStatements.toString("  "+tab));
         else
             buffer.append(tab+"  null");
         buffer.append("\n");

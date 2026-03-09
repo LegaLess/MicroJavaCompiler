@@ -1,0 +1,195 @@
+INFO  23:30:51,278 - Compiling source file: /home/kolegaless/BitniPodaci/Faks/Cetvrta godina/7. sem/PP1/Projekat/projekat_workspace/MJCompiler/test/program.mj
+INFO  23:30:51,297 - #2 program
+INFO  23:30:51,297 - #45 Test123
+INFO  23:30:51,297 - #11 enum
+INFO  23:30:51,297 - #45 Broj
+INFO  23:30:51,297 - #3 {
+INFO  23:30:51,298 - #45 NULA
+INFO  23:30:51,298 - #8 ,
+INFO  23:30:51,298 - #45 JEDAN
+INFO  23:30:51,298 - #8 ,
+INFO  23:30:51,298 - #45 PET
+INFO  23:30:51,298 - #7 =
+INFO  23:30:51,298 - #46 5
+INFO  23:30:51,298 - #4 }
+INFO  23:30:51,299 - #5 const
+INFO  23:30:51,299 - #45 int
+INFO  23:30:51,299 - #45 pi
+INFO  23:30:51,299 - #7 =
+INFO  23:30:51,299 - #46 3
+INFO  23:30:51,299 - #6 ;
+INFO  23:30:51,300 - #3 {
+INFO  23:30:51,300 - #14 void
+INFO  23:30:51,300 - #45 main
+INFO  23:30:51,300 - #12 (
+INFO  23:30:51,301 - #13 )
+INFO  23:30:51,301 - #45 Broj
+INFO  23:30:51,301 - #45 nula
+INFO  23:30:51,301 - #8 ,
+INFO  23:30:51,301 - #45 jedan
+INFO  23:30:51,301 - #6 ;
+INFO  23:30:51,302 - #3 {
+INFO  23:30:51,302 - #45 nula
+INFO  23:30:51,302 - #7 =
+INFO  23:30:51,302 - #45 Broj
+INFO  23:30:51,303 - #44 .
+INFO  23:30:51,303 - #45 JEDAN
+INFO  23:30:51,303 - #6 ;
+INFO  23:30:51,304 - #22 print
+INFO  23:30:51,304 - #12 (
+INFO  23:30:51,304 - #45 jedan
+INFO  23:30:51,304 - #13 )
+INFO  23:30:51,305 - #6 ;
+INFO  23:30:51,305 - #4 }
+INFO  23:30:51,305 - #4 }
+INFO  23:30:51,306 - Program(
+  ProgName(
+   Test123
+  ) [ProgName]
+  DeclsRec_const(
+    DeclsRec_enum(
+      DeclsRec_epsilon(
+      ) [DeclsRec_epsilon]
+      EnumDecl(
+        EnumName(
+         Broj
+        ) [EnumName]
+        EnumFieldDeclRec(
+          EnumFieldDecl(
+           NULA
+            EnumFieldAss_epsilon(
+            ) [EnumFieldAss_epsilon]
+          ) [EnumFieldDecl]
+          EnumFieldDeclMore_comma(
+            EnumFieldDecl(
+             JEDAN
+              EnumFieldAss_epsilon(
+              ) [EnumFieldAss_epsilon]
+            ) [EnumFieldDecl]
+            EnumFieldDeclMore_comma(
+              EnumFieldDecl(
+               PET
+                EnumFieldAss_ass(
+                  EnumFieldValue(
+                   5
+                  ) [EnumFieldValue]
+                ) [EnumFieldAss_ass]
+              ) [EnumFieldDecl]
+              EnumFieldDeclMore_epsRelopilon(
+              ) [EnumFieldDeclMore_epsRelopilon]
+            ) [EnumFieldDeclMore_comma]
+          ) [EnumFieldDeclMore_comma]
+        ) [EnumFieldDeclRec]
+      ) [EnumDecl]
+    ) [DeclsRec_enum]
+    ConstDeclRec(
+      Type(
+       int
+      ) [Type]
+      ConDecl(
+       pi
+        TypeConstant_num(
+         3
+        ) [TypeConstant_num]
+      ) [ConDecl]
+      ConstDeclMore_epsilon(
+      ) [ConstDeclMore_epsilon]
+    ) [ConstDeclRec]
+  ) [DeclsRec_const]
+  MethodDeclRec_rec(
+    MethodDeclRec_epsilon(
+    ) [MethodDeclRec_epsilon]
+    MethodDecl(
+      MethodReturn_void(
+      ) [MethodReturn_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormPars_epsilon(
+      ) [FormPars_epsilon]
+      VarDeclRecMethod_yes(
+        VarDeclRecMethod_epsilon(
+        ) [VarDeclRecMethod_epsilon]
+        VarDeclRec(
+          Type(
+           Broj
+          ) [Type]
+          VarDecl_primitive(
+           nula
+          ) [VarDecl_primitive]
+          VarDeclMore_comma(
+            VarDecl_primitive(
+             jedan
+            ) [VarDecl_primitive]
+            VarDeclMore_epsilon(
+            ) [VarDeclMore_epsilon]
+          ) [VarDeclMore_comma]
+        ) [VarDeclRec]
+      ) [VarDeclRecMethod_yes]
+      StatementRec_yes(
+        StatementRec_yes(
+          StatementRec_epsilon(
+          ) [StatementRec_epsilon]
+          Statement_designator(
+            DesignatorStatement_ass(
+              Designator_ident(
+               nula
+              ) [Designator_ident]
+              Assignop(
+              ) [Assignop]
+              Expr_nonternary(
+                NonTernaryExpr(
+                  AddopRec_term(
+                    Term(
+                      MulopRec_factor(
+                        Factor(
+                          UnaryMinus_epsilon(
+                          ) [UnaryMinus_epsilon]
+                          Factor_des(
+                            Designator_enum(
+                              DesignatorName(
+                               Broj
+                              ) [DesignatorName]
+                             JEDAN
+                            ) [Designator_enum]
+                          ) [Factor_des]
+                        ) [Factor]
+                      ) [MulopRec_factor]
+                    ) [Term]
+                  ) [AddopRec_term]
+                ) [NonTernaryExpr]
+              ) [Expr_nonternary]
+            ) [DesignatorStatement_ass]
+          ) [Statement_designator]
+        ) [StatementRec_yes]
+        Statement_print(
+          Expr_nonternary(
+            NonTernaryExpr(
+              AddopRec_term(
+                Term(
+                  MulopRec_factor(
+                    Factor(
+                      UnaryMinus_epsilon(
+                      ) [UnaryMinus_epsilon]
+                      Factor_des(
+                        Designator_ident(
+                         jedan
+                        ) [Designator_ident]
+                      ) [Factor_des]
+                    ) [Factor]
+                  ) [MulopRec_factor]
+                ) [Term]
+              ) [AddopRec_term]
+            ) [NonTernaryExpr]
+          ) [Expr_nonternary]
+          PrintSecondParam_epsilon(
+          ) [PrintSecondParam_epsilon]
+        ) [Statement_print]
+      ) [StatementRec_yes]
+    ) [MethodDecl]
+  ) [MethodDeclRec_rec]
+) [Program]
+INFO  23:30:51,306 - ===================================
+INFO  23:30:51,311 - Pristup simbolickoj konstanti jedan field [Kind: 1,  Name: jedan field,  Type: 1,  Adr: -1,  Level: -1,  fpPos: 0] na liniji 9
+INFO  23:30:51,311 - ===================================
+INFO  23:30:51,313 - Sve faze uspesno izvrsene!

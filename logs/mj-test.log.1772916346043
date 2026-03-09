@@ -1,0 +1,148 @@
+INFO  21:45:26,896 - Compiling source file: /home/kolegaless/BitniPodaci/Faks/Cetvrta godina/7. sem/PP1/Projekat/projekat_workspace/MJCompiler/test/program.mj
+INFO  21:45:26,915 - #2 program
+INFO  21:45:26,915 - #45 Test123
+INFO  21:45:26,915 - #5 const
+INFO  21:45:26,916 - #45 int
+INFO  21:45:26,916 - #45 pi
+INFO  21:45:26,916 - #7 =
+INFO  21:45:26,916 - #46 3
+INFO  21:45:26,916 - #6 ;
+INFO  21:45:26,917 - #45 int
+INFO  21:45:26,917 - #45 a
+INFO  21:45:26,917 - #8 ,
+INFO  21:45:26,917 - #45 b
+INFO  21:45:26,917 - #6 ;
+INFO  21:45:26,917 - #3 {
+INFO  21:45:26,918 - #14 void
+INFO  21:45:26,918 - #45 main
+INFO  21:45:26,918 - #12 (
+INFO  21:45:26,918 - #13 )
+INFO  21:45:26,918 - #45 int
+INFO  21:45:26,918 - #45 a
+INFO  21:45:26,918 - #8 ,
+INFO  21:45:26,919 - #45 b
+INFO  21:45:26,919 - #6 ;
+INFO  21:45:26,919 - #45 char
+INFO  21:45:26,919 - #45 c
+INFO  21:45:26,919 - #9 [
+INFO  21:45:26,919 - #10 ]
+INFO  21:45:26,919 - #6 ;
+INFO  21:45:26,919 - #3 {
+INFO  21:45:26,919 - #22 print
+INFO  21:45:26,919 - #12 (
+INFO  21:45:26,919 - #48 c
+INFO  21:45:26,919 - #13 )
+INFO  21:45:26,920 - #6 ;
+INFO  21:45:26,921 - #4 }
+INFO  21:45:26,921 - #4 }
+INFO  21:45:26,922 - Program(
+  ProgName(
+   Test123
+  ) [ProgName]
+  DeclsRec_var(
+    DeclsRec_const(
+      DeclsRec_epsilon(
+      ) [DeclsRec_epsilon]
+      ConstDeclRec(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         pi
+          TypeConstant_num(
+           3
+          ) [TypeConstant_num]
+        ) [ConDecl]
+        ConstDeclMore_epsilon(
+        ) [ConstDeclMore_epsilon]
+      ) [ConstDeclRec]
+    ) [DeclsRec_const]
+    VarDeclRec(
+      Type(
+       int
+      ) [Type]
+      VarDecl_primitive(
+       a
+      ) [VarDecl_primitive]
+      VarDeclMore_comma(
+        VarDecl_primitive(
+         b
+        ) [VarDecl_primitive]
+        VarDeclMore_epsilon(
+        ) [VarDeclMore_epsilon]
+      ) [VarDeclMore_comma]
+    ) [VarDeclRec]
+  ) [DeclsRec_var]
+  MethodDeclRec_rec(
+    MethodDeclRec_epsilon(
+    ) [MethodDeclRec_epsilon]
+    MethodDecl(
+      MethodReturn_void(
+      ) [MethodReturn_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormPars_epsilon(
+      ) [FormPars_epsilon]
+      VarDeclRecMethod_yes(
+        VarDeclRecMethod_yes(
+          VarDeclRecMethod_epsilon(
+          ) [VarDeclRecMethod_epsilon]
+          VarDeclRec(
+            Type(
+             int
+            ) [Type]
+            VarDecl_primitive(
+             a
+            ) [VarDecl_primitive]
+            VarDeclMore_comma(
+              VarDecl_primitive(
+               b
+              ) [VarDecl_primitive]
+              VarDeclMore_epsilon(
+              ) [VarDeclMore_epsilon]
+            ) [VarDeclMore_comma]
+          ) [VarDeclRec]
+        ) [VarDeclRecMethod_yes]
+        VarDeclRec(
+          Type(
+           char
+          ) [Type]
+          VarDecl_array(
+           c
+          ) [VarDecl_array]
+          VarDeclMore_epsilon(
+          ) [VarDeclMore_epsilon]
+        ) [VarDeclRec]
+      ) [VarDeclRecMethod_yes]
+      StatementRec_yes(
+        StatementRec_epsilon(
+        ) [StatementRec_epsilon]
+        Statement_print(
+          Expr_nonternary(
+            NonTernaryExpr(
+              AddopRec_term(
+                Term(
+                  MulopRec_factor(
+                    Factor(
+                      UnaryMinus_epsilon(
+                      ) [UnaryMinus_epsilon]
+                      Factor_char(
+                       c
+                      ) [Factor_char]
+                    ) [Factor]
+                  ) [MulopRec_factor]
+                ) [Term]
+              ) [AddopRec_term]
+            ) [NonTernaryExpr]
+          ) [Expr_nonternary]
+          PrintSecondParam_epsilon(
+          ) [PrintSecondParam_epsilon]
+        ) [Statement_print]
+      ) [StatementRec_yes]
+    ) [MethodDecl]
+  ) [MethodDeclRec_rec]
+) [Program]
+INFO  21:45:26,922 - ===================================
+INFO  21:45:26,926 - ===================================
+INFO  21:45:26,928 - Sve faze uspesno izvrsene!

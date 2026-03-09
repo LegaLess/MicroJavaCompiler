@@ -1,0 +1,348 @@
+INFO  04:46:51,313 - Compiling source file: /home/kolegaless/BitniPodaci/Faks/Cetvrta godina/7. sem/PP1/Projekat/projekat_workspace/MJCompiler/test/program.mj
+INFO  04:46:51,330 - #2 program
+INFO  04:46:51,330 - #45 test301
+INFO  04:46:51,330 - #3 {
+INFO  04:46:51,331 - #14 void
+INFO  04:46:51,331 - #45 main
+INFO  04:46:51,331 - #12 (
+INFO  04:46:51,331 - #13 )
+INFO  04:46:51,331 - #45 int
+INFO  04:46:51,332 - #45 i
+INFO  04:46:51,332 - #8 ,
+INFO  04:46:51,332 - #45 j
+INFO  04:46:51,332 - #6 ;
+INFO  04:46:51,332 - #3 {
+INFO  04:46:51,332 - #45 i
+INFO  04:46:51,333 - #7 =
+INFO  04:46:51,333 - #46 5
+INFO  04:46:51,333 - #6 ;
+INFO  04:46:51,334 - #23 switch
+INFO  04:46:51,335 - #12 (
+INFO  04:46:51,335 - #45 i
+INFO  04:46:51,335 - #13 )
+INFO  04:46:51,335 - #3 {
+INFO  04:46:51,335 - #24 case
+INFO  04:46:51,335 - #46 1
+INFO  04:46:51,335 - #25 :
+INFO  04:46:51,335 - #22 print
+INFO  04:46:51,335 - #12 (
+INFO  04:46:51,335 - #48 x
+INFO  04:46:51,335 - #13 )
+INFO  04:46:51,336 - #6 ;
+INFO  04:46:51,336 - #18 break
+INFO  04:46:51,336 - #6 ;
+INFO  04:46:51,336 - #24 case
+INFO  04:46:51,337 - #46 2
+INFO  04:46:51,337 - #25 :
+INFO  04:46:51,337 - #22 print
+INFO  04:46:51,337 - #12 (
+INFO  04:46:51,337 - #48 y
+INFO  04:46:51,337 - #13 )
+INFO  04:46:51,337 - #6 ;
+INFO  04:46:51,337 - #24 case
+INFO  04:46:51,337 - #46 3
+INFO  04:46:51,337 - #25 :
+INFO  04:46:51,337 - #22 print
+INFO  04:46:51,337 - #12 (
+INFO  04:46:51,337 - #48 z
+INFO  04:46:51,337 - #13 )
+INFO  04:46:51,337 - #6 ;
+INFO  04:46:51,337 - #24 case
+INFO  04:46:51,337 - #46 4
+INFO  04:46:51,337 - #25 :
+INFO  04:46:51,337 - #22 print
+INFO  04:46:51,338 - #12 (
+INFO  04:46:51,338 - #48 o
+INFO  04:46:51,338 - #13 )
+INFO  04:46:51,338 - #6 ;
+INFO  04:46:51,338 - #18 break
+INFO  04:46:51,338 - #6 ;
+INFO  04:46:51,338 - #24 case
+INFO  04:46:51,338 - #46 5
+INFO  04:46:51,338 - #25 :
+INFO  04:46:51,338 - #22 print
+INFO  04:46:51,338 - #12 (
+INFO  04:46:51,338 - #48 w
+INFO  04:46:51,338 - #13 )
+INFO  04:46:51,338 - #6 ;
+INFO  04:46:51,338 - #4 }
+INFO  04:46:51,338 - #4 }
+INFO  04:46:51,338 - #4 }
+INFO  04:46:51,340 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  DeclsRec_epsilon(
+  ) [DeclsRec_epsilon]
+  MethodDeclRec_rec(
+    MethodDeclRec_epsilon(
+    ) [MethodDeclRec_epsilon]
+    MethodDecl(
+      MethodReturn_void(
+      ) [MethodReturn_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormPars_epsilon(
+      ) [FormPars_epsilon]
+      VarDeclRecMethod_yes(
+        VarDeclRecMethod_epsilon(
+        ) [VarDeclRecMethod_epsilon]
+        VarDeclRec(
+          Type(
+           int
+          ) [Type]
+          VarDecl_primitive(
+           i
+          ) [VarDecl_primitive]
+          VarDeclMore_comma(
+            VarDecl_primitive(
+             j
+            ) [VarDecl_primitive]
+            VarDeclMore_epsilon(
+            ) [VarDeclMore_epsilon]
+          ) [VarDeclMore_comma]
+        ) [VarDeclRec]
+      ) [VarDeclRecMethod_yes]
+      StatementRec_yes(
+        StatementRec_yes(
+          StatementRec_epsilon(
+          ) [StatementRec_epsilon]
+          Statement_designator(
+            DesignatorStatement_ass(
+              Designator_ident(
+               i
+              ) [Designator_ident]
+              Assignop(
+              ) [Assignop]
+              Expr_nonternary(
+                NonTernaryExpr(
+                  AddopRec_term(
+                    Term(
+                      MulopRec_factor(
+                        Factor(
+                          UnaryMinus_epsilon(
+                          ) [UnaryMinus_epsilon]
+                          Factor_num(
+                           5
+                          ) [Factor_num]
+                        ) [Factor]
+                      ) [MulopRec_factor]
+                    ) [Term]
+                  ) [AddopRec_term]
+                ) [NonTernaryExpr]
+              ) [Expr_nonternary]
+            ) [DesignatorStatement_ass]
+          ) [Statement_designator]
+        ) [StatementRec_yes]
+        Statement_switch(
+          SwitchEnter(
+          ) [SwitchEnter]
+          Expr_nonternary(
+            NonTernaryExpr(
+              AddopRec_term(
+                Term(
+                  MulopRec_factor(
+                    Factor(
+                      UnaryMinus_epsilon(
+                      ) [UnaryMinus_epsilon]
+                      Factor_des(
+                        Designator_ident(
+                         i
+                        ) [Designator_ident]
+                      ) [Factor_des]
+                    ) [Factor]
+                  ) [MulopRec_factor]
+                ) [Term]
+              ) [AddopRec_term]
+            ) [NonTernaryExpr]
+          ) [Expr_nonternary]
+          CaseDeclRec_yes(
+            CaseDeclRec_yes(
+              CaseDeclRec_yes(
+                CaseDeclRec_yes(
+                  CaseDeclRec_yes(
+                    CaseDeclRec_epsilon(
+                    ) [CaseDeclRec_epsilon]
+                    CaseDecl(
+                      CaseNum(
+                       1
+                      ) [CaseNum]
+                      CaseStatements(
+                        StatementRec_yes(
+                          StatementRec_yes(
+                            StatementRec_epsilon(
+                            ) [StatementRec_epsilon]
+                            Statement_print(
+                              Expr_nonternary(
+                                NonTernaryExpr(
+                                  AddopRec_term(
+                                    Term(
+                                      MulopRec_factor(
+                                        Factor(
+                                          UnaryMinus_epsilon(
+                                          ) [UnaryMinus_epsilon]
+                                          Factor_char(
+                                           x
+                                          ) [Factor_char]
+                                        ) [Factor]
+                                      ) [MulopRec_factor]
+                                    ) [Term]
+                                  ) [AddopRec_term]
+                                ) [NonTernaryExpr]
+                              ) [Expr_nonternary]
+                              PrintSecondParam_epsilon(
+                              ) [PrintSecondParam_epsilon]
+                            ) [Statement_print]
+                          ) [StatementRec_yes]
+                          Statement_break(
+                          ) [Statement_break]
+                        ) [StatementRec_yes]
+                      ) [CaseStatements]
+                    ) [CaseDecl]
+                  ) [CaseDeclRec_yes]
+                  CaseDecl(
+                    CaseNum(
+                     2
+                    ) [CaseNum]
+                    CaseStatements(
+                      StatementRec_yes(
+                        StatementRec_epsilon(
+                        ) [StatementRec_epsilon]
+                        Statement_print(
+                          Expr_nonternary(
+                            NonTernaryExpr(
+                              AddopRec_term(
+                                Term(
+                                  MulopRec_factor(
+                                    Factor(
+                                      UnaryMinus_epsilon(
+                                      ) [UnaryMinus_epsilon]
+                                      Factor_char(
+                                       y
+                                      ) [Factor_char]
+                                    ) [Factor]
+                                  ) [MulopRec_factor]
+                                ) [Term]
+                              ) [AddopRec_term]
+                            ) [NonTernaryExpr]
+                          ) [Expr_nonternary]
+                          PrintSecondParam_epsilon(
+                          ) [PrintSecondParam_epsilon]
+                        ) [Statement_print]
+                      ) [StatementRec_yes]
+                    ) [CaseStatements]
+                  ) [CaseDecl]
+                ) [CaseDeclRec_yes]
+                CaseDecl(
+                  CaseNum(
+                   3
+                  ) [CaseNum]
+                  CaseStatements(
+                    StatementRec_yes(
+                      StatementRec_epsilon(
+                      ) [StatementRec_epsilon]
+                      Statement_print(
+                        Expr_nonternary(
+                          NonTernaryExpr(
+                            AddopRec_term(
+                              Term(
+                                MulopRec_factor(
+                                  Factor(
+                                    UnaryMinus_epsilon(
+                                    ) [UnaryMinus_epsilon]
+                                    Factor_char(
+                                     z
+                                    ) [Factor_char]
+                                  ) [Factor]
+                                ) [MulopRec_factor]
+                              ) [Term]
+                            ) [AddopRec_term]
+                          ) [NonTernaryExpr]
+                        ) [Expr_nonternary]
+                        PrintSecondParam_epsilon(
+                        ) [PrintSecondParam_epsilon]
+                      ) [Statement_print]
+                    ) [StatementRec_yes]
+                  ) [CaseStatements]
+                ) [CaseDecl]
+              ) [CaseDeclRec_yes]
+              CaseDecl(
+                CaseNum(
+                 4
+                ) [CaseNum]
+                CaseStatements(
+                  StatementRec_yes(
+                    StatementRec_yes(
+                      StatementRec_epsilon(
+                      ) [StatementRec_epsilon]
+                      Statement_print(
+                        Expr_nonternary(
+                          NonTernaryExpr(
+                            AddopRec_term(
+                              Term(
+                                MulopRec_factor(
+                                  Factor(
+                                    UnaryMinus_epsilon(
+                                    ) [UnaryMinus_epsilon]
+                                    Factor_char(
+                                     o
+                                    ) [Factor_char]
+                                  ) [Factor]
+                                ) [MulopRec_factor]
+                              ) [Term]
+                            ) [AddopRec_term]
+                          ) [NonTernaryExpr]
+                        ) [Expr_nonternary]
+                        PrintSecondParam_epsilon(
+                        ) [PrintSecondParam_epsilon]
+                      ) [Statement_print]
+                    ) [StatementRec_yes]
+                    Statement_break(
+                    ) [Statement_break]
+                  ) [StatementRec_yes]
+                ) [CaseStatements]
+              ) [CaseDecl]
+            ) [CaseDeclRec_yes]
+            CaseDecl(
+              CaseNum(
+               5
+              ) [CaseNum]
+              CaseStatements(
+                StatementRec_yes(
+                  StatementRec_epsilon(
+                  ) [StatementRec_epsilon]
+                  Statement_print(
+                    Expr_nonternary(
+                      NonTernaryExpr(
+                        AddopRec_term(
+                          Term(
+                            MulopRec_factor(
+                              Factor(
+                                UnaryMinus_epsilon(
+                                ) [UnaryMinus_epsilon]
+                                Factor_char(
+                                 w
+                                ) [Factor_char]
+                              ) [Factor]
+                            ) [MulopRec_factor]
+                          ) [Term]
+                        ) [AddopRec_term]
+                      ) [NonTernaryExpr]
+                    ) [Expr_nonternary]
+                    PrintSecondParam_epsilon(
+                    ) [PrintSecondParam_epsilon]
+                  ) [Statement_print]
+                ) [StatementRec_yes]
+              ) [CaseStatements]
+            ) [CaseDecl]
+          ) [CaseDeclRec_yes]
+        ) [Statement_switch]
+      ) [StatementRec_yes]
+    ) [MethodDecl]
+  ) [MethodDeclRec_rec]
+) [Program]
+INFO  04:46:51,340 - ===================================
+INFO  04:46:51,344 - Pristup lokalnoj promenljivi i [Kind: 1,  Name: i,  Type: 1,  Adr: 0,  Level: 1,  fpPos: 0] na liniji 11
+INFO  04:46:51,344 - ===================================
+INFO  04:46:51,346 - Sve faze uspesno izvrsene!

@@ -1,0 +1,660 @@
+
+  pos: instruction operands
+     | expressionstack
+-----------------------------
+   88: enter       0 0 
+     | 
+   91: const_1     
+     | 1 
+   92: const_1     
+     | 1 1 
+   93: jeq         6 
+     | 
+   99: jmp         14 
+     | 
+  113: const_0     
+     | 0 
+  114: const_0     
+     | 0 0 
+  115: print       0
+     | 
+  116: const_0     
+     | 0 
+  117: putstatic   1 
+     | 
+  120: const_0     
+     | 0 
+  121: putstatic   0 
+     | 
+  124: const_0     
+     | 0 
+  125: putstatic   0 
+     | 
+  128: getstatic   0 
+     | 0 
+  131: const_5     
+     | 0 5 
+  132: jge         6 
+     | 
+  135: jmp         6 
+     | 
+  141: jmp         14 
+     | 
+  155: getstatic   0 
+     | 0 
+  158: const_2     
+     | 0 2 
+  159: jne         6 
+     | 
+  165: jmp         10 
+     | 
+  175: jmp         -31 
+     | 
+  144: getstatic   0 
+     | 0 
+  147: const_1     
+     | 0 1 
+  148: add         
+     | 1 
+  149: putstatic   0 
+     | 
+  152: jmp         -24 
+     | 
+  128: getstatic   0 
+     | 1 
+  131: const_5     
+     | 1 5 
+  132: jge         6 
+     | 
+  135: jmp         6 
+     | 
+  141: jmp         14 
+     | 
+  155: getstatic   0 
+     | 1 
+  158: const_2     
+     | 1 2 
+  159: jne         6 
+     | 
+  165: jmp         10 
+     | 
+  175: jmp         -31 
+     | 
+  144: getstatic   0 
+     | 1 
+  147: const_1     
+     | 1 1 
+  148: add         
+     | 2 
+  149: putstatic   0 
+     | 
+  152: jmp         -24 
+     | 
+  128: getstatic   0 
+     | 2 
+  131: const_5     
+     | 2 5 
+  132: jge         6 
+     | 
+  135: jmp         6 
+     | 
+  141: jmp         14 
+     | 
+  155: getstatic   0 
+     | 2 
+  158: const_2     
+     | 2 2 
+  159: jne         6 
+     | 
+  162: jmp         6 
+     | 
+  168: const_1     
+     | 1 
+  169: putstatic   1 
+     | 
+  172: jmp         3 
+     | 
+  175: jmp         -31 
+     | 
+  144: getstatic   0 
+     | 2 
+  147: const_1     
+     | 2 1 
+  148: add         
+     | 3 
+  149: putstatic   0 
+     | 
+  152: jmp         -24 
+     | 
+  128: getstatic   0 
+     | 3 
+  131: const_5     
+     | 3 5 
+  132: jge         6 
+     | 
+  135: jmp         6 
+     | 
+  141: jmp         14 
+     | 
+  155: getstatic   0 
+     | 3 
+  158: const_2     
+     | 3 2 
+  159: jne         6 
+     | 
+  165: jmp         10 
+     | 
+  175: jmp         -31 
+     | 
+  144: getstatic   0 
+     | 3 
+  147: const_1     
+     | 3 1 
+  148: add         
+     | 4 
+  149: putstatic   0 
+     | 
+  152: jmp         -24 
+     | 
+  128: getstatic   0 
+     | 4 
+  131: const_5     
+     | 4 5 
+  132: jge         6 
+     | 
+  135: jmp         6 
+     | 
+  141: jmp         14 
+     | 
+  155: getstatic   0 
+     | 4 
+  158: const_2     
+     | 4 2 
+  159: jne         6 
+     | 
+  165: jmp         10 
+     | 
+  175: jmp         -31 
+     | 
+  144: getstatic   0 
+     | 4 
+  147: const_1     
+     | 4 1 
+  148: add         
+     | 5 
+  149: putstatic   0 
+     | 
+  152: jmp         -24 
+     | 
+  128: getstatic   0 
+     | 5 
+  131: const_5     
+     | 5 5 
+  132: jge         6 
+     | 
+  138: jmp         40 
+     | 
+  178: getstatic   1 
+     | 1 
+  181: const_0     
+     | 1 0 
+  182: jeq         6 
+     | 
+  185: jmp         6 
+     | 
+  191: getstatic   0 
+     | 5 
+  194: const_5     
+     | 5 5 
+  195: jne         6 
+     | 
+  198: jmp         6 
+     | 
+  204: const_1     
+     | 1 
+  205: const_0     
+     | 1 0 
+  206: print       1
+     | 
+  207: jmp         7 
+     | 
+  214: jmp         3 
+     | 
+  217: const_3     
+     | 3 
+  218: newarray    1 
+     | 2 
+  220: putstatic   2 
+     | 
+  223: getstatic   2 
+     | 2 
+  226: const_0     
+     | 2 0 
+  227: const_1     
+     | 2 0 1 
+  228: astore      
+Arraylength = 3
+Address = 2
+Index = 0
+Value = 1
+
+     | 
+  229: getstatic   2 
+     | 2 
+  232: const_1     
+     | 2 1 
+  233: const_2     
+     | 2 1 2 
+  234: astore      
+Arraylength = 3
+Address = 2
+Index = 1
+Value = 2
+
+     | 
+  235: getstatic   2 
+     | 2 
+  238: const_2     
+     | 2 2 
+  239: getstatic   2 
+     | 2 2 2 
+  242: const_1     
+     | 2 2 2 1 
+  243: aload       
+     | 2 2 2 
+  244: getstatic   2 
+     | 2 2 2 2 
+  247: const_0     
+     | 2 2 2 2 0 
+  248: aload       
+     | 2 2 2 1 
+  249: call        -230 
+     | 2 2 2 1 
+   19: enter       2 2 
+     | 2 2 
+   22: load_0      
+     | 2 2 2 
+   23: load_1      
+     | 2 2 2 1 
+   24: add         
+     | 2 2 3 
+   25: exit        
+     | 2 2 3 
+   26: return      
+     | 2 2 3 
+  252: const_1     
+     | 2 2 3 1 
+  253: add         
+     | 2 2 4 
+  254: astore      
+Arraylength = 3
+Address = 2
+Index = 2
+Value = 4
+
+     | 
+  255: getstatic   2 
+     | 2 
+  258: const_2     
+     | 2 2 
+  259: aload       
+     | 4 
+  260: const_4     
+     | 4 4 
+  261: jne         6 
+     | 
+  264: jmp         16 
+     | 
+  280: const       65 
+     | 65 
+  285: call        -279 
+     | 65 
+    6: enter       1 0 
+     | 
+    9: load_0      
+     | 65 
+   10: exit        
+     | 65 
+   11: return      
+     | 65 
+  288: const_0     
+     | 65 0 
+  289: print       65
+     | 
+  290: jmp         13 
+     | 
+  303: const       10 
+     | 10 
+  308: const_0     
+     | 10 0 
+  309: bprint      
+
+     | 
+  310: const_0     
+     | 0 
+  311: putstatic   0 
+     | 
+  314: getstatic   0 
+     | 0 
+  317: const       10 
+     | 0 10 
+  322: jge         6 
+     | 
+  325: jmp         6 
+     | 
+  331: jmp         3 
+     | 
+  334: getstatic   0 
+     | 0 
+  337: const_3     
+     | 0 3 
+  338: jne         6 
+     | 
+  344: jmp         17 
+     | 
+  361: getstatic   0 
+     | 0 
+  364: const_4     
+     | 0 4 
+  365: jne         6 
+     | 
+  371: jmp         9 
+     | 
+  380: getstatic   0 
+     | 0 
+  383: const_1     
+     | 0 1 
+  384: call        -355 
+     | 0 1 
+   29: enter       2 3 
+     | 
+   32: load_1      
+     | 1 
+   33: const_1     
+     | 1 1 
+   34: jne         6 
+     | 
+   37: jmp         6 
+     | 
+   43: const_1     
+     | 1 
+   44: store_2     
+     | 
+   45: jmp         19 
+     | 
+   64: load_0      
+     | 0 
+   65: load_2      
+     | 0 1 
+   66: call        -47 
+     | 0 1 
+   19: enter       2 2 
+     | 
+   22: load_0      
+     | 0 
+   23: load_1      
+     | 0 1 
+   24: add         
+     | 1 
+   25: exit        
+     | 1 
+   26: return      
+     | 1 
+   69: exit        
+     | 1 
+   70: return      
+     | 1 
+  387: putstatic   0 
+     | 
+  390: jmp         -76 
+     | 
+  314: getstatic   0 
+     | 1 
+  317: const       10 
+     | 1 10 
+  322: jge         6 
+     | 
+  325: jmp         6 
+     | 
+  331: jmp         3 
+     | 
+  334: getstatic   0 
+     | 1 
+  337: const_3     
+     | 1 3 
+  338: jne         6 
+     | 
+  344: jmp         17 
+     | 
+  361: getstatic   0 
+     | 1 
+  364: const_4     
+     | 1 4 
+  365: jne         6 
+     | 
+  371: jmp         9 
+     | 
+  380: getstatic   0 
+     | 1 
+  383: const_1     
+     | 1 1 
+  384: call        -355 
+     | 1 1 
+   29: enter       2 3 
+     | 
+   32: load_1      
+     | 1 
+   33: const_1     
+     | 1 1 
+   34: jne         6 
+     | 
+   37: jmp         6 
+     | 
+   43: const_1     
+     | 1 
+   44: store_2     
+     | 
+   45: jmp         19 
+     | 
+   64: load_0      
+     | 1 
+   65: load_2      
+     | 1 1 
+   66: call        -47 
+     | 1 1 
+   19: enter       2 2 
+     | 
+   22: load_0      
+     | 1 
+   23: load_1      
+     | 1 1 
+   24: add         
+     | 2 
+   25: exit        
+     | 2 
+   26: return      
+     | 2 
+   69: exit        
+     | 2 
+   70: return      
+     | 2 
+  387: putstatic   0 
+     | 
+  390: jmp         -76 
+     | 
+  314: getstatic   0 
+     | 2 
+  317: const       10 
+     | 2 10 
+  322: jge         6 
+     | 
+  325: jmp         6 
+     | 
+  331: jmp         3 
+     | 
+  334: getstatic   0 
+     | 2 
+  337: const_3     
+     | 2 3 
+  338: jne         6 
+     | 
+  344: jmp         17 
+     | 
+  361: getstatic   0 
+     | 2 
+  364: const_4     
+     | 2 4 
+  365: jne         6 
+     | 
+  371: jmp         9 
+     | 
+  380: getstatic   0 
+     | 2 
+  383: const_1     
+     | 2 1 
+  384: call        -355 
+     | 2 1 
+   29: enter       2 3 
+     | 
+   32: load_1      
+     | 1 
+   33: const_1     
+     | 1 1 
+   34: jne         6 
+     | 
+   37: jmp         6 
+     | 
+   43: const_1     
+     | 1 
+   44: store_2     
+     | 
+   45: jmp         19 
+     | 
+   64: load_0      
+     | 2 
+   65: load_2      
+     | 2 1 
+   66: call        -47 
+     | 2 1 
+   19: enter       2 2 
+     | 
+   22: load_0      
+     | 2 
+   23: load_1      
+     | 2 1 
+   24: add         
+     | 3 
+   25: exit        
+     | 3 
+   26: return      
+     | 3 
+   69: exit        
+     | 3 
+   70: return      
+     | 3 
+  387: putstatic   0 
+     | 
+  390: jmp         -76 
+     | 
+  314: getstatic   0 
+     | 3 
+  317: const       10 
+     | 3 10 
+  322: jge         6 
+     | 
+  325: jmp         6 
+     | 
+  331: jmp         3 
+     | 
+  334: getstatic   0 
+     | 3 
+  337: const_3     
+     | 3 3 
+  338: jne         6 
+     | 
+  341: jmp         6 
+     | 
+  347: getstatic   0 
+     | 3 
+  350: const_1     
+     | 3 1 
+  351: add         
+     | 4 
+  352: putstatic   0 
+     | 
+  355: jmp         -41 
+     | 
+  314: getstatic   0 
+     | 4 
+  317: const       10 
+     | 4 10 
+  322: jge         6 
+     | 
+  325: jmp         6 
+     | 
+  331: jmp         3 
+     | 
+  334: getstatic   0 
+     | 4 
+  337: const_3     
+     | 4 3 
+  338: jne         6 
+     | 
+  344: jmp         17 
+     | 
+  361: getstatic   0 
+     | 4 
+  364: const_4     
+     | 4 4 
+  365: jne         6 
+     | 
+  368: jmp         6 
+     | 
+  374: jmp         19 
+     | 
+  393: getstatic   0 
+     | 4 
+  396: const_3     
+     | 4 3 
+  397: jne         13 
+     | 
+  410: jmp         9 
+     | 
+  419: const_4     
+     | 4 
+  420: neg         
+     | -4 
+  421: const_0     
+     | -4 0 
+  422: print       -4
+     | 
+  423: getstatic   2 
+     | 2 
+  426: const_0     
+     | 2 0 
+  427: read        
+     | 2 0 7 
+  428: astore      
+Arraylength = 3
+Address = 2
+Index = 0
+Value = 7
+
+     | 
+  429: getstatic   2 
+     | 2 
+  432: const_1     
+     | 2 1 
+  433: read        
+     | 2 1 10 
+  434: astore      
+Arraylength = 3
+Address = 2
+Index = 1
+Value = 10
+
+     | 
+  435: getstatic   2 
+     | 2 
+  438: const_2     
+     | 2 2 

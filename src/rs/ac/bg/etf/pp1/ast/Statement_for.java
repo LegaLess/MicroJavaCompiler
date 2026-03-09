@@ -1,34 +1,48 @@
 // generated with ast extension for cup
 // version 0.8
-// 6/2/2026 21:56:49
+// 9/2/2026 5:56:37
 
 
 package rs.ac.bg.etf.pp1.ast;
 
 public class Statement_for extends Statement {
 
-    private ForDesignatorStatement ForDesignatorStatement;
+    private ForEnter ForEnter;
+    private ForDesignatorStatementOnce ForDesignatorStatementOnce;
     private ForCondition ForCondition;
-    private ForDesignatorStatement ForDesignatorStatement1;
+    private ForDesignatorStatementRepeat ForDesignatorStatementRepeat;
+    private ForStatementsRepeatBegin ForStatementsRepeatBegin;
     private Statement Statement;
 
-    public Statement_for (ForDesignatorStatement ForDesignatorStatement, ForCondition ForCondition, ForDesignatorStatement ForDesignatorStatement1, Statement Statement) {
-        this.ForDesignatorStatement=ForDesignatorStatement;
-        if(ForDesignatorStatement!=null) ForDesignatorStatement.setParent(this);
+    public Statement_for (ForEnter ForEnter, ForDesignatorStatementOnce ForDesignatorStatementOnce, ForCondition ForCondition, ForDesignatorStatementRepeat ForDesignatorStatementRepeat, ForStatementsRepeatBegin ForStatementsRepeatBegin, Statement Statement) {
+        this.ForEnter=ForEnter;
+        if(ForEnter!=null) ForEnter.setParent(this);
+        this.ForDesignatorStatementOnce=ForDesignatorStatementOnce;
+        if(ForDesignatorStatementOnce!=null) ForDesignatorStatementOnce.setParent(this);
         this.ForCondition=ForCondition;
         if(ForCondition!=null) ForCondition.setParent(this);
-        this.ForDesignatorStatement1=ForDesignatorStatement1;
-        if(ForDesignatorStatement1!=null) ForDesignatorStatement1.setParent(this);
+        this.ForDesignatorStatementRepeat=ForDesignatorStatementRepeat;
+        if(ForDesignatorStatementRepeat!=null) ForDesignatorStatementRepeat.setParent(this);
+        this.ForStatementsRepeatBegin=ForStatementsRepeatBegin;
+        if(ForStatementsRepeatBegin!=null) ForStatementsRepeatBegin.setParent(this);
         this.Statement=Statement;
         if(Statement!=null) Statement.setParent(this);
     }
 
-    public ForDesignatorStatement getForDesignatorStatement() {
-        return ForDesignatorStatement;
+    public ForEnter getForEnter() {
+        return ForEnter;
     }
 
-    public void setForDesignatorStatement(ForDesignatorStatement ForDesignatorStatement) {
-        this.ForDesignatorStatement=ForDesignatorStatement;
+    public void setForEnter(ForEnter ForEnter) {
+        this.ForEnter=ForEnter;
+    }
+
+    public ForDesignatorStatementOnce getForDesignatorStatementOnce() {
+        return ForDesignatorStatementOnce;
+    }
+
+    public void setForDesignatorStatementOnce(ForDesignatorStatementOnce ForDesignatorStatementOnce) {
+        this.ForDesignatorStatementOnce=ForDesignatorStatementOnce;
     }
 
     public ForCondition getForCondition() {
@@ -39,12 +53,20 @@ public class Statement_for extends Statement {
         this.ForCondition=ForCondition;
     }
 
-    public ForDesignatorStatement getForDesignatorStatement1() {
-        return ForDesignatorStatement1;
+    public ForDesignatorStatementRepeat getForDesignatorStatementRepeat() {
+        return ForDesignatorStatementRepeat;
     }
 
-    public void setForDesignatorStatement1(ForDesignatorStatement ForDesignatorStatement1) {
-        this.ForDesignatorStatement1=ForDesignatorStatement1;
+    public void setForDesignatorStatementRepeat(ForDesignatorStatementRepeat ForDesignatorStatementRepeat) {
+        this.ForDesignatorStatementRepeat=ForDesignatorStatementRepeat;
+    }
+
+    public ForStatementsRepeatBegin getForStatementsRepeatBegin() {
+        return ForStatementsRepeatBegin;
+    }
+
+    public void setForStatementsRepeatBegin(ForStatementsRepeatBegin ForStatementsRepeatBegin) {
+        this.ForStatementsRepeatBegin=ForStatementsRepeatBegin;
     }
 
     public Statement getStatement() {
@@ -60,24 +82,30 @@ public class Statement_for extends Statement {
     }
 
     public void childrenAccept(Visitor visitor) {
-        if(ForDesignatorStatement!=null) ForDesignatorStatement.accept(visitor);
+        if(ForEnter!=null) ForEnter.accept(visitor);
+        if(ForDesignatorStatementOnce!=null) ForDesignatorStatementOnce.accept(visitor);
         if(ForCondition!=null) ForCondition.accept(visitor);
-        if(ForDesignatorStatement1!=null) ForDesignatorStatement1.accept(visitor);
+        if(ForDesignatorStatementRepeat!=null) ForDesignatorStatementRepeat.accept(visitor);
+        if(ForStatementsRepeatBegin!=null) ForStatementsRepeatBegin.accept(visitor);
         if(Statement!=null) Statement.accept(visitor);
     }
 
     public void traverseTopDown(Visitor visitor) {
         accept(visitor);
-        if(ForDesignatorStatement!=null) ForDesignatorStatement.traverseTopDown(visitor);
+        if(ForEnter!=null) ForEnter.traverseTopDown(visitor);
+        if(ForDesignatorStatementOnce!=null) ForDesignatorStatementOnce.traverseTopDown(visitor);
         if(ForCondition!=null) ForCondition.traverseTopDown(visitor);
-        if(ForDesignatorStatement1!=null) ForDesignatorStatement1.traverseTopDown(visitor);
+        if(ForDesignatorStatementRepeat!=null) ForDesignatorStatementRepeat.traverseTopDown(visitor);
+        if(ForStatementsRepeatBegin!=null) ForStatementsRepeatBegin.traverseTopDown(visitor);
         if(Statement!=null) Statement.traverseTopDown(visitor);
     }
 
     public void traverseBottomUp(Visitor visitor) {
-        if(ForDesignatorStatement!=null) ForDesignatorStatement.traverseBottomUp(visitor);
+        if(ForEnter!=null) ForEnter.traverseBottomUp(visitor);
+        if(ForDesignatorStatementOnce!=null) ForDesignatorStatementOnce.traverseBottomUp(visitor);
         if(ForCondition!=null) ForCondition.traverseBottomUp(visitor);
-        if(ForDesignatorStatement1!=null) ForDesignatorStatement1.traverseBottomUp(visitor);
+        if(ForDesignatorStatementRepeat!=null) ForDesignatorStatementRepeat.traverseBottomUp(visitor);
+        if(ForStatementsRepeatBegin!=null) ForStatementsRepeatBegin.traverseBottomUp(visitor);
         if(Statement!=null) Statement.traverseBottomUp(visitor);
         accept(visitor);
     }
@@ -87,8 +115,14 @@ public class Statement_for extends Statement {
         buffer.append(tab);
         buffer.append("Statement_for(\n");
 
-        if(ForDesignatorStatement!=null)
-            buffer.append(ForDesignatorStatement.toString("  "+tab));
+        if(ForEnter!=null)
+            buffer.append(ForEnter.toString("  "+tab));
+        else
+            buffer.append(tab+"  null");
+        buffer.append("\n");
+
+        if(ForDesignatorStatementOnce!=null)
+            buffer.append(ForDesignatorStatementOnce.toString("  "+tab));
         else
             buffer.append(tab+"  null");
         buffer.append("\n");
@@ -99,8 +133,14 @@ public class Statement_for extends Statement {
             buffer.append(tab+"  null");
         buffer.append("\n");
 
-        if(ForDesignatorStatement1!=null)
-            buffer.append(ForDesignatorStatement1.toString("  "+tab));
+        if(ForDesignatorStatementRepeat!=null)
+            buffer.append(ForDesignatorStatementRepeat.toString("  "+tab));
+        else
+            buffer.append(tab+"  null");
+        buffer.append("\n");
+
+        if(ForStatementsRepeatBegin!=null)
+            buffer.append(ForStatementsRepeatBegin.toString("  "+tab));
         else
             buffer.append(tab+"  null");
         buffer.append("\n");
